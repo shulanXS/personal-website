@@ -1,225 +1,57 @@
-# AstroPaper 📄
+# 车文杰的个人网站
 
-![AstroPaper](public/default-og.jpg)
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/community/file/1356898632249991861)
-![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![GitHub](https://img.shields.io/github/license/satnaing/astro-paper?color=%232F3741&style=for-the-badge)
-[![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-%23FE5196?logo=conventionalcommits&logoColor=white&style=for-the-badge)](https://conventionalcommits.org)
-[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg?style=for-the-badge)](http://commitizen.github.io/cz-cli/)
+这里收录我的 AI 应用项目、英文技术文章、小说、影视与游戏随笔，以及日常记录。[访问网站](https://www.chewenjie.com/)
 
-AstroPaper is a minimal, responsive, accessible and SEO-friendly Astro blog theme. This theme is designed and crafted based on [my personal blog](https://satnaing.dev/blog).
+## 网站栏目
 
-Read [the blog posts](https://astro-paper.pages.dev/posts/) or check [the README Documentation Section](#-documentation) for more info.
+| 栏目 | 内容 | 仓库位置 |
+| --- | --- | --- |
+| [技术文章](https://www.chewenjie.com/posts/) | 英文技术文章，正文可使用 MDX 组件 | [src/content/posts](src/content/posts/) |
+| [个人创作](https://www.chewenjie.com/writing/) | 小说、随笔、观后感、角色分析和游戏测评 | [src/content/writing](src/content/writing/) |
+| [碎碎念](https://www.chewenjie.com/notes/) | 日常短记和图片 | [src/content/notes](src/content/notes/) |
+| [项目](https://www.chewenjie.com/projects/) | 项目简介与链接 | [src/data/projects.json](src/data/projects.json) |
 
-## 🔥 Features
+## 本地开发
 
-- [x] type-safe markdown
-- [x] super fast performance
-- [x] accessible (Keyboard/VoiceOver)
-- [x] responsive (mobile ~ desktops)
-- [x] SEO-friendly
-- [x] light & dark mode
-- [x] static search ([Pagefind](https://pagefind.app/))
-- [x] draft posts & pagination
-- [x] sitemap & rss feed
-- [x] MDX support
-- [x] collapsible table of contents
-- [x] followed best practices
-- [x] highly customizable
-- [x] dynamic OG image generation for blog posts ([Blog Post](https://astro-paper.pages.dev/posts/dynamic-og-image-generation-in-astropaper-blog-posts/))
-- [x] i18n ready
+项目使用 Astro、TypeScript 和 Tailwind CSS，全文搜索由 Pagefind 提供。在仓库根目录运行以下命令。CI 使用 Node.js 24 和 pnpm 11.3.0。
 
-_Note: I've tested screen-reader accessibility of AstroPaper using **VoiceOver** on Mac and **TalkBack** on Android. I couldn't test all other screen-readers out there. However, accessibility enhancements in AstroPaper should be working fine on others as well._
-
-## ✅ Lighthouse Score
-
-<p align="center">
-  <a href="https://pagespeed.web.dev/report?url=https%3A%2F%2Fastro-paper.pages.dev%2F&form_factor=desktop">
-    <img width="710" alt="AstroPaper Lighthouse Score" src="AstroPaper-lighthouse-score.svg">
-  </a>
-</p>
-
-## 🚀 Project Structure
-
-Inside of AstroPaper, you'll see the following folders and files:
-
-```bash
-/
-├── public/
-│   ├── pagefind/          # auto-generated on build
-│   ├── favicon.svg
-│   └── default-og.jpg
-├── src/
-│   ├── assets/
-│   │   ├── icons/
-│   │   └── images/
-│   ├── components/
-│   ├── content/
-│   │   ├── pages/
-│   │   │   └── about.md
-│   │   └── posts/
-│   │       └── some-blog-posts.md
-│   ├── i18n/
-│   ├── layouts/
-│   ├── pages/
-│   ├── scripts/
-│   ├── styles/
-│   ├── types/
-│   ├── utils/
-│   ├── config.ts
-│   └── content.config.ts
-├── astro-paper.config.ts  # user-defined configurations
-└── astro.config.ts
-```
-
-All blog posts are stored in the `src/content/posts/` directory. You can organise posts into subdirectories — the subdirectory name becomes part of the post URL.
-
-## 💻 Tech Stack
-
-**Main Framework** - [Astro](https://astro.build/)  
-**Type Checking** - [TypeScript](https://www.typescriptlang.org/)  
-**Styling** - [TailwindCSS](https://tailwindcss.com/)  
-**UI/UX** - [Figma Design File](https://www.figma.com/community/file/1356898632249991861)  
-**Static Search** - [Pagefind](https://pagefind.app/)  
-**Icons** - [Tablers](https://tabler-icons.io/)  
-**Code Formatting** - [Prettier](https://prettier.io/)  
-**Deployment** - [Cloudflare Pages](https://pages.cloudflare.com/)  
-**Linting** - [ESLint](https://eslint.org)  
-**Dynamic OG images** - [Satori](https://github.com/vercel/satori) + [Sharp](https://sharp.pixelplumbing.com/) + [Astro Fonts](https://docs.astro.build/en/guides/fonts/)
-
-## 👨🏻‍💻 Running Locally
-
-You can start using this project locally by running the following command in your desired directory:
-
-```bash
-# pnpm
-pnpm create astro@latest --template satnaing/astro-paper
-
-# npm
-npm create astro@latest -- --template satnaing/astro-paper
-
-# yarn
-yarn create astro --template satnaing/astro-paper
-
-# bun
-bun create astro@latest -- --template satnaing/astro-paper
-```
-
-Then start the project by running the following commands:
-
-```bash
-# install dependencies if you haven't done so in the previous step.
-pnpm install
-
-# start running the project
+```sh
+pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-## Google Site Verification (optional)
+打开终端显示的本地地址。要检查类型、生成静态页面和搜索索引，并预览构建结果，依次运行：
 
-You can add your [Google Site Verification HTML tag](https://support.google.com/webmasters/answer/9008080#meta_tag_verification&zippy=%2Chtml-tag) by setting `site.googleVerification` in `astro-paper.config.ts`:
-
-```ts file="astro-paper.config.ts"
-export default defineAstroPaperConfig({
-  site: {
-    // ...
-    googleVerification: "your-google-site-verification-value",
-  },
-  // ...
-});
+```sh
+pnpm build
+pnpm preview
 ```
 
-> See [this discussion](https://github.com/satnaing/astro-paper/discussions/334#discussioncomment-10139247) for adding AstroPaper to the Google Search Console.
+## 发布内容
 
-## 📝 在后台发布内容（Pages CMS）
+在 [Pages CMS](https://app.pagescms.org/) 中打开 `shulanXS/personal-website`，选择栏目并保存。CMS 会把修改提交到 GitHub。也可以直接在仓库中编辑。发布前以最新的 `main` 为基准，检查本次提交的文件清单；Cloudflare 完成生产部署后，可在正式网站核对页面。
 
-本站的内容通过 [Pages CMS](https://pagescms.org/) 管理，**不需要本地编辑器，也不需要手动 `git push`**。项目根目录的 [`.pages.yml`](.pages.yml) 已经把四个内容集合映射成了可编辑的表单。
+- **个人创作**每篇一个 Markdown 文件。文件名使用 `<slug>.md`，文章地址为 `/writing/<slug>/`。选择对应的创作类型，例如随笔用 `essay`，游戏测评用 `game`。
+- **技术文章**的 CMS 表单创建 `<slug>.mdx` 文件。标题、摘要和标签可单独编辑；修改 MDX 正文时请保留组件导入、JSX 和代码块。
+- **碎碎念**以记录 ID 命名，可以只发图片。**项目**集中维护在同一个 JSON 文件中。
+- 发布后的文章应保留原有 `slug`，以便旧链接继续可用。公开仓库中的草稿源文件也可在 GitHub 上查看。
 
-### 发布流程
+表单字段见 [Pages CMS 配置](.pages.yml)，文章字段和校验规则见 [Astro 内容集合](src/content.config.ts)。
 
-1. 打开 <https://app.pagescms.org/>，用 GitHub 账号登录并授权本站仓库。
-2. 在左侧选择内容类型：`Blog`（技术文章）、`Notes`（碎碎念）、`Writing`（创作）、`Projects`（项目）。
-3. 编辑内容 → 点击 **Save / Publish**。Pages CMS 会把改动提交到 GitHub。
-4. GitHub 的提交触发 Cloudflare Pages 重新构建，站点随即更新。
+### 图片
 
-> 静态站点的内容更新**不是即时的**，需要等一次构建完成（通常一两分钟）。
+上传到 CMS 媒体库的图片保存在 [public/uploads](public/uploads/)，正文使用 `/uploads/文件名` 引用。遇到 `413` 时，可先在本地压缩，再通过 CMS 上传：
 
-### 四个集合的要点
-
-| 集合     | 路径                     | 文件名模板         | 说明                                                               |
-| -------- | ------------------------ | ------------------ | ------------------------------------------------------------------ |
-| Blog     | `src/content/posts`      | `{fields.slug}.mdx` | URL 为 `/posts/{slug}/`。文件名即 URL，**slug 一旦发布就不要改**。 |
-| Notes    | `src/content/notes`      | `{fields.id}.md`   | `id` 是自动生成的 UUID，链接永不变动。标题可留空，可以只发图片。   |
-| Writing  | `src/content/writing`    | `{fields.slug}.md` | URL 为 `/writing/{slug}/`。                                        |
-| Projects | `src/data/projects.json` | —                  | 整个 JSON 文件是一个表单，`order` 小的排前面。                     |
-
-### 注意事项
-
-- **技术文章使用 MDX 源码编辑器**。标题、摘要和标签可在表单中编辑。修改正文时请保留已有的组件导入、JSX 和代码块。
-- **格式会被规范化**：CMS 读取文件后会重新序列化整个 frontmatter，键序、引号风格和空行不会保留。内容不会丢失，但**不要依赖具体的 YAML 排版**。
-- **图片上传到 `public/uploads/`**，文件名会被随机重命名。Markdown 里写 `/uploads/xxx.png` 这样的绝对路径。
-- **草稿不是保密机制**：仓库公开时，草稿源文件仍能在 GitHub 上看到。
-
-### 图片上传失败的两种原因
-
-Pages CMS 把图片当作一次 JSON 请求发出去，请求体里装着 base64 编码的图片。因此有两道坎：
-
-1. **体积上限（`413`）。** 托管版 CMS 跑在 Vercel 上，函数请求体上限约 4.5 MB。base64 会把图片撑大三分之一，所以**原图必须小于 3.3 MB**。手机照片通常远大于此，上传会直接失败，报 `Failed to upload file: 413`，仓库里什么都不会留下。
-2. **并发抢占。** 一次选中多张图时，CMS 会并发上传，每张都是一次独立的提交，于是它们互相抢占分支头，只有一张能成功，其余报 `is at <sha> but expected <sha>`。**一次传一张**即可。
-
-### 传大图：绕开 CMS 的上传接口
-
-`413` 是托管版 CMS 服务端的限制，**改 `.pages.yml` 解决不了**——上传路径根本不走配置文件。但如果想传手机原图，不必压到 3 MB 以下：脚本可以直接把文件提交到 GitHub，走 GitHub 自己的 API，体积上限高得多。
-
-```bash
-npm run image:upload -- ~/Pictures/IMG_1234.HEIC
-#   -> public/uploads/mvzyx4b5-8rg8x5ny.jpg
-#      741 KB, scaled to 2400px, quality 85
-#      commit 8fea874 on main
+```sh
+npm run image:prepare -- ~/Pictures/photo.HEIC
 ```
 
-几点说明：
+若要直接将图片提交到 GitHub，先完成 `gh auth login`，再运行下方命令。脚本会输出图片路径，可复制到正文中。处理 HEIC 需要本机安装支持 HEVC 解码的 ffmpeg。批量发布时逐张上传，可避免多个提交同时更新分支引起冲突。
 
-- **不需要压到 3 MB。** 只有「文件本身就大于 3 MB」时才会缩放，因为站点里图片只以几百像素宽的网格显示（`max-width: 33.75rem`），超大原图纯属浪费带宽。小于 3 MB 的图**原样提交**，像素和字节都不动。
-- **HEIC 自动转 JPEG**，因为 CMS 不接受这个扩展名。
-- **文件会出现在 CMS 的媒体库里**，可以像平常一样在碎碎念里选它。命名和提交信息都按 CMS 的惯例（`<时间戳>-<随机>.ext`、`media(images): create ...`），所以看不出来是脚本传的。
-- **一次只传一张**。绕开 CMS 也绕不开它那个分支头抢占的老问题；脚本本身是串行的，但如果你在 CMS 里同时编辑内容，仍可能撞车。
-- 需要 `gh auth login`（脚本从 GitHub CLI 读 token，不用自己配环境变量）。
-
-> `HEIC` 转换依赖 `ffmpeg`（已解码 HEVC）。`AVIF` 可由 sharp 直接读取，无需额外依赖。
-
-如果只是想**压小**再在 CMS 界面里上传，用另一个脚本：
-
-```bash
-npm run image:prepare -- ~/Pictures/IMG_1234.HEIC
-# -> ~/Pictures/IMG_1234.jpg  2000x1333 jpeg, 8 MB -> 715 KB
+```sh
+npm run image:upload -- ~/Pictures/photo.HEIC
 ```
 
-它保证产出的文件**不超过 3 MB**：先降质量，再缩小尺寸，直到满足预算为止。所以先跑脚本、再在 CMS 里上传，就不会再遇到 `413`。
+## 主题与许可
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                        | Action                                                                                                                            |
-| :----------------------------- | :-------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm install`                 | Installs dependencies                                                                                                             |
-| `pnpm dev`                     | Starts local dev server at `localhost:4321`                                                                                       |
-| `pnpm build`                   | Type-checks, builds the site, runs Pagefind indexing, and copies the index to `public/pagefind/`                                  |
-| `pnpm preview`                 | Preview your build locally, before deploying                                                                                      |
-| `pnpm sync`                    | Generates TypeScript types for all Astro modules. [Learn more](https://docs.astro.build/en/reference/cli-reference/#astro-sync).  |
-| `pnpm astro ...`               | Run CLI commands like `astro add`, `astro check`                                                                                  |
-| `pnpm image:prepare -- <file>` | Prepares an image for upload to Pages CMS: converts HEIC/AVIF to JPEG, scales it down, and compresses it under the CMS size limit |
-| `pnpm image:upload -- <file>`  | Commits an image straight to GitHub, bypassing the CMS upload size limit, and makes it available in the CMS media library         |
-
-## ✨ Feedback & Suggestions
-
-If you have any suggestions/feedback, you can contact me via [my email](mailto:satnaingdev+astropaper@gmail.com). Alternatively, feel free to open an issue if you find bugs or want to request new features.
-
-## 📜 License
-
-Licensed under the MIT License, Copyright © 2026
-
----
-
-Made with 🤍 by [Sat Naing](https://satnaing.dev) 👨🏻‍💻 and [contributors](https://github.com/satnaing/astro-paper/graphs/contributors).
+网站基于 Sat Naing 的 [AstroPaper](https://github.com/satnaing/astro-paper) 开发。主题的 MIT 许可见 [LICENSE](LICENSE)。
