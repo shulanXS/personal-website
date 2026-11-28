@@ -142,7 +142,7 @@ function drawRating(
     ctx.translate(0, -box.y - box.height / 2);
     ctx.fillStyle = "#828282";
     ctx.fill(outline, fillRule);
-    const fraction = Math.min(1, Math.max(0, Number(value) - index));
+    const fraction = Math.min(1, Math.max(0, Number(value) / 2 - index));
     ctx.beginPath();
     ctx.rect(box.x, box.y, box.width * fraction, box.height);
     ctx.clip();
@@ -159,7 +159,7 @@ function drawRating(
     y + (score.actualBoundingBoxAscent - score.actualBoundingBoxDescent) / 2;
   ctx.fillText(value, x, baseline);
   ctx.font = "400 17px " + family;
-  ctx.fillText(" / 5", x + score.width, baseline);
+  ctx.fillText(" / 10", x + score.width, baseline);
   ctx.restore();
 }
 

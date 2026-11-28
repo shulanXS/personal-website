@@ -3,7 +3,7 @@ title: 观后感：《楚门的世界》
 slug: chu-men-de-shi-jie
 type: review
 description: 楚门推开门时，第一次不知道明天的天气。屏幕外的人伸手换台，他却要用余生学习怎样走进一场真正的雨。
-rating: 4.9
+rating: "9.8"
 pubDatetime: 2025-12-23T07:21:00.000Z
 draft: false
 tags:

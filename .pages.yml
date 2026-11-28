@@ -349,14 +349,11 @@ content:
         label: 简介
         description: 用一两句自己的话写个人感受，避免套话或复述剧情。
       - name: rating
-        type: number
+        type: string
         required: false
         label: 作品评分 / 游戏评分 / 角色喜爱度
-        options:
-          min: 0
-          max: 5
-          step: 0.1
-        description: 0 到 5 分，按 0.1 分递增。游戏测评用手柄表示游玩体验，观后感用星级表示作品评价；角色分析用粉色心形表示我有多喜欢这个角色，不是人物塑造质量或道德评价。填写 0 显示 0.0，只有留空才不显示。
+        pattern: '^$|^(?:[0-9](?:\.[0-9])?|10(?:\.0)?)$'
+        description: 十分制，可留空。按输入格式展示，例如 8、8.0 或 8.5。
       - name: series
         type: string
         required: false

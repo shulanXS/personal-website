@@ -8,16 +8,10 @@ import config from "@/config";
 
 type Props = {
   /**
-   * The score, from one to five stars.
+   * The score out of ten, drawn across five symbols.
    *
-   * The scale is continuous: a score of 4.3 is four stars and three tenths
-   * of the fifth, and it is drawn that way. The number is the score itself
-   * — a `4.3` is four and three tenths of a star, not four stars and a
-   * third of a star of its own — and the fraction is worked out here
-   * rather than stored, so that the drawing and the number can never
-   * disagree.
    */
-  value: number;
+  value: string;
   /**
    * The size of the stars.
    *
@@ -58,20 +52,10 @@ const {
 
 const t = useTranslations(config.site.uiLang);
 
-/*
- * The score is clamped rather than trusted: a score that is out of range
- * would draw a number of stars that is not the number of stars, and the
- * drawing would be wrong in a way nobody would notice.
- */
-const score = Math.min(5, Math.max(0, value));
-const colorStrength = score === 5 ? 100 : score >= 4 ? 60 : 20;
+const score = Number(value);
+const colorStrength = score === 10 ? 100 : score >= 8 ? 60 : 20;
 
-/*
- * The score as it is written.
- *
- * Keep one decimal place, including the trailing zero of a whole score.
- */
-const written = score.toFixed(1);
+const written = value;
 
 /*
  * The stars, and how much of each one is filled.
@@ -80,8 +64,8 @@ const written = score.toFixed(1);
  * empty. A score of 4.3 therefore fills four stars and three tenths of
  * the fifth.
  */
-const whole = Math.floor(score);
-const fraction = score - whole;
+const whole = Math.floor(score / 2);
+const fraction = score / 2 - whole;
 
 const stars = Array.from({ length: 5 }, (_, index) => {
   const fill = index < whole ? 1 : index === whole ? fraction : 0;
@@ -122,7 +106,7 @@ const ariaLabel = formatTemplate(ratingLabel, dict, [written]);
     className,
   ]}
   style={`--rating-strength: ${colorStrength}%`}
-  data-rating-perfect={score === 5 || undefined}
+  data-rating-perfect={score === 10 || undefined}
   data-rating-symbol={symbol}
   role="img"
   aria-label={ariaLabel}

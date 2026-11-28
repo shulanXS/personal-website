@@ -3,7 +3,7 @@ title: 角色分析：《好想告诉你》黑沼爽子
 slug: hao-xiang-gao-shi-ni
 type: character
 description: 爽子说一句话，总要比旁人多花一点时间。好在有些心意迟迟才抵达，接住它的人也愿意等。
-rating: 5
+rating: "10"
 pubDatetime: 2025-03-07T14:40:00.000Z
 draft: false
 tags:

@@ -3,7 +3,7 @@ title: 观后感：《遗传厄运》《异教徒》
 slug: best-horror-films
 type: review
 description: 在一个家、一个村庄里，最熟悉的礼数也能令人背脊发凉。恐惧藏得最深的时候，连解释它的隐喻都显得多余。
-rating: 4.4
+rating: "8.8"
 pubDatetime: 2025-08-17T07:59:00.000Z
 draft: false
 tags:

@@ -313,7 +313,7 @@ const badgeCheck = await page.evaluate(() => {
   const badges = Array.from(document.querySelectorAll("svg.app-rating"));
   return badges.length > 0 && badges.every(badge => {
     const digits = Array.from(badge.querySelectorAll("[data-digit]"), el => el.dataset.digit);
-    return digits.length === 2 && badge.getAttribute("aria-label")?.includes(digits.join("."));
+    return digits.join("") === badge.dataset.i18nArgs && badge.getAttribute("aria-label")?.includes(digits.join("") + " / 10");
   });
 });
 check("评分方牌显示正确的艺术字数字", badgeCheck);

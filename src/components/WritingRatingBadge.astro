@@ -4,15 +4,22 @@ import { formatTemplate } from "@/i18n/format";
 import config from "@/config";
 
 type Props = {
-  value: number;
+  value: string;
   tone?: "default" | "character" | "game";
 };
 
 const { value, tone = "default" } = Astro.props;
 const t = useTranslations(config.site.uiLang);
-const score = Math.min(5, Math.max(0, value));
-const opacity = (30 + 10 * score) / 100;
-const written = score.toFixed(1);
+const score = Number(value);
+const opacity = (30 + 5 * score) / 100;
+const written = value;
+let labelWidth = 0;
+const characters = [...written].map(char => {
+  const x = labelWidth;
+  labelWidth += char === "." ? 6 : 12;
+  return { char, x };
+});
+labelWidth -= 2; // No letter spacing after the final digit.
 const dict = flatRuntimeTranslations[config.site.uiLang] ?? {};
 const symbols = {
   default: [
@@ -65,7 +72,11 @@ const glyphs = [
     rx="8"
     fill="currentColor"
     fill-opacity=".065"></rect>
-  <path d="M28.204706 15v13" stroke="currentColor" stroke-width=".8" opacity=".3"></path>
+  <path
+    d="M28.204706 15v13"
+    stroke="currentColor"
+    stroke-width=".8"
+    opacity=".3"></path>
   <svg
     x="9.712753"
     y="14.0504"
@@ -75,22 +86,32 @@ const glyphs = [
   >
     <path d={path} fill="currentColor" fill-rule="evenodd"></path>
   </svg>
-  <g transform={`translate(46.042353 21.5) scale(${score === 5 ? 1.02 : 0.865628}) translate(-28 -21)`}>
+  <g
+    transform={`translate(46.042353 21.5) scale(${written.length === 4 ? 0.72 : score === 10 ? 1.02 : 0.865628}) translate(${-labelWidth / 2} -7)`}
+  >
     {
-      [0, 2].map(index => (
-        <path
-          data-digit={written[index]}
-          transform={`translate(${index === 0 ? 15 : 31} 14)`}
-          d={glyphs[Number(written[index])]}
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.35"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-      ))
+      characters.map(({ char, x }) =>
+        char === "." ? (
+          <path
+            data-digit="."
+            transform={`translate(${x} 0)`}
+            fill="currentColor"
+            d="m2 10 1.35 1.35L2 12.7.65 11.35Z"
+          />
+        ) : (
+          <path
+            data-digit={char}
+            transform={`translate(${x} 0)`}
+            d={glyphs[Number(char)]}
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.35"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        )
+      )
     }
-    <path fill="currentColor" d="m28 24.1 1.35 1.35L28 26.8l-1.35-1.35Z"></path>
   </g>
 </svg>
 

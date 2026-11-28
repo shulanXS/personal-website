@@ -3,7 +3,7 @@ title: 角色分析：《人民的名义》高育良
 slug: gao-yu-liang
 type: character
 description: 高育良太懂得把话说圆。可当一个人能为每一步都找到道理，他还有没有机会听见自己心里的反对声？
-rating: 3.5
+rating: "7"
 pubDatetime: 2026-01-08T06:14:00.000Z
 draft: false
 tags:

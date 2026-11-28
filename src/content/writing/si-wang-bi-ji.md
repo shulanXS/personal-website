@@ -3,7 +3,7 @@ title: 观后感：《死亡笔记》
 slug: si-wang-bi-ji
 type: review
 description: 月每写下一个名字，下一次落笔便更容易一点。重看他与 L 的交锋，最令人不安的是那只手怎样渐渐不再迟疑。
-rating: 4.8
+rating: "9.6"
 pubDatetime: 2025-05-06T14:38:00.000Z
 draft: false
 tags:

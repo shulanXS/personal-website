@@ -3,7 +3,7 @@ title: 观后感：《命运石之门》
 slug: ming-yun-shi-zhi-men
 type: review
 description: 秋叶原的蝉声起初漫长得令人心急。等时间开始倒流，才知道最奢侈的愿望，竟是把那段无所事事的午后再过一遍。
-rating: 5
+rating: "10"
 pubDatetime: 2025-09-26T10:54:00.000Z
 draft: false
 tags:

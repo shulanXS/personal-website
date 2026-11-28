@@ -166,7 +166,7 @@ export default {
     essay: "Essay",
     review: "Review",
     game: "Game Reviews",
-    gameRatingAccessible: "Gameplay experience {{0}} / 5",
+    gameRatingAccessible: "Gameplay experience {{0}} / 10",
     character: "Character Analysis",
     playReview: "Game Review",
     short: "Short Story",
@@ -241,8 +241,8 @@ export default {
      * them would be told nothing at all. The name repeats the number, so
      * that the score is said as well as drawn.
      */
-    ratingAccessible: "Rating {{0}} / 5",
-    characterAffinityAccessible: "Character affection {{0}} / 5",
+    ratingAccessible: "Rating {{0}} / 10",
+    characterAffinityAccessible: "Character affection {{0}} / 10",
   },
   projects: {
     github: "GitHub",

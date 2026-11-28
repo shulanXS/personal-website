@@ -3,7 +3,7 @@ title: 观后感：《风骚律师》
 slug: feng-sao-lv-shi
 type: review
 description: 吉米花了许多年让所有人记住索尔。等到他终于肯说出自己的名字，那两个音节比任何一场辩护都难。
-rating: 4.9
+rating: "9.8"
 pubDatetime: 2025-09-12T07:12:00.000Z
 draft: false
 tags:

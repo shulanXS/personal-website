@@ -3,7 +3,7 @@ title: 观后感：《末代皇帝》
 slug: mo-dai-huang-di
 type: review
 description: 溥仪一生穿过许多扇门，门两边的人总替他决定他是谁。直到晚年以游客的身份回来，故宫才有了一条可以自己走的路。
-rating: 4.9
+rating: "9.8"
 pubDatetime: 2025-01-01T09:40:00.000Z
 draft: false
 tags:

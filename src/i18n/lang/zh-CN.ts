@@ -175,7 +175,7 @@ export default {
     essay: "随笔",
     review: "观后感",
     game: "游戏测评",
-    gameRatingAccessible: "游玩体验 {{0}} / 5",
+    gameRatingAccessible: "游玩体验 {{0}} / 10",
     character: "角色分析",
     playReview: "玩后感",
     short: "短篇",
@@ -250,8 +250,8 @@ export default {
      * them would be told nothing at all. The name repeats the number, so
      * that the score is said as well as drawn.
      */
-    ratingAccessible: "评分 {{0}} / 5",
-    characterAffinityAccessible: "角色喜爱程度 {{0}} / 5",
+    ratingAccessible: "评分 {{0}} / 10",
+    characterAffinityAccessible: "角色喜爱程度 {{0}} / 10",
   },
   projects: {
     github: "源码",
