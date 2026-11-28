@@ -2,7 +2,7 @@
 title: 观后感：《新蝙蝠侠》
 slug: xin-bian-fu-xia
 type: review
-description: 哥谭的长夜里，布鲁斯习惯让人看见他的影子便心生畏惧。直到有人需要牵着他的手走出去，他才懂得光该照向哪里。
+description: "开头的布鲁斯躲在地铁站的阴影里，等别人怕他。到了结尾，水还没退，他得站到人看得见的地方。我喜欢哥谭给他的这份新差事：先把眼前的人带出去。"
 rating: "9.6"
 pubDatetime: 2025-07-22T13:59:00.000Z
 draft: false

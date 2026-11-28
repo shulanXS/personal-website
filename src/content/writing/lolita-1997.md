@@ -2,7 +2,7 @@
 title: 观后感：《洛丽塔》
 slug: lolita-1997
 type: review
-description: 多年后重逢，亨伯特还想请多洛雷斯跟他走。我最想听清的，是她怎样回答。
+description: "亨伯特一开口，连配乐都像在替他求情。重逢那一场，我得提醒自己别只顾听他声音里的难过：多洛雷斯已经回答了，他究竟听进去几个字？"
 pubDatetime: 2025-06-13T07:55:00.000Z
 draft: false
 tags:

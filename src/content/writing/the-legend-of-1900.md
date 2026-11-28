@@ -2,7 +2,7 @@
 title: 观后感：《海上钢琴师》
 slug: the-legend-of-1900
 type: review
-description: 舷窗边短短的一次相望，后来成了一支辗转流传的曲子。1900 留在船上，那一刻的心动却独自上了岸。
+description: "船上有八十八个键，岸上那座城却望不到头。我能理解1900为什么没走下去，可想到世上能证明他来过的，竟只剩一张粘起来的旧唱片，还是觉得太贵了。"
 pubDatetime: 2025-01-30T14:22:00.000Z
 draft: false
 tags:

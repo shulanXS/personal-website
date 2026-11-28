@@ -2,7 +2,7 @@
 title: 观后感：《反叛的鲁路修》
 slug: fan-pan-de-lu-lu-xiu
 type: review
-description: 年少时只看见 Zero 戴上面具的风姿。再看鲁路修走到终局，才发现每一次胜利，都让可以直呼他名字的人少了一个。
+description: "小时候光顾着看 Zero 甩披风了。现在我更想听尤菲米娅把「行政特区」那条路讲完。偏偏到了真正值得争的时候，剧本替所有人掀了桌。"
 rating: "7.8"
 pubDatetime: 2025-07-26T06:24:00.000Z
 draft: false

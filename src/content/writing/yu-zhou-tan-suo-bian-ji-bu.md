@@ -2,7 +2,7 @@
 title: 观后感：《宇宙探索编辑部》
 slug: yu-zhou-tan-suo-bian-ji-bu
 type: review
-description: 唐志军带着宇宙那么大的问题上路，沿途尽是具体而狼狈的小事。走到最后，最值得轻声回答的，还是眼前这个人。
+description: "跟着唐志军抬了这么久的头，我也盼天上回一句话。可看他终于放下望远镜，肯在这片尘土里接着过日子，又觉得那一趟狼狈的远行到底没有白走。"
 rating: "9.2"
 pubDatetime: 2026-02-02T09:15:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 异乡与故土之间：一个赴美留学生的文化认同漫谈
 slug: yi-xiang-yu-gu-tu-zhi-jian
 type: essay
-description: 在异乡住得越久，看故乡的眼光也悄悄变了。两边都差的那半步，慢慢成了我可以站定、回望两岸的地方。
+description: "离开故土以后，我反而头一次看清自己原来站在哪里。在美国过日子，有些习惯慢慢改了，有些乡音却听得更清楚。如今我倒愿意在这半步之间多站一会儿。"
 pubDatetime: 2025-05-18T12:04:00.000Z
 draft: false
 tags:

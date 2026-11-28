@@ -2,7 +2,7 @@
 title: 观后感：《人民的名义》
 slug: ren-min-de-ming-yi
 type: review
-description: 饭桌上的话客气周全，谁该先动筷子却从来不用说出口。权力最深的痕迹，常留在人人已经习惯的礼数里。
+description: "抓人的场面总有个结束，饭局上那套眼色却没人收走。片尾曲响了，我还想着汉东那些客客气气的话：怎么关了电视，听起来也这么耳熟？"
 rating: "9.8"
 pubDatetime: 2026-01-07T13:14:00.000Z
 draft: false

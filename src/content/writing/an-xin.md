@@ -2,7 +2,7 @@
 title: 角色分析：《狂飙》安欣
 slug: an-xin
 type: character
-description: 许多年过去，安欣还站在那一步之前。旁人眼里近乎徒劳的坚持，究竟替多少人守住了退路？
+description: "每次快要替高启强说出「换了谁都一样」，我就想起安欣那头白发。二十年过去，总还有这么一个人，让这句话说不圆。"
 rating: "8.8"
 pubDatetime: 2025-01-07T09:23:00.000Z
 draft: false

@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 5
 status: completed
-description: 欠母亲的十五分钟，原来可以在记忆里停这么久。她第一次认真看他的眼睛，两个人各自藏着的往事才有了一次交会。
+description: "欠母亲的那十五分钟，我低着头才敢讲。她听完，用手指摸了摸笔记本的蓝封皮，很久才应了一声。有些话到这一步，已经用不着谁来宽慰谁了。"
 pubDatetime: 2025-09-23T08:03:00.000Z
 draft: false
 tags:

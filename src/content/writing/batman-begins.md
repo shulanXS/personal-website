@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：侠影之谜》
 slug: batman-begins
 type: review
-description: 码头上，穿着蝙蝠战衣的人认出了自己送出的旧外套。布鲁斯记得向穿衣人问好，那一刻，比面具先抵达的是一个人的目光。
+description: "布鲁斯挑中了自己最怕的东西，打算让哥谭的罪犯也尝尝滋味。我看着那身战衣一点点成形，心里却替他犯嘀咕：以后想脱下来，还由得他吗？"
 pubDatetime: 2025-11-22T08:01:00.000Z
 draft: false
 tags:

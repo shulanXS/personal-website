@@ -2,7 +2,7 @@
 title: 观后感：《异世界归来的舅舅》
 slug: yi-shi-jie-gui-lai-de-shu-shu
 type: review
-description: 舅舅记得住旧游戏的诀窍，却常认不出别人递来的好意。那些惹人发笑的误会里，藏着一个人遭遇冷眼太久之后的本能。
+description: "看舅舅拿世嘉游戏的经验闯异世界，我一开始笑得挺没心没肺。等他回到现代，对着旧游戏机掉眼泪，我才想起这十七年，两边的世界都没等过他。"
 rating: "9.4"
 pubDatetime: 2025-12-26T13:18:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 游戏测评：《黑神话：悟空》
 slug: hei-myth-xiang-wu-kong
 type: game
-description: 一段乐声便能唤起我记忆里的西游，亲手走过山路，又会为那些断开的线索怅然。神话落到脚下，自有它的回响与崎岖。
+description: "有些山门我愿意停下来多看一会儿，有些路绕第三遍就真有点烦了。正因为那声锣鼓一响我也会激动，放下手柄时，才更想把喜欢和遗憾都照实讲。"
 rating: "8.6"
 pubDatetime: 2025-02-12T10:54:00.000Z
 draft: false

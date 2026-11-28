@@ -2,7 +2,7 @@
 title: 观后感：《堀与宫村》
 slug: hori-miyamura
 type: review
-description: 堀与宫村最让我羡慕的时刻，都在相爱以后。一个人终于可以收起在人前的样子，另一个人还坐在身边。
+description: "我喜欢看堀和宫村已经在一起以后的日子。门一关，在学校里撑了一天的那个样子就可以放下了；两个人都不说话，也用不着谁来救场。"
 rating: "9"
 pubDatetime: 2025-10-23T07:46:00.000Z
 draft: false

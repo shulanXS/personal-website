@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 3
 status: completed
-description: 凌晨，止痛药起效前还有二十分钟。一碗没送出去的酸梅汤，盛着旁观者多想替人分担、却终究递不到痛处的心意。
+description: "离药起效还有二十分钟。我头一次嫌钟走得这么慢。后来站在水池前，看着镜子里那件白大褂，我连一碗没能递出去的酸梅汤都不知道该怎么解释。"
 pubDatetime: 2025-09-21T07:51:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《Hello！树先生》
 slug: hello-shu-xian-sheng
 type: review
-description: 树先生清醒时讨不到的一点敬意，偏在幻觉里得到了。看着他终于能抬起头，我却越来越难替他高兴。
+description: "树哥那只手总悬在半空，好像随便往哪儿放都碍着谁。看到后来，我竟不大忍心叫醒他。至少在梦里，别人喊他一声「树哥」，是真心的。"
 rating: "9.4"
 pubDatetime: 2025-10-08T09:41:00.000Z
 draft: false

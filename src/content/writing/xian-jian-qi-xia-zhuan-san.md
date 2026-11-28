@@ -2,7 +2,7 @@
 title: 观后感：《仙剑奇侠传三》
 slug: xian-jian-qi-xia-zhuan-san
 type: review
-description: 少年时只盼景天打赢最后一仗，重看却惦记起长卿与紫萱没喝下去的那碗水。原来最难放下的往往是胜负之外的事。
+description: "小时候恨不得景天赶紧把怪打完。如今重看，南诏雪地里两个人背过身端起碗的那一刻，我倒希望这场戏能再慢一点。有些舍不得，小时候还没尝过。"
 rating: "9.6"
 pubDatetime: 2026-02-19T12:50:00.000Z
 draft: false

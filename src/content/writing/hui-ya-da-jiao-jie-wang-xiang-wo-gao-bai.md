@@ -2,7 +2,7 @@
 title: 观后感：《辉夜大小姐想让我告白》
 slug: hui-ya-da-jiao-jie-wang-xiang-wo-gao-bai
 type: review
-description: 一场告白被演算成无数次攻守。等笑声过去，才听见两个人藏在胜负心底的同一句话：这样的我，你也会喜欢吗？
+description: "两个人把一句告白算得跟打仗一样，害我笑了好久。可真要赢有什么难的，一直不开口就行。难的是先认输，还敢让对方看见自己有多当真。"
 rating: "9.4"
 pubDatetime: 2025-09-06T08:38:00.000Z
 draft: false

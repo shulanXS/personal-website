@@ -2,7 +2,7 @@
 title: 观后感：《钢的琴》
 slug: gang-de-qin
 type: review
-description: 车间停了工，钢铁却还能在这群人手里发出琴声。时代给劳动标过价，很少肯停下来，听一听它的音色。
+description: "陈桂林把人喊回废车间造琴，手上那点老本事忽然又有了用处。琴声真从钢铁里响起来时，我才发现，自己盼着听这一声，也替这群人盼了好久。"
 rating: "9.2"
 pubDatetime: 2026-03-17T11:07:00.000Z
 draft: false

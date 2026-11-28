@@ -2,7 +2,7 @@
 title: 观后感：《大明王朝1566》
 slug: da-ming-wang-chao-1566
 type: review
-description: 庙堂上轻轻落下的一句话，到了田埂上，就是一家人整年的生计。重看这盘棋，我的目光总落在棋盘之外。
+description: "茶在朝堂上还没凉，话落到田里，已经够一家人吃一年的苦。重看这部剧，我常常顾不上猜谁赢了这一局，倒想问问这笔账最后记在了谁头上。"
 rating: "9.8"
 pubDatetime: 2025-05-04T10:27:00.000Z
 draft: false

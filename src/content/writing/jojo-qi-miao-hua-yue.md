@@ -2,7 +2,7 @@
 title: 观后感：《JOJO的奇妙冒险》
 slug: jojo-qi-miao-hua-yue
 type: review
-description: 绝境里，哪怕能力悬殊，只要还能多问一句规则究竟如何运作，命运便尚有一道可以撬动的缝。
+description: "替身能力越绕，我越乐意把战斗倒回去看一遍。可真叫我起鸡皮疙瘩的，有时就是明知赢面小得可怜，还有人站直了，说一句「我拒绝」。"
 rating: "9"
 pubDatetime: 2025-05-26T13:05:00.000Z
 draft: false

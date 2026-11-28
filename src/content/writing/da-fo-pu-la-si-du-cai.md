@@ -2,7 +2,7 @@
 title: 观后感：《大佛普拉斯》
 slug: da-fo-pu-la-si-du-cai
 type: review
-description: 一同吃过许多顿饭，菜埔才第一次走进肚财的小屋。原来离一个朋友最近的地方，也可能是他生前从未带你去过的天地。
+description: "法会办得越隆重，我越惦记大佛肚子里那几声响。诵经的人那么多，真有一个肯停下来听，肚财的命会不会稍微重一点？"
 pubDatetime: 2025-02-10T08:48:00.000Z
 draft: false
 tags:

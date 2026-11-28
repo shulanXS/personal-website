@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠大战超人：正义黎明》
 slug: bian-fu-xia-da-zhan-chao-ren-zheng-yi-li-ming
 type: review
-description: 当一个人仰头看见神，另一个人低头看见威胁，同一片天空便有了两种颜色。哥谭与大都会的距离，也许就隔着一次误认。
+description: "看了导演剪辑版，我才看清克拉克在哥谭追的是一条什么线索。等到两个人真打起来，我更想知道，布鲁斯手里那把已经举起来的刀，还能因为什么放下。"
 rating: "9.2"
 pubDatetime: 2026-01-10T09:09:00.000Z
 draft: false

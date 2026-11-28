@@ -2,7 +2,7 @@
 title: 观后感：《美国队长3：内战》
 slug: mei-guo-dui-zhang-3-nei-zhan
 type: review
-description: 协议还容得下辩论，西伯利亚的那段录像却只容得下一个失去父母的人。盾牌落地时，各自坚持的正义都沉得令人拿不动。
+description: "到了西伯利亚，那段录像一放，协议签不签已经没人顾得上了。我记得盾牌碰到水泥地的那一下：人以后也许还能站到一边，有些话却再讲不回去了。"
 rating: "9.6"
 pubDatetime: 2025-04-22T12:38:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 关于我的恋爱观：我的“非主流”底线，以及我为何绝不妥协
 slug: guan-yu-ai-qing-shen-ti-yu-qi-yue
 type: essay
-description: 我想从一句承诺谈起。两个人靠得越近，越需要知道彼此愿意交付什么，又有什么只因出于自愿才值得珍惜。
+description: "有些话最好在喜欢上一个人之前就说清楚。我对亲密和承诺有自己的尺度，也愿意把同一把尺子放回自己身上。若因此要一个人过，那也是我选的。"
 pubDatetime: 2025-11-01T11:11:00.000Z
 draft: false
 tags:

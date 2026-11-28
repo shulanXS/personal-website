@@ -2,7 +2,7 @@
 title: 我家的三条狗与别人餐桌上的狗肉
 slug: san-tiao-gou-yu-bie-ren-de-can-zhuo
 type: essay
-description: 我依然会好好照料家里的三条狗，直到它们老去。那是我的选择，也是我与这三条具体生命之间的契约。
+description: "我答应照顾的，是家里这三条会老、会等我回来的狗。这份感情越具体，我越不愿拿它当一把尺子，隔着千里去量一个陌生人的餐桌。"
 pubDatetime: 2025-03-23T06:33:00.000Z
 draft: false
 tags:

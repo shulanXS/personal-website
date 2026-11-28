@@ -2,7 +2,7 @@
 title: 观后感：《超脱》
 slug: chao-tuo
 type: review
-description: 亨利总想给自己留一点距离，可一旦看清另一张脸上的孤独，走开也就成了一种选择。
+description: "亨利很懂得怎样从一间教室抽身。可他看见了梅瑞狄斯，往后即使照旧关门走人，也再没有初来时那样轻松了。"
 rating: "9"
 pubDatetime: 2025-04-10T08:14:00.000Z
 draft: false

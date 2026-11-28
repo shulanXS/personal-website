@@ -2,7 +2,7 @@
 title: 观后感：《混沌武士》
 slug: hun-dun-wu-shi
 type: review
-description: 三个人同行时，绕路也是好时光。直到片尾曲响起，才忽然明白，那些看似耽搁了行程的日子，本来就是整段旅程。
+description: "三个人在荒郊野外走了那么久，我最舍不得的，偏偏是那些看不出赶了多少路的日子。散伙以后，再走同一条乡间小路，还能遇上谁呢？"
 rating: "9.6"
 pubDatetime: 2025-04-26T14:14:00.000Z
 draft: false

@@ -6,7 +6,7 @@ series: 雪落江川
 chapterNumber: 1
 status: completed
 cover: ../../assets/covers/xue-luo-jiang-chuan.png
-description: 十一月的南方病房里，实习生第一次被托付去留意一个同龄人。病历上的年龄只有两位数字，抬眼相见，却是两种截然不同的明天。
+description: "十一月，我揣着一本卷边的实习手册进了312病房。给跟我同岁的姑娘清理死皮时，镊子捏得手都僵了。手册里没写，进门第一眼，该先看病历还是看她。"
 pubDatetime: 2025-09-19T09:09:00.000Z
 draft: false
 tags:

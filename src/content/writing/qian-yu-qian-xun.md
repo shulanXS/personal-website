@@ -2,7 +2,7 @@
 title: 观后感：《千与千寻》
 slug: qian-yu-qian-xun
 type: review
-description: 汤屋把千寻的名字收走，只许她以工作换取栖身之地。她还记得怎样善待一个陌生人，也就留住了回家的线索。
+description: "汤屋还是那座汤屋，画面一格没改。小时候跟着千寻一路慌慌张张地跑，如今再进去，反倒想在那些安静下来的地方多坐一会儿。"
 rating: "9.8"
 pubDatetime: 2025-05-20T07:25:00.000Z
 draft: false

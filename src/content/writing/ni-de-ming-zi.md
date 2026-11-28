@@ -2,7 +2,7 @@
 title: 观后感：《你的名字。》
 slug: ni-de-ming-zi
 type: review
-description: 三年的时差横在两个人之间，名字先从记忆里褪去，寻找的念头却留了下来。人有时会先认出一份思念，才认出对方。
+description: "这回电车没把故事带走。两个连名字都想不起来的人，到底还是回了头。我喜欢新海诚这一点私心：有些遗憾尝过一次，已经够了。"
 rating: "9.4"
 pubDatetime: 2025-06-05T10:33:00.000Z
 draft: false

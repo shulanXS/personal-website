@@ -2,7 +2,7 @@
 title: 观后感：《狩猎》
 slug: the-hunt-2012
 type: review
-description: 圣诞夜的教堂里，卢卡斯等一个老朋友抬眼看他。当一个人已被众人的目光定了罪，两双眼睛还认得出从前的交情吗？
+description: "教堂里，卢卡斯只想让认识自己多年的人抬头看一眼。等他真能在人群里照常走动了，林子里那声枪响，又把我刚刚放下的心提了起来。"
 pubDatetime: 2025-07-15T09:43:00.000Z
 draft: false
 tags:

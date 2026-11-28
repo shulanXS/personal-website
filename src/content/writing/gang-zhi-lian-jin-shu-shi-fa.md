@@ -2,7 +2,7 @@
 title: 观后感：《钢之炼金术师FA》
 slug: gang-zhi-lian-jin-shu-shi-fa
 type: review
-description: 炼金术能算清一场交换，却算不出人该为谁付出。兄弟俩走得越远，那个看似严密的等式里，容得下的东西反而越少。
+description: "「等价交换」四个字，小时候听着多痛快，仿佛天底下的事都有账可算。跟兄弟俩走到最后，最让我服气的，倒是他们终于肯用自己的双腿往前走了。"
 rating: "9.6"
 pubDatetime: 2025-08-11T13:34:00.000Z
 draft: false

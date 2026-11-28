@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 6
 status: completed
-description: 五件还想做的事写在纸上，风从锁不严的窗缝里进来。人能够留给明天的，除了愿望，还有希望被谁记住的心情。
+description: "她看着床头那只旧怀表，算自己还剩下什么。我却一心想着明早推开门，桂花香先进去，她会不会闻见就笑。我们说的都是明天，心里过的好像是不同的钟。"
 pubDatetime: 2025-09-24T09:21:00.000Z
 draft: false
 tags:

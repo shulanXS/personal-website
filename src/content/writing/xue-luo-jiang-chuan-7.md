@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 7
 status: completed
-description: 桂花赤豆元宵还在，窗却终于关上了。七天前只是病历上的一个名字，如今再轻轻唤起，已经需要用尽力气。
+description: "昨晚走廊的灯关了，她写自己有一点害怕。今天医院又照常忙起来，连日出都没迟。我二十二岁的那一年，却有一部分一直没能从昨晚走出来。"
 pubDatetime: 2025-09-25T13:01:00.000Z
 draft: false
 tags:

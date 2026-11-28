@@ -2,7 +2,7 @@
 title: 角色分析：《赛博朋克：边缘行者》露西
 slug: lu-xi-lucy
 type: character
-description: 露西终于站上月球，脚下是梦寐以求的远方。可愿望成真的那一刻，她最想靠近的人却留在了地球上。
+description: "露西终于站到了月球上，阳光照得面罩发亮。我曾经那么盼着她逃出去，真到了这一天，才发现她买得起这张票的时候，最想同行的那个人已经不在了。"
 rating: "9.8"
 pubDatetime: 2025-02-03T07:05:00.000Z
 draft: false

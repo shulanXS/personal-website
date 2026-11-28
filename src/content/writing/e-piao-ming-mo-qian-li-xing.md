@@ -2,7 +2,7 @@
 title: 游戏测评：《饿殍：明末千里行》
 slug: e-piao-ming-mo-qian-li-xing
 type: game
-description: 一路看着满穗长大，直到放下手柄，我才觉出这两个字的分量。在那个连明天都难以想象的年月，她竟然还有后来。
+description: "洛阳城里的选项，我过些年多半会忘。可那个在路上装哑巴的小姑娘，后来竟也有了长大的模样。写到这儿我才明白，通关那晚自己究竟在哭什么。"
 pubDatetime: 2025-07-14T14:08:00.000Z
 draft: false
 tags:

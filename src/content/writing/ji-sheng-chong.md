@@ -2,7 +2,7 @@
 title: 观后感：《寄生虫》
 slug: ji-sheng-chong
 type: review
-description: 雨水顺着台阶往下流，气味却跟着人走进客厅。同一座城里，有人欣赏雨景，有人要下楼捞起自己的生活。
+description: "基宇在半地下室认真算着买房的钱，我比他先知道那笔数算不拢。可看着那扇贴地的小窗，我连劝他别算了都觉得残忍。"
 rating: "9.8"
 pubDatetime: 2025-09-15T06:44:00.000Z
 draft: false

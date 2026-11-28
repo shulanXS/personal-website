@@ -2,7 +2,7 @@
 title: 游戏测评：《上古卷轴5：天际》
 slug: shang-gu-juan-ax-5-tian-jie
 type: game
-description: 雪漫城外的路走过无数遍，我仍愿意再走一次。天际省最珍贵的自由，是巨龙还在远处盘旋，而我今天只想沿溪采花。
+description: "又换了个整合包，开头还是那辆囚车。轮子压过雪地，对面的人照例招呼我醒醒。别的游戏开新档是重来，天际省这一声，我每次听都像回家。"
 rating: "10"
 pubDatetime: 2025-10-07T11:21:00.000Z
 draft: false

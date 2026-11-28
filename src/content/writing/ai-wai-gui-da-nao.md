@@ -2,7 +2,7 @@
 title: 从“工具”到“外挂大脑”：AI是如何一步步接管我的生活与思考的
 slug: ai-wai-gui-da-nao
 type: essay
-description: 每当我先向 AI 发问，一个更慢的问题就退到了身后：若把犹疑也交给它，那个作决定的人还剩下多少自己的声音？
+description: "现在连一句话该怎么说，我都习惯先问 AI。偶尔手指停在回车键上，我倒想听听，那个还没来得及被润色的自己，本来打算说什么。"
 pubDatetime: 2025-06-12T12:08:00.000Z
 draft: false
 tags:

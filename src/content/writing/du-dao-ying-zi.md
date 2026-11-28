@@ -2,7 +2,7 @@
 title: 角色分析：《碧蓝之海》毒岛樱子
 slug: du-dao-ying-zi
 type: character
-description: 毒岛樱子肯承认自己的嫉妒，也肯承担开口之后的难堪。她身上最动人的一点，是喜欢一个人时还保有自己的棱角。
+description: "论胜算，樱子早该收手了。可喜欢一个人，难道也要等到怎么算都不吃亏才开口？她明知道自己可能输，还肯拿真心去碰一回壁，我偏心她就为这个。"
 rating: "9.4"
 pubDatetime: 2025-10-21T06:35:00.000Z
 draft: false

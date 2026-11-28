@@ -2,7 +2,7 @@
 title: 观后感：《这个杀手不太冷》
 slug: zhe-ge-sha-shou-bu-tai-leng
 type: review
-description: 里昂带着一盆植物辗转而居，后来有人替它寻到泥土。两个孤独的人曾短暂相依，竟也给世上某样东西留下了根。
+description: "里昂把那盆植物搬来搬去，自己也一直没能在什么地方扎根。最后泥土接住了它，我才后知后觉：能让一个孩子安稳地长大，对这个人来说已经是件多么奢侈的事。"
 rating: "9.6"
 pubDatetime: 2025-04-17T14:35:00.000Z
 draft: false

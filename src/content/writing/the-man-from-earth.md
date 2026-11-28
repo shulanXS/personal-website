@@ -2,7 +2,7 @@
 title: 观后感：《这个男人来自地球》
 slug: the-man-from-earth
 type: review
-description: 一场告别谈到一万多年前，约翰也有记不清、答不上的事。正是这些空白，让漫长得近乎神话的一生有了人的尺度。
+description: "一屋子教授问了约翰一晚上一万多年的事。我听到最后，最想知道的反倒是件小事：这个每过十年就收拾行李的人，这一次肯不肯多留几天？"
 pubDatetime: 2025-11-03T08:00:00.000Z
 draft: false
 tags:

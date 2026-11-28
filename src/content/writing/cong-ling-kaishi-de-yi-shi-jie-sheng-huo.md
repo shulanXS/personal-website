@@ -2,7 +2,7 @@
 title: 角色分析：《Re：从零开始的异世界生活》菜月昴
 slug: cong-ling-kaishi-de-yi-shi-jie-sheng-huo
 type: character
-description: 菜月昴拼命想让别人看见自己的价值。等那些逞强的话终于说尽，他才有机会相信，空着手也可以向人求助。
+description: "我们管这叫读档，菜月昴却得把每一次都活一遍。想通这一层，再看那个穿运动服的少年乱了方寸，我就没那么容易嫌他丢人了。"
 rating: "9"
 pubDatetime: 2025-07-28T07:59:00.000Z
 modDatetime: 2025-08-04T07:59:00.000Z

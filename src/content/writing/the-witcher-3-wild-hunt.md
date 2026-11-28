@@ -2,7 +2,7 @@
 title: 游戏测评：《巫师3：狂猎》
 slug: the-witcher-3-wild-hunt
 type: game
-description: 沿着一只锅底追下去。
+description: "那个暑假我把游戏卸了又下，真没少嫌它的战斗别扭。可后来评别的 RPG，我总不自觉拿它来比。好些东西都是这样，当时净顾着挑刺，过后才知道它留下了把尺子。"
 pubDatetime: 2026-01-24T10:40:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《甄嬛传》
 slug: zhen-huan-zhuan-re-shou-ji
 type: review
-description: 年少时一心盼甄嬛赢，重看才发觉，每赢一步，她能与之分享的人便少一个。走到最高处，那份安静已有了寒意。
+description: "以前一心盼甄嬛再赢一局，现在却老在数，她身边还剩下几个人。宫里每把椅子仿佛都有价钱，等终于坐到最高那把，想说句心里话，竟也得先四下看看。"
 rating: "9.8"
 pubDatetime: 2025-07-24T07:07:00.000Z
 draft: false

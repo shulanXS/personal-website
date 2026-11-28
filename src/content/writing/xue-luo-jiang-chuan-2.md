@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 2
 status: completed
-description: 两颗青柠檬，一本翻旧的唐诗。病房里的日子原来也能用这些小事计量，用一个人进门时先看向谁的眼睛计量。
+description: "两颗青柠檬摆在床头，亮得跟这间病房不大相称。我还在为自己刚才的笨拙难堪，她倒先说了声谢谢，说柠檬很好闻。"
 pubDatetime: 2025-09-20T10:23:00.000Z
 draft: false
 tags:

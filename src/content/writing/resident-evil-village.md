@@ -2,7 +2,7 @@
 title: 游戏测评：《生化危机8：村庄》
 slug: resident-evil-village
 type: game
-description: 贝内文托宅邸里的空背包。
+description: "到了贝内文托宅邸，我习惯性地翻背包，里面竟是空的。玩到黑屏上「父亲的故事结束了」那句，我才想明白，一路担心失去的究竟是什么。"
 pubDatetime: 2025-11-10T07:20:00.000Z
 draft: false
 tags:

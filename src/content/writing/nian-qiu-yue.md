@@ -2,7 +2,7 @@
 title: 角色分析：《雍正王朝》年秋月
 slug: nian-qiu-yue
 type: character
-description: 年秋月看得清自己的处境，也看得见每个人的为难。她替那么多人留了余地，轮到自己，却连转身的地方都所剩无几。
+description: "重看年秋月，我总替她着急：这个人的难处她懂，那个人的体面她也顾，怎么偏偏不肯替自己多说一句？可她若真学会了算计，大概也就不再是我惦记的那个人了。"
 rating: "10"
 pubDatetime: 2025-07-08T10:59:00.000Z
 draft: false

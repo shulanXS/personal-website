@@ -2,7 +2,7 @@
 title: 观后感：《纸牌屋》
 slug: zhi-pai-wu-guan-hou-shi
 type: review
-description: 弗兰克把通往高位的每一步都算得精彩。看惯了中式权谋里那些欲言又止的时刻，我更想知道，一个人算不到自己的地方在哪里。
+description: "弗兰克对着镜头说话的时候，我是愿意听的。可看他好几次亲自动手替权谋收场，又难免失望：那么大一盘棋，怎么走到紧要处，总得靠推人一把？"
 rating: "6"
 pubDatetime: 2025-04-30T13:12:00.000Z
 draft: false

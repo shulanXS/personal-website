@@ -2,7 +2,7 @@
 title: 观后感：《小偷家族》
 slug: shoplifters
 type: review
-description: 一家人挤在屋檐下，听见了看不见的烟花。那几秒钟里，谁也无需拿出一纸证明，说明自己为什么属于身旁的人。
+description: "那年夏天，他们连烟花都只能挤在走廊里听。偏是这么寒酸的一段好日子，让一个后来又回到原处的孩子知道，原来家里的日子也可以有另一种过法。"
 pubDatetime: 2025-10-16T07:06:00.000Z
 draft: false
 tags:

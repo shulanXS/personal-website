@@ -2,7 +2,7 @@
 title: 观后感：《白夜行》
 slug: byakuyako-2006
 type: review
-description: 亮司与雪穗走过同一条街，却要把相识活成擦肩。白昼如此明亮，两个人竟只能借彼此的影子藏身。
+description: "雪穗终于可以正大光明地走上去了。想到那个替她把路清出来的人，我实在说不出这段关系有多浪漫。她得到了想要的白天，往后还有谁能和她一起晒太阳？"
 pubDatetime: 2025-04-20T14:10:00.000Z
 draft: false
 tags:

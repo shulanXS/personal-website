@@ -2,7 +2,7 @@
 title: 观后感：《末代皇帝》
 slug: mo-dai-huang-di
 type: review
-description: 溥仪一生穿过许多扇门，门两边的人总替他决定他是谁。直到晚年以游客的身份回来，故宫才有了一条可以自己走的路。
+description: "虫子从罐口爬出来，转眼大殿里就挤满了听讲解的游客。我还在找刚才那个老人，导游已经把他的一生说过去了。人走得真快，哪怕他当过皇帝。"
 rating: "9.8"
 pubDatetime: 2025-01-01T09:40:00.000Z
 draft: false

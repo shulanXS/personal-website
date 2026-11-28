@@ -2,7 +2,7 @@
 title: 观后感：《绝命毒师》
 slug: jue-ming-du-shi
 type: review
-description: 沃尔特说了太多次为了家人。等这句话终于说不下去，留在沉默里的，才是他最舍不得放手的自己。
+description: "老白临了看向那套制毒设备的眼神，我很难忘。闹到这个地步，总算有一门手艺能让他觉得自己这辈子没白过。偏偏为了这么一点体面，账单长得叫人不敢细看。"
 rating: "9.8"
 pubDatetime: 2025-08-15T06:43:00.000Z
 draft: false

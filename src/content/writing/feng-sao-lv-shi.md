@@ -2,7 +2,7 @@
 title: 观后感：《风骚律师》
 slug: feng-sao-lv-shi
 type: review
-description: 吉米花了许多年让所有人记住索尔。等到他终于肯说出自己的名字，那两个音节比任何一场辩护都难。
+description: "索尔那身行头，吉米穿了六季才穿得那么合身。到最后，只为了在别人面前重新报一次自己的名字，他竟得拿余生去换。"
 rating: "9.8"
 pubDatetime: 2025-09-12T07:12:00.000Z
 draft: false

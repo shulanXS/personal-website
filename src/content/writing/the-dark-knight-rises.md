@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：黑暗骑士崛起》
 slug: the-dark-knight-rises
 type: review
-description: 隔着咖啡馆的桌子看见彼此，阿尔弗雷德终于可以不起身问候。有一种牵挂，要到自己不再被需要时才算圆满。
+description: "隔着咖啡馆的桌子，阿尔弗雷德看见布鲁斯还好好活着，就够了。我很喜欢他们没走过去寒暄。哥谭尽可以留着蝙蝠侠，那张桌旁的人终于能过自己的下午。"
 pubDatetime: 2025-11-24T14:43:00.000Z
 draft: false
 tags:

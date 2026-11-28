@@ -2,7 +2,7 @@
 title: 观后感：《海边的曼彻斯特》
 slug: manchester-by-the-sea
 type: review
-description: 几包冷冻食品从冰箱里掉出来，帕特里克撑住了一整天的平静也跟着散落。悲伤有时要等到这样一件小事，才找得到入口。
+description: "李说要在波士顿多租一间房，我听到这儿比听一句「我好多了」还难受。他还是回不了曼彻斯特，可他愿意给另一个人留一张床了。"
 pubDatetime: 2025-10-05T11:55:00.000Z
 draft: false
 tags:
