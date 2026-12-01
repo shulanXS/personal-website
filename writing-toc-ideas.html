@@ -33,7 +33,10 @@
 @media(pointer:coarse){:is(.beads,.orbit) .rail::before{top:22px;bottom:22px}}.spine .rail{--accent:#805536;--paper:#fffefa;right:7px;padding:5px 6px;max-height:90%;width:100px;overflow:auto;display:block;scrollbar-width:thin}
 .spine .rail::before{display:none}.spine .rail>a,.spine .outline-sub{border-right:1px solid color-mix(in srgb,var(--accent) 35%,var(--paper));padding-right:10px}.spine .rail>a::after{position:absolute;right:-4px;box-sizing:border-box;background:var(--paper);border-color:var(--accent)}.spine .rail>a[aria-current]::after{background:var(--accent);outline-color:color-mix(in srgb,var(--accent) 18%,var(--paper))}
 .spine .outline-sub a{display:block;white-space:normal;text-align:right;min-height:0;padding:4px 0;font-size:11px}.spine .outline-sub a::after{display:none}
-@media(prefers-color-scheme:dark){.spine .stage{background:#17191b;color:#eee}.spine .rail{--accent:#d3aa86;--paper:#17191b;--muted:#bec3c1}.spine .paper small,.spine .paper p{color:#bcc0bd}}</style></head><body><main><header><div><h1>页边刻度</h1><p>对照串珠和分档色标的四种变化。点档名或刻度即可试跳。</p></div></header><nav class="views" aria-label="筛选设计"><button data-view="round">本轮对照</button><button data-view="all">全部款式</button><button data-view="picked" class="filter">我的候选</button></nav><div class="grid"></div><p id="empty" hidden>尚未加入候选。切回全部款式即可挑选。</p></main>
+@media(prefers-color-scheme:dark){.spine .stage{background:#17191b;color:#eee}.spine .rail{--accent:#d3aa86;--paper:#17191b;--muted:#bec3c1}.spine .paper small,.spine .paper p{color:#bcc0bd}}.glass .rail{display:block;right:8px;width:98px;max-height:90%;overflow:auto;scrollbar-width:thin;border:1px solid #80553639;border-radius:19px;background:#fffaf4ee;--accent:#805536;--on-accent:#fffaf5}
+.glass .rail>a[aria-current]{color:var(--on-accent)}.glass .outline-sub{margin:4px 3px 6px 5px;border-left:1px solid #aa927a}.glass .outline-sub a{display:block;white-space:normal;text-align:left;padding:4px 6px;font-size:11px;min-height:0}.glass .stage{background:#fffefa}
+@media(prefers-color-scheme:dark){.glass .stage{background:#191d29;color:#eaedf3}.glass .paper small,.glass .paper p{color:#bec3c1}.glass .rail{--accent:#d3aa86;--on-accent:#261e19;--muted:#e1dbd6;background:#2a3145ed}}.glass .paper{width:calc(100% - 20px)}.glass details{position:absolute;right:12px;bottom:12px}.glass summary{display:block;list-style:none;background:#805536;color:#fffaf5;border-radius:40px;padding:9px 18px;cursor:pointer;box-shadow:0 3px 12px #34281824}.glass summary::-webkit-details-marker{display:none}.glass details .rail{top:auto;bottom:calc(100% + 7px);right:0;transform:none;width:180px;max-height:205px;border-radius:14px}
+@media(prefers-color-scheme:dark){.glass summary{background:#d3aa86;color:#261e19}}</style></head><body><main><header><div><h1>页边刻度</h1><p>试用棕色目录胶囊，或与之前的款式对照。点档名或刻度即可试跳。</p></div></header><nav class="views" aria-label="筛选设计"><button data-view="round">本轮对照</button><button data-view="all">全部款式</button><button data-view="picked" class="filter">我的候选</button></nav><div class="grid"></div><p id="empty" hidden>尚未加入候选。切回全部款式即可挑选。</p></main>
 <script>
 const designs=[
  ['original','原版短线','最初的对照款。灰绿短线靠右，当前档位的线更长。'],
@@ -45,7 +48,7 @@ const designs=[
  ['index','数字索引','等宽两位数靠边排齐，当前页码以深底反白。'],
  ['fold','折角纸签','六枚沙色小签贴近页边，当前一枚向内探出。'],
  ['wash','荧光笔','一笔微斜的浅绿色底纹划过当前档名。'],
- ['glass','磨砂竖胶囊','六个入口收在同一条半透明浮轨内，深色滑块标记位置。'],
+ ['glass','棕色目录胶囊','点右下角的「目录」打开大纲，再点章节查看子标题。'],
  ['arrow','铅字箭头','档名左齐，一枚小箭头在留白处指向当前行。'],
  ['level','分档色标','每档有自己的低饱和色，当前色标纵向拉长。'],
  ['beads','彩色串珠','沿用 06 的连线，每一站换成独立档色，当前节点多一圈细环。'],
@@ -56,7 +59,7 @@ const designs=[
 const titles=['夯','顶级','人上人','NPC','拉完了','最后'];
 const excerpts=['伪命题、底层前提置换、因果倒置','时间型密室、监视密室、心理密室和无足迹犯罪','交换杀人、雇佣犯罪、借刀杀人和普通共犯','低配机械密室、冰块、干冰和自动消失装置','空降双胞胎、空降共犯、空降暗道','回看六个章节，对照各档里的诡计。'];
 const grid=document.querySelector('.grid'),filter=document.querySelector('.filter');
-const round=['spine','beads','orbit','level','pebbles','ribbons'];
+const round=['glass','spine','beads','orbit','level','pebbles','ribbons'];
 let view='round',picks=new Set();
 try{const data=JSON.parse(localStorage.getItem('toc-gallery-picks')||'[]');if(Array.isArray(data))picks=new Set(data.filter(id=>designs.some(d=>d[0]===id)))}catch{}
 function refresh(){
@@ -85,7 +88,7 @@ for(const [index,[id,name,desc]] of designs.entries()){
   a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();reader.scrollTop+=heads[i].getBoundingClientRect().top-reader.getBoundingClientRect().top-10;sync()};
   rail.append(a);
  });
- if(id==='spine'){
+ if(id==='spine'||id==='glass'){
   const samples=[['伪命题、底层前提置换、因果倒置','高级叙述性诡计'],['时间型密室、监视密室、心理密室和无足迹犯罪','建筑诡计、空间错位和不可能消失'],['交换杀人、雇佣犯罪、借刀杀人和普通共犯'],['低配机械密室','冰块、干冰和自动消失装置'],['空降双胞胎、空降共犯、空降暗道'],[]];
   [...rail.children].forEach((parent,i)=>{
    const subtitles=samples[i];if(!subtitles.length)return;
@@ -102,6 +105,13 @@ for(const [index,[id,name,desc]] of designs.entries()){
    const link=e.target.closest('a');if(link?.parentElement!==rail)return;
    rail.querySelectorAll('.outline-sub').forEach(list=>{list.hidden=list.previousElementSibling!==link;list.previousElementSibling.setAttribute('aria-expanded',String(!list.hidden))});
   });
+ }
+ if(id==='glass'){
+  const disclosure=document.createElement('details');
+  const toggle=document.createElement('summary');toggle.textContent='目录';
+  rail.before(disclosure);disclosure.append(toggle,rail);
+  card.addEventListener('keydown',e=>{if(e.key==='Escape'&&disclosure.open){disclosure.open=false;toggle.focus()}});
+  document.addEventListener('pointerdown',e=>{if(disclosure.open&&!disclosure.contains(e.target))disclosure.open=false});
  }
  sync();reader.addEventListener('scroll',sync,{passive:true});
  card.querySelector('.pick').onclick=()=>{if(picks.has(id))picks.delete(id);else picks.add(id);try{localStorage.setItem('toc-gallery-picks',JSON.stringify([...picks]))}catch{}refresh()};

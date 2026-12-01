@@ -13,7 +13,17 @@ for (const heading of headings) {
 ---
 
 <writing-outline>
-  <nav aria-label={label} data-pagefind-ignore>
+  <button
+    type="button"
+    popovertarget="writing-outline-panel"
+    data-pagefind-ignore>目录</button
+  >
+  <nav
+    id="writing-outline-panel"
+    popover="auto"
+    aria-label={label}
+    data-pagefind-ignore
+  >
     {
       groups.map(({ parent, children }, i) => (
         <div class="chapter">
@@ -40,65 +50,80 @@ for (const heading of headings) {
   </nav>
 </writing-outline>
 <style>
-  :global([data-theme="dark"]) writing-outline {
-    --outline-accent: #d3aa86;
-  }
   writing-outline {
     --outline-accent: #805536;
-    display: block;
-    position: sticky;
-    top: 15vh;
-    align-self: start;
-    max-height: 74vh;
+    --outline-on-accent: #fffaf5;
+    --inset-right: max(1rem, env(safe-area-inset-right));
+    --inset-bottom: max(1rem, env(safe-area-inset-bottom));
+    position: fixed;
+    right: var(--inset-right);
+    bottom: var(--inset-bottom);
+    z-index: 30;
+  }
+  button {
+    min-height: 44px;
+    padding: 0.55rem 1.3rem;
+    border-radius: 99px;
+    background: var(--outline-accent);
+    color: var(--outline-on-accent);
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 12px #34281824;
+  }
+  nav {
+    position: fixed;
+    inset: auto var(--inset-right) calc(var(--inset-bottom) + 3.25rem) auto;
+    width: min(17rem, calc(100vw - 2rem));
+    max-height: min(62dvh, 30rem);
+    margin: 0;
     overflow: auto;
     overscroll-behavior: contain;
     scrollbar-width: thin;
+    border: 1px solid color-mix(in srgb, var(--outline-accent) 23%, transparent);
+    border-radius: 1rem;
+    background: var(--surface-raised);
+    color: var(--foreground);
+    box-shadow: 0 8px 26px #34281826;
+  }
+  :global([data-theme="dark"]) writing-outline {
+    --outline-accent: #d3aa86;
+    --outline-on-accent: #261e19;
   }
   nav {
-    padding: 0.5rem;
+    padding: 0.3rem;
     font-size: 0.78rem;
     line-height: 1.45;
   }
-  .chapter {
-    position: relative;
-    padding-right: 0.8rem;
-    border-right: 1px solid
-      color-mix(in srgb, var(--outline-accent) 30%, var(--background));
+  .chapter + .chapter {
+    margin-top: 0.15rem;
   }
   a {
     display: block;
-    text-align: right;
-    padding: 0.42rem 0;
     overflow-wrap: anywhere;
   }
-  .parent::after {
-    content: "";
-    position: absolute;
-    right: -0.23rem;
-    top: 0.8rem;
-    width: 0.42rem;
-    height: 0.42rem;
-    border-radius: 50%;
-    background: var(--background);
-    border: 1px solid color-mix(in srgb, var(--outline-accent) 55%, var(--background));
-  }
-  .parent[data-active]::after {
-    background: var(--outline-accent);
-    border-color: var(--outline-accent);
-    outline: 3px solid color-mix(in srgb, var(--outline-accent) 18%, var(--background));
+  .parent {
+    padding: 0.42rem 0.35rem;
+    text-align: center;
+    border-radius: 1rem;
   }
   a:hover,
-  a[aria-current],
-  .parent[data-active] {
+  ul a[aria-current] {
     color: var(--outline-accent);
   }
+  .parent:hover {
+    background: color-mix(in srgb, var(--outline-accent) 10%, transparent);
+  }
   .parent[data-active] {
+    color: var(--outline-on-accent);
+    background: var(--outline-accent);
     font-weight: 650;
   }
   ul {
-    margin: 0;
-    padding: 0;
+    margin: 0.3rem 0.15rem 0.5rem 0.4rem;
+    padding-left: 0.45rem;
     list-style: none;
+    border-inline-start: 1px solid
+      color-mix(in srgb, var(--outline-accent) 35%, transparent);
   }
   ul a {
     font-size: 0.72rem;
@@ -106,14 +131,6 @@ for (const heading of headings) {
   }
   [hidden] {
     display: none;
-  }
-  @media (max-width: 600px) {
-    nav {
-      padding-inline: 0.25rem;
-    }
-    .chapter {
-      padding-right: 0.55rem;
-    }
   }
 </style>
 <script>
@@ -173,7 +190,9 @@ for (const heading of headings) {
           { signal }
         );
       const restore = () => {
-        const target = document.getElementById(location.hash.slice(1)) ?? document.querySelector(":target");
+        const target =
+          document.getElementById(location.hash.slice(1)) ??
+          document.querySelector(":target");
         if (target) {
           const entry = entries.find(
             ({ heading }) =>

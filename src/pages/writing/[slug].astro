@@ -166,19 +166,14 @@ const tags = data.tags ?? [];
       )
     }
 
-    <div class:list={[hasOutline && "with-outline"]}>
-      <article
-        id="article"
-        class="app-prose app-prose-reading max-w-app-reading"
-      >
-        <Content />
-      </article>
-      {
-        hasOutline && (
-          <WritingOutline {headings} label={t.writing.tableOfContents} />
-        )
-      }
-    </div>
+    <article id="article" class="app-prose app-prose-reading max-w-app-reading">
+      <Content />
+    </article>
+    {
+      hasOutline && (
+        <WritingOutline {headings} label={t.writing.tableOfContents} />
+      )
+    }
 
     {
       tags.length > 0 && (
@@ -289,21 +284,3 @@ const tags = data.tags ?? [];
 
   document.addEventListener("astro:page-load", () => initLightbox());
 </script>
-
-<style>
-  .with-outline {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(5rem, 20vw, 11rem);
-    gap: clamp(0.5rem, 2vw, 1.5rem);
-  }
-  @media (min-width: 1180px) {
-    .with-outline {
-      grid-template-columns: minmax(0, 1fr) 0;
-      gap: 0;
-    }
-    .with-outline :global(writing-outline) {
-      margin-left: 1.25rem;
-      width: min(11rem, calc((100vw - 100%) / 2));
-    }
-  }
-</style>
