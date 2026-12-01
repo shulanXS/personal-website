@@ -10,13 +10,75 @@ tags:
   - 推理
 ---
 
-| 评级 | 诡计类型 |
-| --- | --- |
-| [夯](#tier-1) | 伪命题、底层前提置换、因果倒置<br>心理盲区、藏叶于林、线索的双重解释和负面线索<br>纯逻辑流、多重解答和伪解答<br>高级叙述性诡计<br>游戏机制诡计、元推理、第四面墙诡计<br>严密规则下的设定系诡计<br>复杂共犯结构、独立犯罪交叉和责任错位<br>动机诡计、目标错位和反向操纵侦探 |
-| [顶级](#tier-2) | 时间型密室、监视密室、心理密室和无足迹犯罪<br>建筑诡计、空间错位和不可能消失<br>假死、无面尸、尸体数量和人物身份诡计<br>真实证词误导、知情范围和证据诡计<br>不可靠叙述者、多视角拼图和罗生门结构<br>事件性质错位、虚假案件和社会关系诡计<br>语言诡计和日常之谜 |
-| [人上人](#tier-3) | 侦探、主角、助手或者警方人员是真凶<br>双胞胎、替身、易容和身体条件误判<br>交换杀人、雇佣犯罪、借刀杀人和普通共犯<br>不在场证明、交通时刻表和常规时间诡计<br>机械密室、延迟装置、远程作用和消失的凶器<br>声音、光学、镜像和自然环境诡计<br>毒理、法医、鉴证和专业知识诡计<br>栽赃、证据伪造、文书和物品调包<br>心理诱导、行为习惯、集体沉默和虚假认罪<br>数学、概率、密码、暗号、仪式和预言<br>剧本杀、桌游、跑团和互动叙事中的信息差 |
-| [NPC](#tier-4) | 低配机械密室<br>冰块、干冰和自动消失装置<br>万能易容、万能变声器和低配替身<br>强行谜语人的死前留言<br>生硬的密码和连环解谜<br>动物作案、过度依赖巧合的自然现象<br>初级反转和单纯的信息隐藏 |
-| [拉完了](#tier-5) | 机械降神、突然出现的关键证据和局外人真凶<br>空降双胞胎、空降共犯、空降暗道<br>万能催眠、精神控制和伪心理学<br>失忆、多重人格和精神疾病万能补丁<br>伪科学和只存在于作者脑子里的物理规律<br>极端精密的连锁机关和全靠运气的犯罪计划<br>劣质叙诡、欺骗性镜头和强行隐瞒信息<br>其实是在做梦、幻觉、模拟世界或者戏中戏<br>无限幕后黑手、强行反转和开放式摆烂<br>零实证嘴炮破案、直觉神探和凶手自爆 |
+<style>
+.trick-index { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.trick-index thead th { color: var(--color-accent); font-size: .85em; }
+.trick-index :is(th,td) { border-width: 0 0 1px; padding: .65rem .4rem; text-align: left; vertical-align: top; }
+.trick-index tbody th { white-space: nowrap; font-weight: 700; }
+.trick-index .trick-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,10.5em),1fr)); gap: .2rem .8rem; }
+.trick-index .trick-links a { display: block; padding: .2rem 0; line-height: 1.6; text-decoration-thickness: 1px; text-decoration-color: var(--color-border); }
+.trick-index .trick-links a:is(:hover,:focus-visible) { color: var(--color-accent); text-decoration-color: currentColor; }
+</style>
+
+<table class="trick-index">
+<colgroup><col style="width:4.4em"><col></colgroup>
+<thead><tr><th scope="col">评级</th><th scope="col">诡计简介</th></tr></thead>
+<tbody>
+<tr><th scope="row">夯</th><td><div class="trick-links">
+<a href="#伪命题底层前提置换因果倒置">从一开始就问错了问题</a>
+<a href="#心理盲区藏叶于林线索的双重解释和负面线索">眼前线索还有另一解</a>
+<a href="#纯逻辑流多重解答和伪解答">逐个推翻合理答案</a>
+<a href="#高级叙述性诡计">同一段话读出两个故事</a>
+<a href="#游戏机制诡计元推理第四面墙诡计">玩家的操作也是线索</a>
+<a href="#严密规则下的设定系诡计">从能力的限制推理</a>
+<a href="#复杂共犯结构独立犯罪交叉和责任错位">几个人拼成一桩案</a>
+<a href="#动机诡计目标错位和反向操纵侦探">侦探的结论正中下怀</a>
+</div></td></tr>
+<tr><th scope="row">顶级</th><td><div class="trick-links">
+<a href="#时间型密室监视密室心理密室和无足迹犯罪">密室究竟何时封闭</a>
+<a href="#建筑诡计空间错位和不可能消失">熟悉的房间认错了</a>
+<a href="#假死无面尸尸体数量和人物身份诡计">死者名单里藏着谁</a>
+<a href="#真实证词误导知情范围和证据诡计">证人说真话也会误导</a>
+<a href="#不可靠叙述者多视角拼图和罗生门结构">把各人的记忆拼起来</a>
+<a href="#事件性质错位虚假案件和社会关系诡计">案子本身是个幌子</a>
+<a href="#语言诡计和日常之谜">从一句怪话解开日常谜团</a>
+</div></td></tr>
+<tr><th scope="row">人上人</th><td><div class="trick-links">
+<a href="#侦探主角助手或者警方人员是真凶">讲故事的人也有嫌疑</a>
+<a href="#双胞胎替身易容和身体条件误判">认对了衣服认错了人</a>
+<a href="#交换杀人雇佣犯罪借刀杀人和普通共犯">两起案件互换凶手</a>
+<a href="#不在场证明交通时刻表和常规时间诡计">对得上车次却对不上人</a>
+<a href="#机械密室延迟装置远程作用和消失的凶器">机关替人完成最后一步</a>
+<a href="#声音光学镜像和自然环境诡计">声音与影子骗过感官</a>
+<a href="#毒理法医鉴证和专业知识诡计">让鉴定结果开口</a>
+<a href="#栽赃证据伪造文书和物品调包">真物证被调了包</a>
+<a href="#心理诱导行为习惯集体沉默和虚假认罪">人人隐瞒不同的秘密</a>
+<a href="#数学概率密码暗号仪式和预言">循着暗号找规律</a>
+<a href="#剧本杀桌游跑团和互动叙事中的信息差">每个玩家只知一角</a>
+</div></td></tr>
+<tr><th scope="row">NPC</th><td><div class="trick-links">
+<a href="#低配机械密室">密室只在图纸上成立</a>
+<a href="#冰块干冰和自动消失装置">凶器在化开的冰里</a>
+<a href="#万能易容万能变声器和低配替身">换张脸就能骗过至亲</a>
+<a href="#强行谜语人的死前留言">临终还要编字谜</a>
+<a href="#生硬的密码和连环解谜">每个柜子都得解密码</a>
+<a href="#动物作案过度依赖巧合的自然现象">成败全看动物配不配合</a>
+<a href="#初级反转和单纯的信息隐藏">揭开旧事就算反转</a>
+</div></td></tr>
+<tr><th scope="row">拉完了</th><td><div class="trick-links">
+<a href="#机械降神突然出现的关键证据和局外人真凶">关键证据最后才来</a>
+<a href="#空降双胞胎空降共犯空降暗道">结尾才冒出一条暗道</a>
+<a href="#万能催眠精神控制和伪心理学">一句催眠就让人听命</a>
+<a href="#失忆多重人格和精神疾病万能补丁">用失忆填上剧情漏洞</a>
+<a href="#伪科学和只存在于作者脑子里的物理规律">物理规律听作者的</a>
+<a href="#极端精密的连锁机关和全靠运气的犯罪计划">机关得靠一连串巧合</a>
+<a href="#劣质叙诡欺骗性镜头和强行隐瞒信息">镜头偏偏漏掉关键</a>
+<a href="#其实是在做梦幻觉模拟世界或者戏中戏">一场梦抹去所有线索</a>
+<a href="#无限幕后黑手强行反转和开放式摆烂">幕后永远还有人</a>
+<a href="#零实证嘴炮破案直觉神探和凶手自爆">推理靠凶手自己招供</a>
+</div></td></tr>
+</tbody>
+</table>
 
 看了这么多推理作品，越来越觉得诡计这东西其实挺容易被高估的。
 
