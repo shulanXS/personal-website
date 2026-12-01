@@ -2,7 +2,7 @@
 title: 我家的三条狗与别人餐桌上的狗肉
 slug: san-tiao-gou-yu-bie-ren-de-can-zhuo
 type: essay
-description: "我会把家里三条狗照顾到老，但不打算拿这件事去管别人碗里吃什么。"
+description: "我不吃家里的三条狗，是因为它们与我朝夕相伴，各自有脾气、有名字，承载着具体的生活记忆。"
 pubDatetime: 2025-03-23T06:33:00.000Z
 draft: false
 tags:

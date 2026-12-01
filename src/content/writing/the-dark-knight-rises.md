@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：黑暗骑士崛起》
 slug: the-dark-knight-rises
 type: review
-description: "我很喜欢咖啡馆那场戏，阿尔弗雷德远远看他一眼就够了。"
+description: "依靠《丹特法案》，一千多名黑帮分子被剥夺假释权关进黑门监狱，哥谭迎来了前所未有的太平。"
 pubDatetime: 2025-11-24T14:43:00.000Z
 draft: false
 tags:

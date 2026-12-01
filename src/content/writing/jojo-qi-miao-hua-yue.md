@@ -2,7 +2,7 @@
 title: 观后感：《JOJO的奇妙冒险》
 slug: jojo-qi-miao-hua-yue
 type: review
-description: "看 JOJO 的乐趣，有一半是跟着角色猜对方的替身到底怎么回事。"
+description: "刚点开《JOJO的奇妙冒险》时，扑面而来的是一种近乎带有侵略性的视觉冲击。"
 rating: "9"
 pubDatetime: 2025-05-26T13:05:00.000Z
 draft: false

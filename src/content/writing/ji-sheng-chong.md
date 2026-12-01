@@ -2,7 +2,7 @@
 title: 观后感：《寄生虫》
 slug: ji-sheng-chong
 type: review
-description: "基宇在半地下室里算买房的钱，我明知道他算不拢，还是想听他算下去。"
+description: "镜头从漫天大雪里的豪宅缓缓退回昏暗的屋子，基宇还在低头算账。"
 rating: "9.8"
 pubDatetime: 2025-09-15T06:44:00.000Z
 draft: false

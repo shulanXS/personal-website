@@ -2,7 +2,7 @@
 title: 观后感：《你的名字。》
 slug: ni-de-ming-zi
 type: review
-description: "经历过《秒速五厘米》，这次看见两个人肯回头，我还挺高兴。"
+description: "他翻过彗星坠落的新闻，觉得糸守町的名字眼熟，转头又接不上任何记忆。"
 rating: "9.4"
 pubDatetime: 2025-06-05T10:33:00.000Z
 draft: false

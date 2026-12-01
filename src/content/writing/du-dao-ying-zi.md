@@ -2,7 +2,7 @@
 title: 角色分析：《碧蓝之海》毒岛樱子
 slug: du-dao-ying-zi
 type: character
-description: "毒岛樱子大概也知道自己赢面不大，我喜欢她还是愿意开口。"
+description: "偏偏到了伊织面前，她那套引以为傲的手段全失了灵。"
 rating: "9.4"
 pubDatetime: 2025-10-21T06:35:00.000Z
 draft: false

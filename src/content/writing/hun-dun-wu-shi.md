@@ -2,7 +2,7 @@
 title: 观后感：《混沌武士》
 slug: hun-dun-wu-shi
 type: review
-description: "看这三个人一路绕路、吵架，真到分头走的时候我还有点舍不得。"
+description: "至于看似最弱小的风，反倒是这趟流浪里唯一脚踩实地的那个。"
 rating: "9.6"
 pubDatetime: 2025-04-26T14:14:00.000Z
 draft: false

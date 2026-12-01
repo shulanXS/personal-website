@@ -2,7 +2,7 @@
 title: 游戏测评：《饿殍：明末千里行》
 slug: e-piao-ming-mo-qian-li-xing
 type: game
-description: "通关以后我已经记混了好几个选项，倒还记得满穗一路装哑巴的样子。"
+description: "不拿“国产独立游戏情怀”替它遮丑，也不因为被它弄哭了就闭眼吹成神作。"
 pubDatetime: 2025-07-14T14:08:00.000Z
 draft: false
 tags:

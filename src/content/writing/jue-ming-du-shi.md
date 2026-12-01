@@ -2,7 +2,7 @@
 title: 观后感：《绝命毒师》
 slug: jue-ming-du-shi
 type: review
-description: "老白最后看那套制毒设备的眼神，比他讲过的那些理由都诚实。"
+description: "在沃特眼里，杰西既是他唯一能炫耀成就的听众，也是他随时可以拿来垫背的耗材。"
 rating: "9.8"
 pubDatetime: 2025-08-15T06:43:00.000Z
 draft: false

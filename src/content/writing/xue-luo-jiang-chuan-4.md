@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 4
 status: completed
-description: "隔着门上的玻璃看见她又拿起笔，我忍不住把这事往好处想。"
+description: "我走到床边，拿起挂在床尾的记录板，尽量让自己表现得像个专业的住院医。"
 pubDatetime: 2025-09-22T10:11:00.000Z
 draft: false
 tags:

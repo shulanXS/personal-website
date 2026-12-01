@@ -2,7 +2,7 @@
 title: 观后感：《海边的曼彻斯特》
 slug: manchester-by-the-sea
 type: review
-description: "李说打算在波士顿多租一间房，这句话比一场痛哭更让我记得住。"
+description: "在警局的审讯室里，李把自己的疏忽一五一十交代完，等着被戴上手铐。"
 pubDatetime: 2025-10-05T11:55:00.000Z
 draft: false
 tags:

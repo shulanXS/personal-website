@@ -2,7 +2,7 @@
 title: 观后感：《末代皇帝》
 slug: mo-dai-huang-di
 type: review
-description: "溥仪最后掏出那个蝈蝈罐，比导游后面那几句介绍有意思多了。"
+description: "一个从三岁起连生父都要下跪的人，是不可能长出寻常意义上的“自我”的。"
 rating: "9.8"
 pubDatetime: 2025-01-01T09:40:00.000Z
 draft: false

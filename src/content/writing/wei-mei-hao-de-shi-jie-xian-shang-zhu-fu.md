@@ -2,7 +2,7 @@
 title: 观后感：《为美好的世界献上祝福！》
 slug: wei-mei-hao-de-shi-jie-xian-shang-zhu-fu
 type: review
-description: "看这几个人闯祸挺解压，尤其是闯完了第二天还得一块儿还债。"
+description: "重温的次数多了，我渐渐明白自己为什么如此偏爱这四个不着调的家伙。"
 rating: "8.8"
 pubDatetime: 2025-07-06T11:59:00.000Z
 draft: false

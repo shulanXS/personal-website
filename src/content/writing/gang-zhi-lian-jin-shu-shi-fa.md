@@ -2,7 +2,7 @@
 title: 观后感：《钢之炼金术师FA》
 slug: gang-zhi-lian-jin-shu-shi-fa
 type: review
-description: "小时候觉得等价交换什么都能解释，兄弟俩最后的选择倒让我改了想法。"
+description: "六十四集落幕，屏幕暗下来，心里却没有看完爽剧后的那种躁热，反而觉得脚底踩得很实。"
 rating: "9.6"
 pubDatetime: 2025-08-11T13:34:00.000Z
 draft: false

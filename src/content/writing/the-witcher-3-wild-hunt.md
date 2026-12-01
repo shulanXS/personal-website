@@ -2,7 +2,7 @@
 title: 游戏测评：《巫师3：狂猎》
 slug: the-witcher-3-wild-hunt
 type: game
-description: "那个暑假《巫师3》让我卸了又装，后来我评别的 RPG 却总拿它来比。"
+description: "最后坐在篝火旁，雷吉斯说我们历经了这么多，也该歇一歇了。"
 pubDatetime: 2026-01-24T10:40:00.000Z
 draft: false
 tags:

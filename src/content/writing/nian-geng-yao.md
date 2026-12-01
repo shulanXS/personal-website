@@ -2,7 +2,7 @@
 title: 角色分析：《雍正王朝》年羹尧
 slug: nian-geng-yao
 type: character
-description: "年羹尧能把西北的仗打明白，却始终没弄懂身上那件黄马褂是谁给的。"
+description: "最致命的越界，往往就发生在“替皇帝办事”滑向“让皇帝离不开我”的那一寸之间。"
 rating: "9.8"
 pubDatetime: 2025-07-07T11:10:00.000Z
 draft: false

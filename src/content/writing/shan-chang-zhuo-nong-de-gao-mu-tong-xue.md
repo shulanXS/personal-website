@@ -2,7 +2,7 @@
 title: 观后感：《擅长捉弄的高木同学》
 slug: shan-chang-zhuo-nong-de-gao-mu-tong-xue
 type: review
-description: "西片总想着下一局要赢，我倒挺爱看他们把整个下午耗在这点小事上。"
+description: "点开《擅长捉弄的高木同学》之前，我原以为这不过是部用来下饭的轻喜剧。"
 rating: "9.8"
 pubDatetime: 2026-02-09T07:19:00.000Z
 draft: false

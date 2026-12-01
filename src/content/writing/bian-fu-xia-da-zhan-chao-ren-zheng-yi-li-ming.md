@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠大战超人：正义黎明》
 slug: bian-fu-xia-da-zhan-chao-ren-zheng-yi-li-ming
 type: review
-description: "导演剪辑版把克拉克在哥谭的调查补了回来，两个人为什么打起来也就好懂多了。"
+description: "当年院线版上映后，无数人把这一刻当成笑柄，嘲笑两个打得你死我活的男人因为母亲同名就握手言和。"
 rating: "9.2"
 pubDatetime: 2026-01-10T09:09:00.000Z
 draft: false

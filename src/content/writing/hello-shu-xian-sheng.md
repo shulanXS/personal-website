@@ -2,7 +2,7 @@
 title: 观后感：《Hello！树先生》
 slug: hello-shu-xian-sheng
 type: review
-description: "树哥那只总不知道往哪儿放的手，比他的疯话更让我难受。"
+description: "也正因为如此，我一直不太认同把后半段的“通灵”和“算命”往神秘主义上解读。"
 rating: "9.4"
 pubDatetime: 2025-10-08T09:41:00.000Z
 draft: false

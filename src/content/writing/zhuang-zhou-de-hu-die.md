@@ -2,7 +2,7 @@
 title: 白日之外的赴约
 slug: zhuang-zhou-de-hu-die
 type: essay
-description: "梦里见面时没觉得有什么稀奇，醒过来倒有点不习惯房间这么安静。"
+description: "梦里的“她”往往没有姓名，醒来后我也记不得她的眉眼，感觉像隔着一层毛玻璃般模糊。"
 pubDatetime: 2025-04-18T08:19:00.000Z
 draft: false
 tags:

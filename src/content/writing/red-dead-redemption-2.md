@@ -2,7 +2,7 @@
 title: 游戏测评：《荒野大镖客：救赎2》
 slug: red-dead-redemption-2
 type: game
-description: "有时我开这个存档就为了骑马出去烤两块鹿肉，什么任务也不接。"
+description: "你眼睁睁看着自己操作了七十个小时的硬汉，在屏幕里一天天枯萎下去。"
 pubDatetime: 2026-01-06T14:12:00.000Z
 draft: false
 tags:

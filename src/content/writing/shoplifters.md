@@ -2,7 +2,7 @@
 title: 观后感：《小偷家族》
 slug: shoplifters
 type: review
-description: "他们挤在走廊里听一场看不见的烟花，是我最舍不得快进的几秒钟。"
+description: "她手里数着弹珠，嘴里念着数字，眼神穿过栏杆，落向空荡荡的街角。"
 pubDatetime: 2025-10-16T07:06:00.000Z
 draft: false
 tags:

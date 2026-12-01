@@ -2,7 +2,7 @@
 title: 角色分析：《人民的名义》祁同伟
 slug: qi-tong-wei
 type: character
-description: "祁同伟受过的委屈我能理解，后来那些事却不能全算在那一跪头上。"
+description: "这哪是什么“胜天半子”，这分明就是个输红了眼的赌徒。"
 rating: "6"
 pubDatetime: 2026-01-09T13:18:00.000Z
 draft: false

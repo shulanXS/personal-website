@@ -2,7 +2,7 @@
 title: 观后感：《遗传厄运》《异教徒》
 slug: best-horror-films
 type: review
-description: "两部片子里，我最怕的都是大家照常吃饭、照常行礼的那些段落。"
+description: "屋子里灯火通明，壁炉烧得暖融融的，一滴血没有，压迫感却一点不比暗室里少。"
 rating: "8.8"
 pubDatetime: 2025-08-17T07:59:00.000Z
 draft: false

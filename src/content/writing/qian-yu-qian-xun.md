@@ -2,7 +2,7 @@
 title: 观后感：《千与千寻》
 slug: qian-yu-qian-xun
 type: review
-description: "小时候只顾跟着千寻往前跑，现在重看，反而最喜欢汤屋安静下来的时候。"
+description: "《千与千寻》我断断续续看过很多遍，但每次看完，心里落下来的东西都不太一样。"
 rating: "9.8"
 pubDatetime: 2025-05-20T07:25:00.000Z
 draft: false

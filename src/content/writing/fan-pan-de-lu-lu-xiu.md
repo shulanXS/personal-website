@@ -2,7 +2,7 @@
 title: 观后感：《反叛的鲁路修》
 slug: fan-pan-de-lu-lu-xiu
 type: review
-description: "尤菲米娅刚给出一条值得争论的路，编剧就急着把这场争论写没了。"
+description: "你刚被带进一点悲剧情绪里，编剧反手就往你脸上糊一块奶油蛋糕。"
 rating: "7.8"
 pubDatetime: 2025-07-26T06:24:00.000Z
 draft: false

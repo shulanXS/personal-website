@@ -2,7 +2,7 @@
 title: 观后感：《异世界归来的舅舅》
 slug: yi-shi-jie-gui-lai-de-shu-shu
 type: review
-description: "一开始光顾着笑舅舅的世嘉梗，直到他对着旧游戏机掉眼泪，我才想起他走了十七年。"
+description: "一个昏迷十七年的大叔醒来，长着张像兽人的脸，张口闭口都是世嘉老游戏，怎么看都像个拿怀旧梗凑笑点的闹剧。"
 rating: "9.4"
 pubDatetime: 2025-12-26T13:18:00.000Z
 draft: false

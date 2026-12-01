@@ -2,7 +2,7 @@
 title: 角色分析：《好想告诉你》黑沼爽子
 slug: hao-xiang-gao-shi-ni
 type: character
-description: "我喜欢爽子说话慢吞吞的样子，好不容易说出口的都是她真想说的话。"
+description: "很多少女漫写到牵手便戛然而止，仿佛被温柔的少年接住，就是女孩最好的归宿。"
 rating: "10"
 pubDatetime: 2025-03-07T14:40:00.000Z
 draft: false

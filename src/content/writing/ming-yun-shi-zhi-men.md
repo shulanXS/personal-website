@@ -2,7 +2,7 @@
 title: 观后感：《命运石之门》
 slug: ming-yun-shi-zhi-men
 type: review
-description: "前半段慢得我差点弃番，等怀表真停了，又开始想念他们闲聊天的日子。"
+description: "一间狭小凌乱的出租屋，几个人围着一台只会把香蕉变成绿色凝胶的微波炉插科打诨，主角披着白大褂，动不动对着空气发表冗长的中二演说。"
 rating: "10"
 pubDatetime: 2025-09-26T10:54:00.000Z
 draft: false

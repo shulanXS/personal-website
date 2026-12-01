@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 7
 status: completed
-description: "我带着桂花赤豆元宵回来时，医院已经照常开始了新的一天。"
+description: "我还在想，推开门的第一句话，一定要先问问她昨晚有没有偷懒没盖好被子。"
 pubDatetime: 2025-09-25T13:01:00.000Z
 draft: false
 tags:

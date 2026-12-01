@@ -2,7 +2,7 @@
 title: 观后感：《美国队长3：内战》
 slug: mei-guo-dui-zhang-3-nei-zhan
 type: review
-description: "西伯利亚那段录像一放，前面讲了半部电影的协议已经没人顾得上了。"
+description: "他说“最安全的手，依然是我们自己”，这话里藏着他对体制彻骨的不信任。"
 rating: "9.6"
 pubDatetime: 2025-04-22T12:38:00.000Z
 draft: false

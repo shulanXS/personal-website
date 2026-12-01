@@ -2,7 +2,7 @@
 title: 观后感：《大佛普拉斯》
 slug: da-fo-pu-la-si-du-cai
 type: review
-description: "大佛肚子里响了几声，外面的法会照办，这个收尾我记了很久。"
+description: "屋里没有值钱东西，只有满坑满谷从夹娃娃机里夹来的毛绒玩偶，和几本翻烂了的色情杂志。"
 pubDatetime: 2025-02-10T08:48:00.000Z
 draft: false
 tags:

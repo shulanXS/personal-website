@@ -2,7 +2,7 @@
 title: 观后感：《甄嬛传》
 slug: zhen-huan-zhuan-re-shou-ji
 type: review
-description: "以前总盼着甄嬛赢，再看一遍才留意她每赢一次，身边都少了谁。"
+description: "大结局的寿康宫里，新帝登基，年轻的妃嫔们前来请安，眉眼间已是暗流涌动。"
 rating: "9.8"
 pubDatetime: 2025-07-24T07:07:00.000Z
 draft: false

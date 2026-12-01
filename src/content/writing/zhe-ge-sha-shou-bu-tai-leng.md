@@ -2,7 +2,7 @@
 title: 观后感：《这个杀手不太冷》
 slug: zhe-ge-sha-shou-bu-tai-leng
 type: review
-description: "里昂一直带着那盆植物逃命，最后却是玛蒂尔达给它找到了地方。"
+description: "面对玛蒂尔达一次次越界的试探，里昂的反应永远是手足无措、躲闪和沉默。"
 rating: "9.6"
 pubDatetime: 2025-04-17T14:35:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 观后感：《死亡笔记》
 slug: si-wang-bi-ji
 type: review
-description: "我最想重看的，是月从第一次下笔犹豫到后来写得越来越顺手的那一段。"
+description: "年少时看《死亡笔记》，图的是智斗的痛快，看两个聪明人隔着屏幕拆招，像看一场步步紧逼的棋局。"
 rating: "9.6"
 pubDatetime: 2025-05-06T14:38:00.000Z
 draft: false

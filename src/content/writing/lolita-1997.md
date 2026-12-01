@@ -2,7 +2,7 @@
 title: 观后感：《洛丽塔》
 slug: lolita-1997
 type: review
-description: "重逢那场戏，我得提醒自己别光听亨伯特说，也听听多洛雷斯怎么回答。"
+description: "在常规的美国叙事里，公路、敞篷车和汽车旅馆意味着出走与自由。"
 pubDatetime: 2025-06-13T07:55:00.000Z
 draft: false
 tags:

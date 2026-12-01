@@ -2,7 +2,7 @@
 title: 观后感：《纸牌屋》
 slug: zhi-pai-wu-guan-hou-shi
 type: review
-description: "弗兰克几次亲自动手收拾残局，反倒让我觉得编剧把权谋写窄了。"
+description: "更让我出戏、甚至越往后看越觉得掉价的，是编剧动辄让弗兰克亲自下场搞物理清除。"
 rating: "6"
 pubDatetime: 2025-04-30T13:12:00.000Z
 draft: false

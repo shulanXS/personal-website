@@ -2,7 +2,7 @@
 title: 观后感：《这个男人来自地球》
 slug: the-man-from-earth
 type: review
-description: "听完这一万多年的故事，我最想知道的倒是约翰这回会不会留下来。"
+description: "约翰坐进装满家当的卡车，发动了引擎，又在路口停了下来，等着桑迪朝车门走过去。"
 pubDatetime: 2025-11-03T08:00:00.000Z
 draft: false
 tags:

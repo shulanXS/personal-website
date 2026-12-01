@@ -2,7 +2,7 @@
 title: 观后感：《飞越疯人院》
 slug: fei-yue-feng-ren-yuan
 type: review
-description: "酋长搬起水疗台时，我才知道前面为什么要拍麦克墨菲那一次没搬动。"
+description: "他们随时可以签字走人，门并没有真锁死，可没一个人敢迈出去。"
 rating: "9.8"
 pubDatetime: 2026-02-08T12:47:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 角色分析：《狂飙》高启强
 slug: gao-qi-qiang
 type: character
-description: "高启强把《孙子兵法》翻卷了边，到最后连自己最想护的人都没护住。"
+description: "他起初未必有多大的野心，只是发现了一种比赔笑脸管用得多的活法。"
 rating: "9"
 pubDatetime: 2025-01-08T11:41:00.000Z
 draft: false

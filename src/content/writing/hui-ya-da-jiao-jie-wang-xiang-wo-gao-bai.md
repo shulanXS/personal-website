@@ -2,7 +2,7 @@
 title: 观后感：《辉夜大小姐想让我告白》
 slug: hui-ya-da-jiao-jie-wang-xiang-wo-gao-bai
 type: review
-description: "两个人为了不先告白费了这么多心思，看到后来我倒盼着他们早点认输。"
+description: "把青春期那点隐秘的心动拍成《死亡笔记》式的心理攻防战，《辉夜大小姐想让我告白》的起手式确实讨巧。"
 rating: "9.4"
 pubDatetime: 2025-09-06T08:38:00.000Z
 draft: false

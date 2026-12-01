@@ -2,7 +2,7 @@
 title: 观后感：《葬送的芙莉莲》
 slug: zang-song-de-fu-li-lian
 type: review
-description: "芙莉莲觉得五十年一晃就过，辛美尔可是一天一天过完的。"
+description: "看《葬送的芙莉莲》时，我好几次都控制不住把鼠标移到了右上角的“✕”。"
 rating: "8.4"
 pubDatetime: 2026-01-17T06:44:00.000Z
 draft: false

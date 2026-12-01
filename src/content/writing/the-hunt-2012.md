@@ -2,7 +2,7 @@
 title: 观后感：《狩猎》
 slug: the-hunt-2012
 type: review
-description: "我本来以为卢卡斯总算能过回普通日子了，直到林子里又响了一枪。"
+description: "他猛地回头，迎着刺眼的逆光，只看见远处树影里站着一个端着猎枪的黑影。"
 pubDatetime: 2025-07-15T09:43:00.000Z
 draft: false
 tags:

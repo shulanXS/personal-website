@@ -2,7 +2,7 @@
 title: 游戏测评：《生化危机8：村庄》
 slug: resident-evil-village
 type: game
-description: "进了贝内文托宅邸，习惯性一翻背包才发现什么都没了，这段最吓我。"
+description: "前面玩的时候，大家都在笑卡普空偏爱断手梗，笑“洗手液能接一切”太离谱。"
 pubDatetime: 2025-11-10T07:20:00.000Z
 draft: false
 tags:

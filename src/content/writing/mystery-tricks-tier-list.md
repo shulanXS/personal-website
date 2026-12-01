@@ -2,7 +2,7 @@
 title: 推理作品诡计大盘点，从夯到拉
 slug: mystery-tricks-tier-list
 type: essay
-description: "我给推理诡计排了五档，最喜欢线索早就给够了、我自己却一直问错问题的那种。"
+description: "我一直认为，藏线索最高明的方式是让读者看到它，然后给它一个合理但错误的解释。"
 pubDatetime: 2026-11-30T06:00:00.000Z
 draft: false
 tags:

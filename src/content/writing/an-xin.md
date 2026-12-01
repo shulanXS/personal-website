@@ -2,7 +2,7 @@
 title: 角色分析：《狂飙》安欣
 slug: an-xin
 type: character
-description: "安欣那头白发，让我很难替高启强说出「换了谁都一样」。"
+description: "如果安欣从头到尾都是个昂着头、拍桌子骂人的硬汉，这角色反而假了。"
 rating: "8.8"
 pubDatetime: 2025-01-07T09:23:00.000Z
 draft: false

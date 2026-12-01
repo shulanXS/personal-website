@@ -2,7 +2,7 @@
 title: 观后感：《仙剑奇侠传三》
 slug: xian-jian-qi-xia-zhuan-san
 type: review
-description: "小时候盼着景天快点打赢，重看却一直惦记长卿和紫萱手里的那碗水。"
+description: "唯独徐长卿和紫萱那条线，我小时候烦得要命，巴不得快进。"
 rating: "9.6"
 pubDatetime: 2026-02-19T12:50:00.000Z
 draft: false

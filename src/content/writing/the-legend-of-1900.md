@@ -2,7 +2,7 @@
 title: 观后感：《海上钢琴师》
 slug: the-legend-of-1900
 type: review
-description: "重看时我一直惦记那张粘起来的旧唱片，船沉了以后还能上哪儿去听1900弹琴？"
+description: "回到电影开头的二手乐器行，故事讲完了，店主把那把小号还给了麦克斯。"
 pubDatetime: 2025-01-30T14:22:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《堀与宫村》
 slug: hori-miyamura
 type: review
-description: "我最爱看堀和宫村放学以后，在家里各忙各的那点日常。"
+description: "在堀家那张小小的餐桌旁，宫村敢毫不客气地指出她的坏脾气，堀也敢在他面前放声大哭、摊开所有的脆弱。"
 rating: "9"
 pubDatetime: 2025-10-23T07:46:00.000Z
 draft: false

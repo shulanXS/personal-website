@@ -2,7 +2,7 @@
 title: 游戏测评：《艾尔登法环》
 slug: elden-ring
 type: game
-description: "玛尔基特的慢刀没少骗我翻滚，可交界地还是值得我再走一遍。"
+description: "我下意识打开大地图，发现右下角多出了一个“切换至地底”的按键。"
 pubDatetime: 2025-11-15T14:23:00.000Z
 draft: false
 tags:

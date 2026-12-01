@@ -6,7 +6,7 @@ series: 雪落江川
 chapterNumber: 1
 status: completed
 cover: ../../assets/covers/xue-luo-jiang-chuan.png
-description: "实习手册上没写，第一次进312病房碰到跟我同岁的病人，该先说点什么。"
+description: "我站在床尾，原本在走廊里默念了好几遍的自我介绍，一下子全卡在了嗓子眼。"
 pubDatetime: 2025-09-19T09:09:00.000Z
 draft: false
 tags:

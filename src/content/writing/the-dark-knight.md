@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：黑暗骑士》
 slug: the-dark-knight
 type: review
-description: "渡轮的人没按下引爆器，哥谭最后却还是得靠戈登撒一个谎。"
+description: "对方质问他“你和我们有什么区别”，蝙蝠侠回了一句“我可没穿冰球护具”。"
 pubDatetime: 2025-11-23T08:08:00.000Z
 draft: false
 tags:

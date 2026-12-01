@@ -2,7 +2,7 @@
 title: 观后感：《大明王朝1566》
 slug: da-ming-wang-chao-1566
 type: review
-description: "朝堂上的一句「改稻为桑」，到了田里究竟是谁在付账？"
+description: "关掉屏幕的时候，屋子里很静，可脑子里总还在回响着剧里反复念叨的那句“云在青天水在瓶”。"
 rating: "9.8"
 pubDatetime: 2025-05-04T10:27:00.000Z
 draft: false

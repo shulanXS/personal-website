@@ -2,7 +2,7 @@
 title: 角色分析：《雍正王朝》苏舜卿
 slug: su-shun-qing
 type: character
-description: "苏舜卿想和刘墨林好好过日子，这么简单的事，竟然还得等一道旨意。"
+description: "只是每每回想起湖水归于平静的那个画面，我却始终不愿用“贞烈”二字去轻易赞美它。"
 rating: "10"
 pubDatetime: 2025-07-09T08:40:00.000Z
 draft: false

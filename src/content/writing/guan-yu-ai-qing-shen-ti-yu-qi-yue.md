@@ -2,7 +2,7 @@
 title: 关于我的恋爱观：我的“非主流”底线，以及我为何绝不妥协
 slug: guan-yu-ai-qing-shen-ti-yu-qi-yue
 type: essay
-description: "我对恋爱有几条不肯让步的底线，也愿意拿同样的标准要求自己。"
+description: "我从不把恋爱当成漫无目的的试错游戏，更不屑于去消耗任何一个女孩子的人生。"
 pubDatetime: 2025-11-01T11:11:00.000Z
 draft: false
 tags:

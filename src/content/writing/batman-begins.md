@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：侠影之谜》
 slug: batman-begins
 type: review
-description: "布鲁斯跟师父学会了怎么利用恐惧，两个人却对哥谭该不该救有完全不同的答案。"
+description: "诺兰在2005年重启蝙蝠侠时，花了将近一个小时才让主角穿上战衣。"
 pubDatetime: 2025-11-22T08:01:00.000Z
 draft: false
 tags:

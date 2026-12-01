@@ -2,7 +2,7 @@
 title: 观后感：《白夜行》
 slug: byakuyako-2006
 type: review
-description: "亮司和雪穗越是离不开对方，我越不愿意把他们的关系说成爱情。"
+description: "我们看不到亮司躲在暗处时的煎熬，也看不到雪穗深夜独处时的脆弱。"
 pubDatetime: 2025-04-20T14:10:00.000Z
 draft: false
 tags:

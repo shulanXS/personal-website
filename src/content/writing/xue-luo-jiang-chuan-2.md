@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 2
 status: completed
-description: "我还在为刚才的笨手笨脚难堪，她倒先谢了我那两颗青柠檬。"
+description: "我其实根本不懂什么平仄意境，就是看她听我念书的时候，眉头能松开一点。"
 pubDatetime: 2025-09-20T10:23:00.000Z
 draft: false
 tags:

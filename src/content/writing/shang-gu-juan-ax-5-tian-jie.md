@@ -2,7 +2,7 @@
 title: 游戏测评：《上古卷轴5：天际》
 slug: shang-gu-juan-ax-5-tian-jie
 type: game
-description: "换多少个整合包，开头那辆囚车一晃起来，我还是觉得回家了。"
+description: "可每当有人问我“天际到底哪儿好，值不值得现在入坑”，我其实都会先愣几秒。"
 rating: "10"
 pubDatetime: 2025-10-07T11:21:00.000Z
 draft: false

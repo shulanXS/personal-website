@@ -2,7 +2,7 @@
 title: 观后感：《楚门的世界》
 slug: chu-men-de-shi-jie
 type: review
-description: "比起最后那场暴风雨，我更爱看楚门刚起疑心、开始留意身边那些破绽的时候。"
+description: "《楚门的世界》拍于1998年，那时候还没有智能手机，也没有无孔不入的算法推荐。"
 rating: "9.8"
 pubDatetime: 2025-12-23T07:21:00.000Z
 draft: false

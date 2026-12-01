@@ -2,7 +2,7 @@
 title: 异乡与故土之间：一个赴美留学生的文化认同漫谈
 slug: yi-xiang-yu-gu-tu-zhi-jian
 type: essay
-description: "在美国待久了，我才慢慢分得清，哪些习惯是从家里带来的，哪些是到了这边才有的。"
+description: "出国之前，我总觉得“文化认同”是个离生活很远的词，像是社会学课本里的铅字，或者只会在辩论赛与外交辞令里出现。"
 pubDatetime: 2025-05-18T12:04:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《钢的琴》
 slug: gang-de-qin
 type: review
-description: "陈桂林把老伙计喊回车间造琴，是全片我最爱看的一段。"
+description: "走投无路之下，他翻出一本破旧的俄文造琴手册，决定在废弃的铸造车间里，集结当年厂里的老工友，用纯手工打造一架“钢的琴”。"
 rating: "9.2"
 pubDatetime: 2026-03-17T11:07:00.000Z
 draft: false

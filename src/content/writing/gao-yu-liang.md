@@ -2,7 +2,7 @@
 title: 角色分析：《人民的名义》高育良
 slug: gao-yu-liang
 type: character
-description: "高育良明知道高小凤是别人送来的，还是有本事把自己说服。"
+description: "高育良明知道高小凤是赵瑞龙递过来的糖衣炮弹，但他还是咽下去了。"
 rating: "7"
 pubDatetime: 2026-01-08T06:14:00.000Z
 draft: false

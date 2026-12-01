@@ -2,7 +2,7 @@
 title: 观后感：《阿Q正传》
 slug: the-true-story-of-ah-q
 type: review
-description: "阿Q那一圈怎么也画不圆，我刚想笑，就听见街上的人也在笑。"
+description: "囚车穿过街道时，阿Q想唱两句戏文显得自己像条好汉，却怎么也喊不出来。"
 pubDatetime: 2025-01-04T09:22:00.000Z
 draft: false
 tags:

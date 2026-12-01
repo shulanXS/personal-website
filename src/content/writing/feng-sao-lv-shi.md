@@ -2,7 +2,7 @@
 title: 观后感：《风骚律师》
 slug: feng-sao-lv-shi
 type: review
-description: "重看吉米和金的那些恶作剧，知道最后谁倒在地板上，就笑不太出来了。"
+description: "至于最后几集全黑白的“吉恩”线，是整部剧里最让我透不过气的部分。"
 rating: "9.8"
 pubDatetime: 2025-09-12T07:12:00.000Z
 draft: false

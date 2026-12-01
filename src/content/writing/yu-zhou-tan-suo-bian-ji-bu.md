@@ -2,7 +2,7 @@
 title: 观后感：《宇宙探索编辑部》
 slug: yu-zhou-tan-suo-bian-ji-bu
 type: review
-description: "唐志军找了一路外星人，我更想聊聊他最后为什么肯放下望远镜。"
+description: "电影开场那段1990年的电视资料片，其实是全片的题眼。"
 rating: "9.2"
 pubDatetime: 2026-02-02T09:15:00.000Z
 draft: false

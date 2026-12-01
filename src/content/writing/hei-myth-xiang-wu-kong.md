@@ -2,7 +2,7 @@
 title: 游戏测评：《黑神话：悟空》
 slug: hei-myth-xiang-wu-kong
 type: game
-description: "《黑神话》的美术我愿意多看一会儿，有些地图我是真不想再绕第三遍。"
+description: "整个流程四十到六十个小时，天命人手里从头到尾只有一根棍子。"
 rating: "8.6"
 pubDatetime: 2025-02-12T10:54:00.000Z
 draft: false

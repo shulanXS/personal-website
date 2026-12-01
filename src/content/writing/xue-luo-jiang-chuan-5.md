@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 5
 status: completed
-description: "说起欠母亲的那十五分钟，我一直没好意思抬头看她。"
+description: "第五天下午，科室里收了两个急诊转上来的危重病人，整个病区忙得脚不沾地。"
 pubDatetime: 2025-09-23T08:03:00.000Z
 draft: false
 tags:

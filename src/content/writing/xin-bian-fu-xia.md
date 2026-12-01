@@ -2,7 +2,7 @@
 title: 观后感：《新蝙蝠侠》
 slug: xin-bian-fu-xia
 type: review
-description: "我最喜欢布鲁斯在积水里带人往外走的那段，终于有人敢把手伸给他了。"
+description: "蝙蝠侠割断电缆跌入黑水，再站起来时，手里多了一支烧得刺眼的红色信号弹。"
 rating: "9.6"
 pubDatetime: 2025-07-22T13:59:00.000Z
 draft: false

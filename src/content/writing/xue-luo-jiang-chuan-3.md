@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 3
 status: completed
-description: "凌晨等药起效的那二十分钟，我实在不知道还能替她做什么。"
+description: "她的手指冰得像刚从雪地里刨出来一样，全是冷汗，在我手心里剧烈地发着抖。"
 pubDatetime: 2025-09-21T07:51:00.000Z
 draft: false
 tags:

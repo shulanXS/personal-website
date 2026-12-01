@@ -2,7 +2,7 @@
 title: 角色分析：《赛博朋克：边缘行者》露西
 slug: lu-xi-lucy
 type: character
-description: "露西真到了月球上，我才发现自己一路盼的其实是两个人都能上去。"
+description: "这里没有荒坂的眼线，没有夜之城令人作呕的霓虹和霓虹底下的血腥味。"
 rating: "9.8"
 pubDatetime: 2025-02-03T07:05:00.000Z
 draft: false

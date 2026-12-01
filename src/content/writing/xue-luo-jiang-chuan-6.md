@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 6
 status: completed
-description: "她对着旧怀表算日子，我已经在想明早要带给她的桂花赤豆元宵。"
+description: "中午吃完饭过去的时候，她把那个深蓝色的笔记本翻到最新的一页，递给我看。"
 pubDatetime: 2025-09-24T09:21:00.000Z
 draft: false
 tags:

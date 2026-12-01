@@ -2,7 +2,7 @@
 title: 观后感：《人民的名义》
 slug: ren-min-de-ming-yi
 type: review
-description: "汉东的饭局拍得比抓人还好看，谁该先开口，桌上人人心里有数。"
+description: "当年看剧，不少人烦郑西坡一家的家长里短，实话讲，那些戏份确实拍得拖沓，我也忍不住快进过。"
 rating: "9.8"
 pubDatetime: 2026-01-07T13:14:00.000Z
 draft: false

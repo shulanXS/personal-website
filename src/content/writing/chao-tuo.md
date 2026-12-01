@@ -2,7 +2,7 @@
 title: 观后感：《超脱》
 slug: chao-tuo
 type: review
-description: "亨利可以换所学校教书，梅瑞狄斯的事却没那么容易留在原地。"
+description: "梅瑞狄斯的悲剧，是整部片子里最让人无处可逃的一笔。"
 rating: "9"
 pubDatetime: 2025-04-10T08:14:00.000Z
 draft: false

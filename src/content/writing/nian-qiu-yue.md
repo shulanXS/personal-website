@@ -2,7 +2,7 @@
 title: 角色分析：《雍正王朝》年秋月
 slug: nian-qiu-yue
 type: character
-description: "重看年秋月，我最替她着急的就是她太会体谅别人。"
+description: "临终前，她抓着雍正的手，托他把自己的死讯转告给远方的邬先生。"
 rating: "10"
 pubDatetime: 2025-07-08T10:59:00.000Z
 draft: false
