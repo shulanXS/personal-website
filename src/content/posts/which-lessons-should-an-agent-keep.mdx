@@ -1,0 +1,53 @@
+---
+title: "Which Lessons Should an Agent Keep?"
+description: "A pagination bug shows how to turn an agent’s past mistakes into scoped, testable procedural memory and decide when to retrieve it."
+pubDatetime: 2026-11-30T23:38:06-06:00
+tags: ["AI","Agents","Procedural Memory","Agent Evaluation"]
+---
+
+An inventory assistant opens a catalog, reads two items and reports that the catalog contains two items. The response also included a cursor for the next page. Someone reviewing the trace can write a useful correction in seven words: “Follow the cursor on this catalog API.” Delete the last four words and the lesson becomes dangerous. It now looks like a rule for every catalog the assistant will ever read.
+
+This is the part of persistent agent memory I find most interesting. Saving what happened is straightforward. Deciding which part of it should influence a *different* task is much harder. A transcript records a particular request and its response. A procedural memory makes a prediction about the future. That prediction needs a scope and a test.
+
+## What survives the move from example to rule
+
+A November study by Jayaram and colleagues takes short lessons from agent runs, consolidates them into guidelines and supplies all or a selected portion on later tasks. Their AppWorld results include an instructive reversal. For gpt-oss-120b, a selected set of roughly 29 guidelines achieved 55.4% task completion, compared with 51.2% with all 199. A stronger model in their experiments continued to benefit from its full set. I read that as a reason to evaluate the *reader and its memory together*. It gives me no universal target for the number of rules to keep. [How Much Should an Agent Remember?, November 19, 2026](https://arxiv.org/abs/2611.26361)
+
+Consider two inventory endpoints with different pagination contracts. The East catalog returns an opaque continuation cursor. A short page can still have a successor. The West catalog returns fixed-size pages and documents a short final page as the end of the result set. Both interfaces call the field containing the records `items`. A lesson keyed only on “inventory” will often match both.
+
+```text
+East       requested 3 → received [A, B], next=C7 → received [C], next=null
+West       requested 3 → received [D, E, F]       → received [G]
+```
+
+On East, stopping at two loses C. On West, stopping after a full page loses G. The piece of knowledge worth saving is the termination condition of the particular interface. A note that simply says “always get the next page” creates a new question on West's final page: how would the agent know when to stop?
+
+## Make the lesson a prediction a test can disprove
+
+Here is my smallest regression set for the East endpoint. One example has the original short-page failure. Another has a full final page. The third contains an empty intermediate page with a valid cursor, an edge case permitted by this *illustrative* contract. Each label answers a single question about the next action.
+
+```python
+# (number of records, next cursor, should fetch again)
+pages = [(2, "C7", True), (3, None, False), (0, "C9", True)]
+
+def score(continue_after):
+    return sum(continue_after(count, cursor) == expected
+               for count, cursor, expected in pages)
+
+print(score(lambda count, cursor: count == 3))
+print(score(lambda count, cursor: cursor is not None))
+# 0
+# 3
+```
+
+Getting three out of three here verifies a decision rule on three deliberately chosen inputs. It does not demonstrate that a language model will select the rule, interpret a real response correctly or accumulate a complete inventory. The next experiment needs a real reader. Give it two held-out catalog tasks with unfamiliar item names, capture the tool trace, and grade the final item set. A persuasive answer with two items on the East trace is still missing C.
+
+I would store the guideline beside its origin: the endpoint and contract revision, one trace showing a short nonterminal page, and the small test above. When the API changes, those fields give the memory store a way to retire or retest the rule. A high support count is useful for triage, but twenty traces copied from a single faulty import job provide much less evidence about generality than twenty distinct endpoint contracts.
+
+## How I would run the memory experiment
+
+Keep the model, tool definitions, task set and maximum inference budget fixed. Run the tasks with no lessons, with the scoped lesson, and with the entire lesson library. Score each task under all three conditions. Include both East and West, and include a task that asks for *one example item* rather than a complete inventory. Following every cursor on that last task wastes time even when the lesson is factually correct.
+
+For a failing run I want to know where the rule disappeared. Was it missing from the retrieved set? Was it present but buried under conflicting advice? Did the tool call follow it while the final summary silently dropped a record? Logging the guideline ID, the returned cursor and the set of collected item IDs distinguishes three repairs. Increasing the retrieval budget helps only the first.
+
+One final control matters when lessons are distilled from previous work. Split evaluation by task family or contract variant before mining lessons. Otherwise a “memory” can simply remember the answer to a near-duplicate evaluation case. I am interested in whether tomorrow's unfamiliar catalog will be read correctly. For that purpose the most useful memory is quite short: when a user requests the whole East catalog under this contract, follow its cursor until it is absent. The rest belongs in evidence the engineer can inspect when the rule stops earning its place.

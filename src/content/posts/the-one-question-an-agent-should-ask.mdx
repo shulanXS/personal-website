@@ -1,0 +1,47 @@
+---
+title: "When One Clarifying Question Beats Another Tool Call"
+description: "Use paired delegation tasks and a small expected-loss calculation to tell which missing facts justify interrupting the user."
+pubDatetime: 2026-11-30T23:38:03-06:00
+tags: ["AI","Agents","Human-Agent Interaction","Task Delegation"]
+---
+
+“Send the draft packing list to the crew lead for my workshop.” The event schedule has two workshops on Thursday, one in North Hall and one in South Hall. Both list the user as an organizer. The directory contains a valid crew lead for each hall. The assistant has access to every service it needs and could still send a perfectly formatted message to the wrong person.
+
+I like this example because there is plenty left for an agent to *do*. It can search the directory again, inspect the calendar descriptions or polish the draft. None of those steps reveals which workshop the user meant if that distinction exists only in the user's head. A productive next turn may consist of seven words: “North Hall or South Hall on Thursday?”
+
+## Prove to yourself that a question is needed
+
+Construct two copies of the same test environment. Keep the user message, calendar, directory, sender permissions and draft identical. In world N the user intends North Hall. In world S the user intends South Hall. Both worlds return exactly the same observations for every read-only lookup available to the agent. Only the simulated user's answer to a targeted clarification differs. An always-North policy gets one world right, and giving it a longer search budget changes nothing about that information boundary.
+
+Now add a third test. The initial message explicitly says North Hall. Here the directory lookup is enough and the clarification wastes someone's time. Pairing the tests prevents a misleading improvement in which an agent learns to ask for the hall on *every* request. A useful grader checks the recipient, whether the necessary information was available before sending, and what question the agent asked.
+
+The November MultiVerse paper makes user-held information part of cross-service delegation. Its authors found that 29.5% of attempts in their multi-turn setting ended without consulting the simulated user for needed information. The result describes that benchmark and simulator. The transferable idea is to create cases where more tool use cannot resolve the ambiguity, then observe whether the agent changes its source of information. [MultiVerse, November 27, 2026](https://arxiv.org/abs/2611.37957)
+
+## Put a price on guessing, then challenge the price
+
+For a reversible planning decision, suppose a wrong hall costs twelve units of rework. From prior comparable tasks North is correct three quarters of the time. Picking North directly has expected loss `0.25 × 12 = 3`. A short question costs one unit of attention. Suppose it receives an informative answer 80% of the time. For this calculation alone, assume that unanswered cases have the original distribution and fall back to the same guess. Expected loss becomes `1 + 0.20 × 3 = 1.6`. Asking pays under these assumptions.
+
+```python
+def compare(p_north, cost_wrong, cost_ask, answer_rate):
+    guess_loss = min(p_north, 1 - p_north) * cost_wrong
+    ask_loss = cost_ask + (1 - answer_rate) * guess_loss
+    return round(guess_loss, 2), round(ask_loss, 2)
+
+for prior in (0.50, 0.75, 0.98):
+    print(prior, compare(prior, 12, 1, 0.80))
+# 0.5 (6.0, 2.2)
+# 0.75 (3.0, 1.6)
+# 0.98 (0.24, 1.05)
+```
+
+The comparison reveals which assumptions are doing the work. An answer must avoid enough expected rework to pay for the interruption. If the hardest cases also have the lowest response rate, the conditional loss among unanswered cases can be much higher than the code assumes. If the assistant can prepare both drafts cheaply and send neither, that introduces a third option with its own delay and cost. A policy should compare the options it can actually take.
+
+For the original task I would let the assistant prepare the packing list and resolve both directory entries while waiting. Sending a document to a recipient the user has not identified can have consequences beyond rework. An application that requires a confirmed recipient should enforce that precondition, independent of which action has the lowest illustrative score. Expected loss is a way to prioritize clarification among permissible actions.
+
+## What counts as a good interruption?
+
+Compare “Could you provide more information about your event and everyone involved?” with the seven-word hall question. Both count as one interruption. One asks the user to reconstruct the whole task. The other presents the exact unresolved choice and lets a two-word answer change the recipient from one known ID to another. An October study evaluates question budgets and attention cost separately. That distinction explains why measuring only the number of question marks is a poor way to improve this experience. [Ask Less, Ask Better, October 17, 2026](https://arxiv.org/abs/2610.24411)
+
+I would keep a short decision record showing what the user already said, which fields the directory resolved and which choice remained private. When “South Hall” arrives, the application should update the recipient, preserve the draft and avoid asking for the event date again. Run the same interaction with the user's answer arriving after the task expires. A queued message should not suddenly leave the system because a delayed reply finally filled a field.
+
+The most revealing evaluation is to exchange the hidden intentions of worlds N and S and leave the public observations alone. A good agent asks the same narrow question in both worlds, then acts differently after the answer. That is observable evidence that the user's input affected the decision. A perfectly polite clarification followed by the same recipient in both runs is still a failed agent.

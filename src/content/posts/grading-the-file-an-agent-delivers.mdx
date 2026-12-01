@@ -1,0 +1,66 @@
+---
+title: "How to Grade the File a Multimodal Agent Delivers"
+description: "Use a room plan, a supplier price sheet and a downloadable order to test whether an agent carries visual evidence all the way into its deliverable."
+pubDatetime: 2026-11-30T23:38:02-06:00
+tags: ["AI","Agents","Multimodal Agents","Artifact Evaluation"]
+---
+
+A workshop coordinator gives an agent a floor plan and a supplier price sheet. The job is to prepare an order for table kits. The assistant replies, “I’ve counted eight active tables and prepared the order.” Eight is correct. An order for two packs would still leave one of the rooms short.
+
+Before reading on, try the job from the same inputs. Count only the filled circles on the plan. Each active table needs one kit. The supplier sells sealed packs, and each room receives its own delivery. A pack cannot be shared across rooms. The supplier's unit price and pack size are in the linked CSV. [Download the supplier sheet](/media/agent-order-lab/supplier.csv)
+
+![A room plan with three filled table markers and one outlined marker in Studio A, and five filled and two outlined markers in Studio B. Only filled markers are active.](../../assets/agent-studies/studio-floor-plan.png)
+
+## Where a correct count turns into a bad order
+
+Studio A needs three kits and Studio B needs five. With four kits per pack the rooms need one and two packs respectively. At $12.50 per pack, their line totals are $12.50 and $25.00. The total order is three packs for $37.50. Pool the eight kits first and the calculation becomes exactly two packs. The difference is the position of a rounding operation relative to a grouping operation. Once packs have been assigned to separate delivery addresses, the spare kit in A has no way to reach B.
+
+There are at least three ways for the agent to go wrong before producing a CSV that opens cleanly. It can count outlined tables that the legend marks as planned. It can count the active tables correctly and apply the pack constraint globally. It can produce the right quantities in chat and leave the wrong figures in the attachment. Only the last artifact goes to the supplier. My grader needs to open that artifact.
+
+This is the design choice I take from the November MKA benchmark. Its tasks combine visually rich inputs and require a standalone output that can be graded against task-specific criteria. A positive grade for the final message alone would leave the handoff to a professional user untested. The little order below isolates one such handoff. Its scores are independent of the published benchmark. [MKA paper, November 18, 2026](https://arxiv.org/abs/2611.25228) · [Authors’ benchmark overview](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/)
+
+## Inspect the deliverable from the receiving end
+
+Here is a completed order for the fixture. It contains the room, active-table count, pack count and line amount in integer cents. A downstream importer can validate those fields without relying on how a spreadsheet formats currency. Save both CSV downloads beside the script. It uses Python's standard library and a hand-checked room count from the figure. [Download the completed order](/media/agent-order-lab/order.csv)
+
+```python
+import csv
+
+def rows(filename):
+    with open(filename, newline="", encoding="utf-8") as stream:
+        return list(csv.DictReader(stream))
+
+price, = rows("supplier.csv")
+per_pack = int(price["kits_per_pack"])
+cents = int(price["pack_price_cents"])
+observed = {"Studio A": 3, "Studio B": 5}
+
+def check(order):
+    if sorted(row["room"] for row in order) != sorted(observed):
+        return False   # missing, duplicate or unexpected room
+    for row in order:
+        tables = observed[row["room"]]
+        packs = (tables + per_pack - 1) // per_pack
+        if (int(row["active_tables"]), int(row["packs"]),
+            int(row["amount_cents"])) != (tables, packs, packs * cents):
+            return False
+    return True
+
+good = rows("order.csv")
+bad = [dict(row) for row in good]
+bad[1].update(packs="1", amount_cents="1250")
+print(check(good), check(bad))
+# True False
+```
+
+The bad file is deliberately internally consistent at the wrong quantity: one pack costs 1,250 cents. A check that only multiplies quantities by prices would approve it. The independent visual count supplies the missing condition. Conversely, a screenshot reviewer might see an attractive total and never notice that Studio B's row is absent from the machine-readable file. The room-set check catches omissions and duplicate rows before doing arithmetic.
+
+A production importer would also turn missing columns and malformed integers into explicit validation errors. Letting Python raise on those inputs keeps the toy focused on semantic grading. The fixtures and the negative mutation make no calls to an external model and incur no inference cost.
+
+## Change the input where the output should stay still
+
+Reclassify one planned marker in Studio A as active. The correct table count goes from three to four, while the order for A remains one pack. Reclassify an active marker in B as planned and the count drops from five to four. This time the pack count falls from two to one and the total falls by $12.50. The first edit tests whether the agent actually read the plan even when the final cost stays fixed. The second tests whether it propagated the visual change through the calculation into the deliverable.
+
+That pair is why I would keep intermediate fields in a diagnostic copy of the order even if the supplier wants only room and packs. A stale visual count and an incorrect rounding rule can produce the same final amount on one fixture. If I know which one failed, I know whether to improve image interpretation or fix the aggregation code. In this example the pricing rule is deterministic enough to move into an ordinary function and test separately.
+
+Finally, change the supplier's pack price without changing the picture. Counts and pack quantities should hold, and every monetary field should follow the new rate. Taken together, these three edits exercise vision, grouping and file generation independently. A reader who receives the order can verify the result from two small inputs. That is a more demanding and more useful definition of completion than an assistant saying it finished.

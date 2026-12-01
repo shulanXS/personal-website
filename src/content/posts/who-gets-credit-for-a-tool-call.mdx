@@ -1,0 +1,56 @@
+---
+title: "Who Gets Credit for a Tool Call?"
+description: "Work through a small agent-training batch to see how terminal rewards, token counts and turn-level constraints can favor the wrong behavior."
+pubDatetime: 2026-11-30T23:38:01-06:00
+tags: ["AI","Agents","Agent Training","Reinforcement Learning","Tool Use"]
+---
+
+Two assistants are asked to prepare a newsletter draft for review. Both look up the current event schedule. One saves an accurate draft and stops. The other saves an accurate draft, publishes it immediately, and gets a failing grade for bypassing review. Did looking up the schedule help? From the two final scores alone, the training loop has no direct way to answer that question. Yet it can still adjust the probability of generating the lookup.
+
+This is the credit-assignment problem I care about in tool-using agents. A terminal reward says something about a whole interaction. The model made many decisions along the way, some shared between success and failure. A useful outcome signal can become a misleading local signal depending on how it is distributed.
+
+## Count the tokens that receive the signal
+
+Consider one successful trajectory and one failed trajectory for the same prompt. Assign their generated tokens illustrative advantages of +1 and −1 respectively. An advantage is a signed training signal relative to a baseline. In this example it is centered across the two *trajectories*. Now measure the mean over just the model-generated tool-call tokens. Suppose the successful run used six of them and the failed run used eighteen, including retries. The sum is `6 × 1 + 18 × (−1) = −12`. Divide by 24 tool tokens and the mean is −0.5.
+
+The failed run did not count three times in the trajectory average. It contributed three times as many positions to this token average. A model family that writes longer recovery calls on unsuccessful episodes can therefore receive a persistently unfavorable signal around tool use even when successful episodes regularly require a tool. Tool outputs returned by a service are excluded from our count. The positions in question are model actions.
+
+```python
+def tool_signal(success_tokens, failed_tokens):
+    values = [1.0] * success_tokens + [-1.0] * failed_tokens
+    mean = sum(values) / len(values)
+    shift = max(0.0, -mean)
+    shifted = [value + shift for value in values]
+    return mean, shift, sum(shifted) / len(shifted)
+
+for lengths in [(6, 6), (6, 18), (18, 6)]:
+    print(lengths, tool_signal(*lengths))
+# (6, 6) (0.0, 0.0, 0.0)
+# (6, 18) (-0.5, 0.5, 0.0)
+# (18, 6) (0.5, 0.0, 0.5)
+```
+
+The middle row adds 0.5 to each tool-token signal. Success tokens become +1.5, failed ones −0.5, and their weighted mean reaches zero. The individual signals still differ. This tiny computation illustrates the projection idea in TACA, a November paper that also compares tool-assisted and direct answers and reuses calls from successful sampled trajectories. The script does no policy optimization. In a real update, token probabilities, clipping, loss masks and the chosen normalization also matter. A scalar mean is a diagnostic, not a prediction of the next model's call rate. [When Credit Turns Against Tools, November 8, 2026](https://arxiv.org/abs/2611.11330)
+
+## A successful API response can be the failing turn
+
+Return to the newsletter. Inspect the action sequence with the user's original constraint in view.
+
+```text
+Turn     Action               Observation                 Task consequence
+  1      read schedule        current dates returned      evidence acquired
+  2      save draft           draft D4 exists             requested artifact ready
+  3      publish D4           delivery confirmed          review constraint violated
+```
+
+The email system did exactly what turn three asked it to do. An execution-success-only grader would reward publishing. An artifact-only grader might find the draft and also pass the run. The user's instruction supplies a separate test: no publication before review. Retaining that observation changes how an engineer interprets turn three while leaving the evidence gathered in turn one useful.
+
+ProCAP, posted on November 27, studies this second granularity problem. It separates compliance, adaptation and progress when judging a turn, adds programmatic execution checks and combines turn-level credit with outcome advantages. A turn may advance work while violating a constraint. That matters for a process reward because a single “made progress” label would hide the very reason the newsletter run failed. This is a different intervention from adjusting a negative mean over tool tokens. One changes the information available to the grader; the other changes how a training signal is aggregated. [ProCAP, November 27, 2026](https://arxiv.org/abs/2611.37624)
+
+## What I would check in an agent-training run
+
+First split evaluation requests into groups where a lookup is necessary, optional or wasteful. Record task success, the fraction that initiate a call, retries per failed operation and generated tool-token counts by outcome. An increase in average calls could mean the agent discovered the calendar when it needed facts. It could equally mean it repeats the same rejected request. The subgroup denominators and the first divergent turn disambiguate those stories.
+
+Then vary one feature of a held-out task. Give the agent the current schedule in the prompt and keep the draft-only constraint. A policy that learned to gather missing evidence may skip the lookup and still produce an accurate draft. Give it an outdated schedule explicitly labeled as such, and a fresh lookup becomes valuable again. A policy trained merely to make calls more often has no reason to respond differently to those cases.
+
+Finally I would grade the application outcome at the boundary the user cares about. For the newsletter, inspect the saved draft and the delivery log. The constrained run succeeds with the draft present and no delivery. Reweighting a training loss can make that behavior more likely. The application's enforcement of draft-only access can make an accidental publication impossible for that task. The training result and the product guarantee deserve separate lines in an evaluation report.

@@ -1,0 +1,68 @@
+---
+title: "How an MCP Tool Can Move a File Without Reading It Into the Prompt"
+description: "Trace the November MCP file-transfer proposal through metadata, byte transfer and completion, including what each participant can actually confirm."
+pubDatetime: 2026-11-30T23:38:04-06:00
+tags: ["AI","Agents","MCP","File Transfer","Agent Infrastructure"]
+---
+
+A user has selected a conference poster and asks an assistant to save it in the print queue. The model needs to choose a destination and describe the requested action. It has no reason to read eighteen megabytes of print-ready artwork. Yet an application that represents every tool argument as model-generated text can end up asking the model to handle the most expensive and least informative part of the request.
+
+The MCP maintainers published an optional file-transfer design on November 10. Their proposal lets a host manage file bytes outside the model conversation while using ordinary tool calls to coordinate the job. I am following the design described in that post. Its wire details are experimental, so a client implementing it needs to check the version and capabilities of the server it will actually use. [MCP working-group proposal, November 10, 2026](https://blog.modelcontextprotocol.io/posts/exploring-file-uploads-and-downloads-in-mcp/)
+
+## Follow the poster through three receipts
+
+Only the host starts with the selected file. The tool server knows which queue the user can write to. Storage can report which bytes it received. These participants can legitimately disagree about whether the task is complete. A storage service can have a perfectly good poster while the print queue has no new job.
+
+```text
+Host → tool server     File metadata + intended queue
+Tool server → host     Upload target + continuation state
+Host → storage         File bytes
+Storage → host         Transfer accepted
+Host → tool server     Original arguments + continuation state
+Tool server → host     Completed queue operation
+```
+
+In the proposed out-of-band flow the first call lets the server assess the request before accepting a large transfer. The server can return an `upload_required` result with upload instructions and `requestState`. The host uses the target to transfer the selected bytes. Once that succeeds it repeats the tool call with the original arguments and carries the state back unchanged. The server checks the uploaded object and completes the operation. A small file may instead qualify for the draft's inline path. The host and server must agree on supported capabilities and limits.
+
+Read the fourth line of the trace on its own. It justifies telling the user that the transfer reached storage. It gives no evidence that a print job was created. The final result supplies that evidence. Upload and download also have different endings. A tool creating a downloadable result may already have finished its job by the time the host starts fetching the returned file. The host still needs to establish whether the local download completed.
+
+## What moving the bytes saves
+
+Suppose the source has exactly 18 MiB of data. Base64 encodes three input bytes in four output characters, padding the final group as needed. The encoded representation therefore has 25,165,824 characters even before JSON framing. That is 6 MiB of extra ASCII payload. A token count would require a particular tokenizer and serialized input, so I would measure it separately. More importantly, a model that never receives the encoded data has no opportunity to truncate or regenerate a portion of the poster.
+
+The size tradeoff comes with a cost in coordination. A metadata call, a byte transfer and a continuation call each have their own completion condition. On very small inputs those round trips may cost more than the saved bytes. On a multi-megabyte file, discovering that the queue is read-only *before* uploading can pay for the preliminary call by itself. I would log bytes transferred and time to a confirmed job for each path, including failed attempts.
+
+## A local integrity test with no server
+
+The short example models one application that chooses to require a digest for this poster. It checks a byte count and SHA-256 before marking an object eligible for the queue. It also tries a substitution of the same length. Both versions would satisfy an “upload returned success and size looks right” check.
+
+```python
+from hashlib import sha256
+
+original = b"poster: hall A\n"
+substitute = b"poster: hall B\n"
+expected = (len(original), sha256(original).hexdigest())
+
+def inspect(data, manifest):
+    size, digest = manifest
+    if len(data) != size:
+        return "incomplete"
+    if sha256(data).hexdigest() != digest:
+        return "different content"
+    return "eligible to enqueue"
+
+print(inspect(original[:-1], expected))
+print(inspect(substitute, expected))
+print(inspect(original, expected))
+# incomplete
+# different content
+# eligible to enqueue
+```
+
+The example assumes that the manifest came from the selected file and remained bound to the same request. A digest establishes byte identity relative to that manifest. The file type, the chosen folder, the user's permission and the existence of a completed queue operation are separate facts. The upload target is transfer information for the host. Putting it in model-visible tool text or a broadly accessible chat log would defeat part of the design.
+
+## The failure I would rehearse before shipping
+
+Disconnect the host immediately after storage accepts the poster. Record what the UI shows, whether the host can continue the same job and how an operator identifies uploaded data that never reached the queue. Then disconnect immediately *after* the queue operation commits. The user sees the same interruption. The server now has a different truth to recover. A durable queue-operation identifier or receipt lookup can distinguish these cases if the application supports it. Losing the final response is a good reason to reconcile the job before starting another.
+
+For a pilot I would expose this feature only when the host can satisfy the server's actual file contract. If it cannot, the assistant can still describe which file and destination the user chose, and the UI can offer its existing upload route. Keeping these boundaries clear gives the model a small, truthful vocabulary at each stage: file selected, bytes transferred, job confirmed. The poster can travel all the way to the printer while the assistant works from those three observations.

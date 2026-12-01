@@ -1,0 +1,55 @@
+---
+title: "When Zoom Hides the Right Button"
+description: "Diagnose a computer-use agent’s wrong click by separating target visibility, row identity, candidate generation and coordinate selection."
+pubDatetime: 2026-11-30T23:38:05-06:00
+tags: ["AI","Agents","Computer Use","Visual Grounding"]
+---
+
+“Export the November statement.” On the screen below, October and November each have an Export control at the right edge. An assistant zooms in until the icon is unmistakable, then exports October. The image got sharper. The evidence that identified the right control disappeared.
+
+It helps to try the task twice yourself. In the full view, find November and follow its row to the right. Now look only at the tight crop. You can identify a download icon, but the crop gives you no way to establish which month's file it will export. Reading the icon and connecting it to a row are two different visual tasks.
+
+![A synthetic billing screen and two crops. The wide row crop retains November and its export icon. The tight crop retains only the icon.](../../assets/agent-studies/statement-crops.png)
+
+## One crop changes two variables
+
+GUI grounding turns a request and a screenshot into a location where the agent can act. In ScaleDiag, the authors separately vary visual scale and context, the information in the instruction, and sampling and selection of candidate points. Their November experiments find that extra zoom can eventually hurt, and that a correct sampled location can be available even when the selection procedure misses it. Those results suggest a much more informative debugging experiment than increasing the image size and rerunning the whole agent. [ScaleDiag, November 18, 2026](https://arxiv.org/abs/2611.25297)
+
+For the synthetic screen here, the target is 24 × 24 pixels on an 800 × 400 canvas. It occupies 0.18% of the screen. A 720 × 80 crop along the November row brings that fraction to 1%. A 160 × 80 crop around the right edge raises it to 4.5%. All three numbers are correct. The crop with the highest fraction is the only one missing the word “November.” A chart of accuracy against crop fraction alone would conceal that loss.
+
+I would test two interventions separately. First enlarge the whole November row while preserving both its label and its button. Then mask the label while keeping the button at exactly the same scale. A drop after the second change is much better evidence of a row-binding problem than the original wrong click. For a toolbar with one unique Export button, the same mask might make no difference. That makes it a useful control.
+
+## Where did the click actually land?
+
+A model may report coordinates relative to a resized crop. A GUI driver needs a point in the screen's coordinate space. In this fixture the wide row starts at screen position (40, 220) and measures 720 × 80. Suppose a model reads it resized to 360 × 40. Its predicted point (338, 20) maps back to (716, 260). Sending the crop-relative point directly to the driver would miss both buttons.
+
+```python
+def on_screen(point, model_size, crop):
+    x, y = point
+    width, height = model_size
+    left, top, right, bottom = crop
+    return (left + x * (right - left) / width,
+            top + y * (bottom - top) / height)
+
+def hits(point, box):
+    x, y = point
+    left, top, right, bottom = box
+    return left <= x < right and top <= y < bottom
+
+button = (704, 248, 728, 272)
+click = on_screen((338, 20), (360, 40), (40, 220, 760, 300))
+print(click, hits(click, button))
+# (716.0, 260.0) True
+```
+
+This transform assumes pure resizing. Letterboxing adds padding that must be removed before scaling. A desktop application may also distinguish device pixels from display coordinates. I would record the crop rectangle, resize dimensions and driver coordinates with a wrong-click report. A point repeatedly off by the width of a sidebar often deserves a geometry test before another round of model evaluation.
+
+## Three guesses can make the wrong answer look certain
+
+Consider three sampled screen points: (716, 160), (712, 256) and (715, 159). The first and third land on October. The second lands on November. An evaluator allowed to choose after reading the ground truth can score this set as a success. A selector choosing the densest cluster will send the click to October. Collecting both numbers distinguishes how often the model *proposed* something usable from how often the product *used* it.
+
+For this particular interface, I would give a selector one extra piece of evidence: the row label beside each proposed control. An accessibility tree may supply the association on some surfaces. On a screen-only surface the selector can inspect the wider strip. I would test that addition on a layout with the row order reversed. A selector that merely learned “November is the second button” will fail while one that binds the label to its row should survive.
+
+A click is only the end of grounding. The user's task ends when the intended file exists. After executing against a disposable test window I would inspect the exported statement's period, which separates “correct hit, wrong application state” from “wrong hit.” A recent openJiuwen paper similarly treats observing the result of a desktop action as a distinct harness responsibility. A fresh screen or file observation is valuable precisely because the model's proposed coordinates cannot establish the outcome. [Towards Hyper Agents for Long-Horizon Computer Use, November 27, 2026](https://arxiv.org/abs/2611.36988)
+
+For a bug report on this example, I would keep four things together: the full screen, the crop shown to the model, the chosen screen point and the month on the exported file. With that record an engineer can tell whether to repair the crop, the selector, the coordinate conversion or the action after the click.

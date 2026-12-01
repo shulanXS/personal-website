@@ -1,0 +1,68 @@
+---
+const prior = 60;
+const specificity = 90;
+const sensitivity = 80;
+const leftEmpty = prior * (100 - sensitivity) / 100;
+const rightEmpty = (100 - prior) * specificity / 100;
+const posterior = 100 * leftEmpty / (leftEmpty + rightEmpty);
+---
+
+<drawer-observation data-prior={prior} data-specificity={specificity}>
+  <figure>
+    <figcaption>If the left drawer looks empty</figcaption>
+    <p>Out of 100 searches, the roll starts on the left in 60. The camera correctly reports an empty left drawer in 90% of right-side cases.</p>
+    <label hidden>
+      Detection rate when the roll is on the left
+      <input type="range" min="0" max="100" step="5" value={sensitivity} aria-valuetext={`${sensitivity}%`} />
+      <strong data-rate>{sensitivity}%</strong>
+    </label>
+    <dl>
+      <div><dt>Empty views with the roll on the left</dt><dd data-miss>{leftEmpty}</dd></div>
+      <div><dt>Empty views with the roll on the right</dt><dd>{rightEmpty}</dd></div>
+    </dl>
+    <p class="verdict" role="status">Chance the roll is still on the left after an empty view: <strong data-posterior>{posterior.toFixed(1)}%</strong></p>
+  </figure>
+</drawer-observation>
+
+<style>
+  figure { margin: 1.6rem 0; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid color-mix(in srgb, currentColor 30%, transparent); border-radius: .65rem; }
+  figcaption { color: inherit; font-size: 1.1em; font-weight: 700; margin: 0; }
+  p { margin: .65rem 0; }
+  label { display: grid; grid-template-columns: minmax(0, 1fr) 3.5em; column-gap: .75rem; margin: 1.25rem 0; }
+  label[hidden] { display: none; }
+  input { grid-column: 1; width: 100%; accent-color: var(--accent); }
+  [data-rate] { grid-column: 2; text-align: right; }
+  dl { margin: 1rem 0; }
+  dl div { display: flex; gap: 1rem; justify-content: space-between; padding: .4rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+  dt, dd { margin: 0; }
+  dd, strong { font-variant-numeric: tabular-nums; }
+  .verdict { margin-bottom: 0; }
+</style>
+
+<script>
+  class DrawerObservation extends HTMLElement {
+    connectedCallback() {
+      const slider = this.querySelector("input")!;
+      const label = this.querySelector("label")!;
+      const rate = this.querySelector<HTMLElement>("[data-rate]")!;
+      const miss = this.querySelector<HTMLElement>("[data-miss]")!;
+      const posterior = this.querySelector<HTMLElement>("[data-posterior]")!;
+      const prior = Number(this.dataset.prior);
+      const emptyRight = (100 - prior) * Number(this.dataset.specificity) / 100;
+      const update = () => {
+        const sensitivity = slider.valueAsNumber;
+        const emptyLeft = prior * (100 - sensitivity) / 100;
+        rate.textContent = `${sensitivity}%`;
+        slider.setAttribute("aria-valuetext", rate.textContent);
+        miss.textContent = String(emptyLeft);
+        posterior.textContent = `${(100 * emptyLeft / (emptyLeft + emptyRight)).toFixed(1)}%`;
+      };
+      slider.oninput = update;
+      update();
+      label.hidden = false;
+    }
+  }
+  if (!customElements.get("drawer-observation")) {
+    customElements.define("drawer-observation", DrawerObservation);
+  }
+</script>

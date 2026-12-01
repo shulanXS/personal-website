@@ -1,0 +1,53 @@
+---
+title: "What an Empty Drawer Tells a Planning Agent"
+description: "A two-drawer example makes belief updates, unreliable observations and changes in the world concrete for an agent choosing its next action."
+pubDatetime: 2026-11-30T23:38:00-06:00
+tags: ["AI","Agents","Planning","Belief Updates","Embodied Agents"]
+---
+
+import DrawerObservation from "@/components/DrawerObservation.astro";
+
+A workshop assistant needs a roll of blue tape. It usually lives in the left drawer. The assistant opens that drawer, looks inside, and sees no tape. What should it believe now? A text summary might say “left drawer empty,” and a planner reading the summary might treat the right drawer as a certainty. A roll hidden behind a box would make that reasoning fail even though the camera reported its observation honestly.
+
+I would give the planner a different representation. Keep the physical alternatives, what the camera actually reported and how likely that report was under each alternative. This makes a negative observation useful without turning it into an infallible statement about the world.
+
+## Two explanations for the same empty view
+
+For this deliberately closed example there is one roll and it is in exactly one of two drawers. Before the observation, assign 60% probability to left and 40% to right. Suppose the camera recognizes a roll in the left drawer 80% of the time when it is there. When it is absent, the camera correctly shows no roll 90% of the time. These are illustrative sensor characteristics, independent of any particular model.
+
+Imagine 100 comparable searches. About 60 start with the roll on the left. An empty-looking left view occurs in about 12 of those because the camera misses it one time in five. Of the 40 right-side cases, about 36 also give an empty-looking left view. Among the 48 empty observations, 12 are therefore cases in which the roll really was on the left. That makes the updated left probability 12/48, or 25%. The camera changed the odds substantially and left room for a miss.
+
+<DrawerObservation />
+
+Move the sensitivity down to 10%. A left-side roll now produces an empty observation 90% of the time, exactly as often as a right-side roll does. At that point the observation gives no information about location and the posterior returns to the initial 60%. Raising sensitivity makes an empty view stronger evidence against left. A number such as “camera confidence 0.8” would tell us too little to perform this update. We need to know what the observation means in both possible worlds.
+
+## From a belief to a next action
+
+Suppose opening either drawer from the current position costs the same and a thorough physical search will find the tape if present. After the ordinary camera observation, checking right first succeeds immediately in 75% of cases. If a miss requires checking the other drawer, the expected number of checks is `0.75 × 1 + 0.25 × 2 = 1.25`. Starting left costs 1.75 checks on average. The calculation connects an observation to a decision a runtime can take.
+
+Now put the right drawer across the building. If checking left costs one minute and checking right costs ten, an exhaustive left-first policy costs `1 + 0.75 × 10 = 8.5` minutes in expectation. Right-first costs `10 + 0.25 × 1 = 10.25` minutes under this simplified additive cost model. The more probable drawer stays the same while the preferred order reverses. A belief is a model of uncertainty. Choosing an action also requires a model of cost.
+
+The November BeliefAct paper represents task-relevant uncertainties as questions with weighted possible answers, along with test actions and expected observations. It revises the weights as observations arrive and studies agents in household settings with uncertainty about locations, preferences and external changes. The two-drawer calculation here is a transparent Bayesian example of the underlying reasoning problem. It does not reproduce the paper's free-form planner or establish calibrated probabilities for a language model. [Grounded in Imagination, November 27, 2026](https://arxiv.org/abs/2611.37955)
+
+## A second look and a later look mean different things
+
+Repeating the same image through a deterministic detector supplies the same evidence twice. Multiplying by the empty-view likelihood a second time assumes another conditionally independent observation. When the tape is hidden behind the same box, the two misses are likely correlated. A more informative test might move the box, change viewpoint or physically inspect the drawer. The action is valuable because it changes the evidence available, even when the first lookup was cheap.
+
+Time introduces another issue. Imagine a colleague tidies the workshop between the camera observation and the next visit. In this hypothetical transition, a left-side roll moves right with probability 0.30 and a right-side roll moves left with probability 0.20. From the updated 25% left probability, the probability of left *after tidying* becomes 32.5%. The following script keeps observation and transition separate so each number can be checked.
+
+```python
+def after_empty(prior_left, sensitivity, specificity):
+    missed_left = prior_left * (1 - sensitivity)
+    empty_when_right = (1 - prior_left) * specificity
+    evidence = missed_left + empty_when_right
+    if evidence == 0:
+        raise ValueError("observation impossible under this model")
+    return missed_left / evidence
+
+left = after_empty(0.60, 0.80, 0.90)
+after_tidy = left * 0.70 + (1 - left) * 0.20
+print(f"{left:.1%}", f"{after_tidy:.1%}")
+# 25.0% 32.5%
+```
+
+There is no need to fit a household simulator before an application can benefit from this distinction. In a debugging trace, retain the tested hypothesis, what the observation would look like under a competing hypothesis, the actual observation and any subsequent external change. Then ask whether the next action changed in the expected direction. With a perfect left-side inspection an empty drawer eliminates left. With an uninformative view the prior survives. If both inputs produce the same categorical “right drawer” memory, the bug occurs before planning begins.
