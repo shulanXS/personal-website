@@ -1,14 +1,19 @@
 ---
 import type { MarkdownHeading } from "astro";
+import OutlineRows, { type OutlineNode } from "./OutlineRows.astro";
 interface Props {
   headings: MarkdownHeading[];
   label: string;
 }
 const { headings, label } = Astro.props;
-const groups: { parent: MarkdownHeading; children: MarkdownHeading[] }[] = [];
+const roots: OutlineNode[] = [];
+const path: OutlineNode[] = [];
 for (const heading of headings) {
-  if (heading.depth === 2) groups.push({ parent: heading, children: [] });
-  if (heading.depth === 3) groups.at(-1)?.children.push(heading);
+  while (path.length && path[path.length - 1].heading.depth >= heading.depth)
+    path.pop();
+  const node = { heading, children: [] };
+  (path.at(-1)?.children ?? roots).push(node);
+  path.push(node);
 }
 ---
 
@@ -24,29 +29,7 @@ for (const heading of headings) {
     aria-label={label}
     data-pagefind-ignore
   >
-    {
-      groups.map(({ parent, children }, i) => (
-        <div class="chapter">
-          <a
-            class="parent"
-            href={`#${parent.slug}`}
-            aria-expanded={children.length ? "false" : undefined}
-            aria-controls={children.length ? `outline-group-${i}` : undefined}
-          >
-            {parent.text}
-          </a>
-          {children.length > 0 && (
-            <ul id={`outline-group-${i}`} hidden>
-              {children.map(h => (
-                <li>
-                  <a href={`#${h.slug}`}>{h.text}</a>
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      ))
-    }
+    <OutlineRows nodes={roots} />
   </nav>
 </writing-outline>
 <style>
@@ -94,43 +77,48 @@ for (const heading of headings) {
     font-size: 0.78rem;
     line-height: 1.45;
   }
-  .chapter + .chapter {
+  nav :global(.chapter + .chapter) {
     margin-top: 0.15rem;
   }
-  a {
+  nav :global(a) {
     display: block;
     overflow-wrap: anywhere;
   }
-  .parent {
+  nav :global(.parent) {
     padding: 0.42rem 0.35rem;
     text-align: center;
     border-radius: 1rem;
   }
-  a:hover,
-  ul a[aria-current] {
+  nav :global(a:hover),
+  nav :global(a[aria-current]) {
     color: var(--outline-accent);
   }
-  .parent:hover {
+  nav :global(.parent:hover) {
     background: color-mix(in srgb, var(--outline-accent) 10%, transparent);
   }
-  .parent[data-active] {
+  nav :global(.parent[data-active]) {
     color: var(--outline-on-accent);
     background: var(--outline-accent);
     font-weight: 650;
   }
-  ul {
+  nav :global(.subrows) {
     margin: 0.3rem 0.15rem 0.5rem 0.4rem;
     padding-left: 0.45rem;
     list-style: none;
     border-inline-start: 1px solid
       color-mix(in srgb, var(--outline-accent) 35%, transparent);
   }
-  ul a {
+  nav :global(.nested > a) {
     font-size: 0.72rem;
     padding: 0.3rem 0;
   }
-  [hidden] {
+  :global(.subrows[hidden]) {
     display: none;
+  }
+  @media (max-width: 47.99rem) {
+    :global(main[data-pagefind-meta="type:posts"]) writing-outline {
+      --inset-bottom: max(6rem, env(safe-area-inset-bottom));
+    }
   }
 </style>
 <script>
@@ -140,7 +128,9 @@ for (const heading of headings) {
       this.controller?.abort();
       this.controller = new AbortController();
       const { signal } = this.controller;
-      const parents = [...this.querySelectorAll<HTMLAnchorElement>(".parent")];
+      const parents = [
+        ...this.querySelectorAll<HTMLAnchorElement>("a[aria-controls]"),
+      ];
       const entries = [
         ...this.querySelectorAll<HTMLAnchorElement>("a"),
       ].flatMap(link => {
@@ -153,11 +143,11 @@ for (const heading of headings) {
         for (const parent of parents) {
           const list = parent.nextElementSibling;
           if (!(list instanceof HTMLElement)) continue;
-          list.hidden = parent !== selected;
+          list.hidden = !selected || !parent.parentElement?.contains(selected);
           parent.setAttribute("aria-expanded", String(!list.hidden));
         }
       }
-      function update() {
+      const update = () => {
         let low = 0,
           high = entries.length;
         while (low < high) {
@@ -167,14 +157,14 @@ for (const heading of headings) {
           else high = mid;
         }
         const current = entries[Math.max(0, low - 1)]?.link;
-        const group = current?.closest(".chapter");
+        const group = current?.closest(".chapter:not(.nested)");
         for (const { link } of entries) {
           if (link === current) link.setAttribute("aria-current", "location");
           else link.removeAttribute("aria-current");
         }
-        for (const parent of parents)
+        for (const parent of this.querySelectorAll(".parent"))
           parent.toggleAttribute("data-active", parent.parentElement === group);
-      }
+      };
       for (const parent of parents)
         parent.addEventListener(
           "click",
@@ -200,8 +190,7 @@ for (const heading of headings) {
               heading.previousElementSibling === target ||
               heading.previousElementSibling?.contains(target)
           );
-          if (entry)
-            expand(entry.link.closest(".chapter")!.querySelector(".parent"));
+          if (entry) expand(entry.link);
         }
         update();
       };

@@ -1,0 +1,35 @@
+---
+import type { MarkdownHeading } from "astro";
+
+export interface OutlineNode {
+  heading: MarkdownHeading;
+  children: OutlineNode[];
+}
+interface Props {
+  nodes: OutlineNode[];
+  nested?: boolean;
+}
+const { nodes, nested = false } = Astro.props;
+---
+
+{
+  nodes.map(({ heading, children }) => (
+    <div class:list={["chapter", { nested }]}>
+      <a
+        class:list={[!nested && "parent"]}
+        href={`#${heading.slug}`}
+        aria-expanded={children.length ? "false" : undefined}
+        aria-controls={
+          children.length ? `outline-group-${heading.slug}` : undefined
+        }
+      >
+        {heading.text}
+      </a>
+      {children.length > 0 && (
+        <div class="subrows" id={`outline-group-${heading.slug}`} hidden>
+          <Astro.self nodes={children} nested />
+        </div>
+      )}
+    </div>
+  ))
+}

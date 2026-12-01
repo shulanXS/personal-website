@@ -64,7 +64,7 @@ const locale = Astro.currentLocale ?? config.site.lang;
 const t = useTranslations(config.site.uiLang);
 
 const { Content, headings } = await render(work);
-const hasOutline = headings.filter(heading => heading.depth === 2).length >= 2;
+
 
 const tags = data.tags ?? [];
 ---
@@ -170,7 +170,7 @@ const tags = data.tags ?? [];
       <Content />
     </article>
     {
-      hasOutline && (
+      headings.length > 0 && (
         <WritingOutline {headings} label={t.writing.tableOfContents} />
       )
     }
