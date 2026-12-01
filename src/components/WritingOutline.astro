@@ -1,0 +1,199 @@
+---
+import type { MarkdownHeading } from "astro";
+interface Props {
+  headings: MarkdownHeading[];
+  label: string;
+}
+const { headings, label } = Astro.props;
+const groups: { parent: MarkdownHeading; children: MarkdownHeading[] }[] = [];
+for (const heading of headings) {
+  if (heading.depth === 2) groups.push({ parent: heading, children: [] });
+  if (heading.depth === 3) groups.at(-1)?.children.push(heading);
+}
+---
+
+<writing-outline>
+  <nav aria-label={label} data-pagefind-ignore>
+    {
+      groups.map(({ parent, children }, i) => (
+        <div class="chapter">
+          <a
+            class="parent"
+            href={`#${parent.slug}`}
+            aria-expanded={children.length ? "false" : undefined}
+            aria-controls={children.length ? `outline-group-${i}` : undefined}
+          >
+            {parent.text}
+          </a>
+          {children.length > 0 && (
+            <ul id={`outline-group-${i}`} hidden>
+              {children.map(h => (
+                <li>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      ))
+    }
+  </nav>
+</writing-outline>
+<style>
+  :global([data-theme="dark"]) writing-outline {
+    --outline-accent: #d3aa86;
+  }
+  writing-outline {
+    --outline-accent: #805536;
+    display: block;
+    position: sticky;
+    top: 15vh;
+    align-self: start;
+    max-height: 74vh;
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+  nav {
+    padding: 0.5rem;
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+  .chapter {
+    position: relative;
+    padding-right: 0.8rem;
+    border-right: 1px solid
+      color-mix(in srgb, var(--outline-accent) 30%, var(--background));
+  }
+  a {
+    display: block;
+    text-align: right;
+    padding: 0.42rem 0;
+    overflow-wrap: anywhere;
+  }
+  .parent::after {
+    content: "";
+    position: absolute;
+    right: -0.23rem;
+    top: 0.8rem;
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 50%;
+    background: var(--background);
+    border: 1px solid color-mix(in srgb, var(--outline-accent) 55%, var(--background));
+  }
+  .parent[data-active]::after {
+    background: var(--outline-accent);
+    border-color: var(--outline-accent);
+    outline: 3px solid color-mix(in srgb, var(--outline-accent) 18%, var(--background));
+  }
+  a:hover,
+  a[aria-current],
+  .parent[data-active] {
+    color: var(--outline-accent);
+  }
+  .parent[data-active] {
+    font-weight: 650;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  ul a {
+    font-size: 0.72rem;
+    padding: 0.3rem 0;
+  }
+  [hidden] {
+    display: none;
+  }
+  @media (max-width: 600px) {
+    nav {
+      padding-inline: 0.25rem;
+    }
+    .chapter {
+      padding-right: 0.55rem;
+    }
+  }
+</style>
+<script>
+  class WritingOutline extends HTMLElement {
+    private controller?: AbortController;
+    connectedCallback() {
+      this.controller?.abort();
+      this.controller = new AbortController();
+      const { signal } = this.controller;
+      const parents = [...this.querySelectorAll<HTMLAnchorElement>(".parent")];
+      const entries = [
+        ...this.querySelectorAll<HTMLAnchorElement>("a"),
+      ].flatMap(link => {
+        const heading = document.getElementById(
+          decodeURIComponent(link.hash.slice(1))
+        );
+        return heading ? [{ heading, link }] : [];
+      });
+      function expand(selected: Element | null) {
+        for (const parent of parents) {
+          const list = parent.nextElementSibling;
+          if (!(list instanceof HTMLElement)) continue;
+          list.hidden = parent !== selected;
+          parent.setAttribute("aria-expanded", String(!list.hidden));
+        }
+      }
+      function update() {
+        let low = 0,
+          high = entries.length;
+        while (low < high) {
+          const mid = Math.floor((low + high) / 2);
+          if (entries[mid].heading.getBoundingClientRect().top <= 100)
+            low = mid + 1;
+          else high = mid;
+        }
+        const current = entries[Math.max(0, low - 1)]?.link;
+        const group = current?.closest(".chapter");
+        for (const { link } of entries) {
+          if (link === current) link.setAttribute("aria-current", "location");
+          else link.removeAttribute("aria-current");
+        }
+        for (const parent of parents)
+          parent.toggleAttribute("data-active", parent.parentElement === group);
+      }
+      for (const parent of parents)
+        parent.addEventListener(
+          "click",
+          event => {
+            if (
+              !event.ctrlKey &&
+              !event.metaKey &&
+              !event.shiftKey &&
+              !event.altKey
+            )
+              expand(parent);
+          },
+          { signal }
+        );
+      const restore = () => {
+        const target = document.getElementById(location.hash.slice(1)) ?? document.querySelector(":target");
+        if (target) {
+          const entry = entries.find(
+            ({ heading }) =>
+              heading === target ||
+              heading.previousElementSibling === target ||
+              heading.previousElementSibling?.contains(target)
+          );
+          if (entry)
+            expand(entry.link.closest(".chapter")!.querySelector(".parent"));
+        }
+        update();
+      };
+      window.addEventListener("scroll", update, { passive: true, signal });
+      window.addEventListener("hashchange", restore, { signal });
+      restore();
+    }
+    disconnectedCallback() {
+      this.controller?.abort();
+    }
+  }
+  if (!customElements.get("writing-outline"))
+    customElements.define("writing-outline", WritingOutline);
+</script>
