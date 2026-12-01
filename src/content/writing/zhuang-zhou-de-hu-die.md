@@ -2,7 +2,7 @@
 title: 白日之外的赴约
 slug: zhuang-zhou-de-hu-die
 type: essay
-description: "梦里相处时，我甚至用不着猜她的心思。奇怪的是，醒来房间还是昨天那间，竟像凭空少了个人。我只能去洗一把脸，带着这点说不清的空落，把今天过下去。"
+description: "梦里见面时没觉得有什么稀奇，醒过来倒有点不习惯房间这么安静。"
 pubDatetime: 2025-04-18T08:19:00.000Z
 draft: false
 tags:

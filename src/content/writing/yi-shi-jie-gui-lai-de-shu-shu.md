@@ -2,7 +2,7 @@
 title: 观后感：《异世界归来的舅舅》
 slug: yi-shi-jie-gui-lai-de-shu-shu
 type: review
-description: "看舅舅拿世嘉游戏的经验闯异世界，我一开始笑得挺没心没肺。等他回到现代，对着旧游戏机掉眼泪，我才想起这十七年，两边的世界都没等过他。"
+description: "一开始光顾着笑舅舅的世嘉梗，直到他对着旧游戏机掉眼泪，我才想起他走了十七年。"
 rating: "9.4"
 pubDatetime: 2025-12-26T13:18:00.000Z
 draft: false

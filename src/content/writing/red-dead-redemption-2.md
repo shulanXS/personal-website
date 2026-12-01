@@ -2,7 +2,7 @@
 title: 游戏测评：《荒野大镖客：救赎2》
 slug: red-dead-redemption-2
 type: game
-description: "有时我读档，什么任务也不接，骑马出去烤两块鹿肉，等天慢慢黑。远处狼还在叫，谁也没催我。一个做出来的世界能容我这么闲着，我就还想回去。"
+description: "有时我开这个存档就为了骑马出去烤两块鹿肉，什么任务也不接。"
 pubDatetime: 2026-01-06T14:12:00.000Z
 draft: false
 tags:

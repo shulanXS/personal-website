@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：黑暗骑士》
 slug: the-dark-knight
 type: review
-description: "渡轮上的人没有按下去，照理说到这里就该松口气了。可片尾警犬追进隧道，戈登和蝙蝠侠替哥谭守住的明天，偏偏还得靠一个谎来撑。"
+description: "渡轮的人没按下引爆器，哥谭最后却还是得靠戈登撒一个谎。"
 pubDatetime: 2025-11-23T08:08:00.000Z
 draft: false
 tags:

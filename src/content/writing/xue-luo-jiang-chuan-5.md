@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 5
 status: completed
-description: "欠母亲的那十五分钟，我低着头才敢讲。她听完，用手指摸了摸笔记本的蓝封皮，很久才应了一声。有些话到这一步，已经用不着谁来宽慰谁了。"
+description: "说起欠母亲的那十五分钟，我一直没好意思抬头看她。"
 pubDatetime: 2025-09-23T08:03:00.000Z
 draft: false
 tags:

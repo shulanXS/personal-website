@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 4
 status: completed
-description: "隔着门上的玻璃，我看见她又拿起了笔。屋里刚刚才有人笑过，我便忍不住把这点响动往好处想，仿佛笑得出来的人，明天也一定还在。"
+description: "隔着门上的玻璃看见她又拿起笔，我忍不住把这事往好处想。"
 pubDatetime: 2025-09-22T10:11:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《这个男人来自地球》
 slug: the-man-from-earth
 type: review
-description: "一屋子教授问了约翰一晚上一万多年的事。我听到最后，最想知道的反倒是件小事：这个每过十年就收拾行李的人，这一次肯不肯多留几天？"
+description: "听完这一万多年的故事，我最想知道的倒是约翰这回会不会留下来。"
 pubDatetime: 2025-11-03T08:00:00.000Z
 draft: false
 tags:

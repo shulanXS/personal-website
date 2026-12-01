@@ -2,7 +2,7 @@
 title: 观后感：《大佛普拉斯》
 slug: da-fo-pu-la-si-du-cai
 type: review
-description: "法会办得越隆重，我越惦记大佛肚子里那几声响。诵经的人那么多，真有一个肯停下来听，肚财的命会不会稍微重一点？"
+description: "大佛肚子里响了几声，外面的法会照办，这个收尾我记了很久。"
 pubDatetime: 2025-02-10T08:48:00.000Z
 draft: false
 tags:

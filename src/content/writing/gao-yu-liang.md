@@ -2,7 +2,7 @@
 title: 角色分析：《人民的名义》高育良
 slug: gao-yu-liang
 type: character
-description: "高育良比谁都明白高小凤为什么会出现在自己面前。我看他最心凉的一点，是这么聪明的人每次退让一步，都还能把那一步讲得格外体面。"
+description: "高育良明知道高小凤是别人送来的，还是有本事把自己说服。"
 rating: "7"
 pubDatetime: 2026-01-08T06:14:00.000Z
 draft: false

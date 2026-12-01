@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 7
 status: completed
-description: "昨晚走廊的灯关了，她写自己有一点害怕。今天医院又照常忙起来，连日出都没迟。我二十二岁的那一年，却有一部分一直没能从昨晚走出来。"
+description: "我带着桂花赤豆元宵回来时，医院已经照常开始了新的一天。"
 pubDatetime: 2025-09-25T13:01:00.000Z
 draft: false
 tags:

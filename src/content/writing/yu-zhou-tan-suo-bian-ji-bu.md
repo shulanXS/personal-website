@@ -2,7 +2,7 @@
 title: 观后感：《宇宙探索编辑部》
 slug: yu-zhou-tan-suo-bian-ji-bu
 type: review
-description: "跟着唐志军抬了这么久的头，我也盼天上回一句话。可看他终于放下望远镜，肯在这片尘土里接着过日子，又觉得那一趟狼狈的远行到底没有白走。"
+description: "唐志军找了一路外星人，我更想聊聊他最后为什么肯放下望远镜。"
 rating: "9.2"
 pubDatetime: 2026-02-02T09:15:00.000Z
 draft: false

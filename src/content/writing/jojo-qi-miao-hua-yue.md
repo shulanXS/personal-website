@@ -2,7 +2,7 @@
 title: 观后感：《JOJO的奇妙冒险》
 slug: jojo-qi-miao-hua-yue
 type: review
-description: "替身能力越绕，我越乐意把战斗倒回去看一遍。可真叫我起鸡皮疙瘩的，有时就是明知赢面小得可怜，还有人站直了，说一句「我拒绝」。"
+description: "看 JOJO 的乐趣，有一半是跟着角色猜对方的替身到底怎么回事。"
 rating: "9"
 pubDatetime: 2025-05-26T13:05:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 观后感：《辉夜大小姐想让我告白》
 slug: hui-ya-da-jiao-jie-wang-xiang-wo-gao-bai
 type: review
-description: "两个人把一句告白算得跟打仗一样，害我笑了好久。可真要赢有什么难的，一直不开口就行。难的是先认输，还敢让对方看见自己有多当真。"
+description: "两个人为了不先告白费了这么多心思，看到后来我倒盼着他们早点认输。"
 rating: "9.4"
 pubDatetime: 2025-09-06T08:38:00.000Z
 draft: false

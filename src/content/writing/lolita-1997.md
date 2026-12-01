@@ -2,7 +2,7 @@
 title: 观后感：《洛丽塔》
 slug: lolita-1997
 type: review
-description: "亨伯特一开口，连配乐都像在替他求情。重逢那一场，我得提醒自己别只顾听他声音里的难过：多洛雷斯已经回答了，他究竟听进去几个字？"
+description: "重逢那场戏，我得提醒自己别光听亨伯特说，也听听多洛雷斯怎么回答。"
 pubDatetime: 2025-06-13T07:55:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《末代皇帝》
 slug: mo-dai-huang-di
 type: review
-description: "虫子从罐口爬出来，转眼大殿里就挤满了听讲解的游客。我还在找刚才那个老人，导游已经把他的一生说过去了。人走得真快，哪怕他当过皇帝。"
+description: "溥仪最后掏出那个蝈蝈罐，比导游后面那几句介绍有意思多了。"
 rating: "9.8"
 pubDatetime: 2025-01-01T09:40:00.000Z
 draft: false

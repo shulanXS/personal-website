@@ -2,7 +2,7 @@
 title: 观后感：《Hello！树先生》
 slug: hello-shu-xian-sheng
 type: review
-description: "树哥那只手总悬在半空，好像随便往哪儿放都碍着谁。看到后来，我竟不大忍心叫醒他。至少在梦里，别人喊他一声「树哥」，是真心的。"
+description: "树哥那只总不知道往哪儿放的手，比他的疯话更让我难受。"
 rating: "9.4"
 pubDatetime: 2025-10-08T09:41:00.000Z
 draft: false

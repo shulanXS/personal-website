@@ -2,7 +2,7 @@
 title: 观后感：《甄嬛传》
 slug: zhen-huan-zhuan-re-shou-ji
 type: review
-description: "以前一心盼甄嬛再赢一局，现在却老在数，她身边还剩下几个人。宫里每把椅子仿佛都有价钱，等终于坐到最高那把，想说句心里话，竟也得先四下看看。"
+description: "以前总盼着甄嬛赢，再看一遍才留意她每赢一次，身边都少了谁。"
 rating: "9.8"
 pubDatetime: 2025-07-24T07:07:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 观后感：《堀与宫村》
 slug: hori-miyamura
 type: review
-description: "我喜欢看堀和宫村已经在一起以后的日子。门一关，在学校里撑了一天的那个样子就可以放下了；两个人都不说话，也用不着谁来救场。"
+description: "我最爱看堀和宫村放学以后，在家里各忙各的那点日常。"
 rating: "9"
 pubDatetime: 2025-10-23T07:46:00.000Z
 draft: false

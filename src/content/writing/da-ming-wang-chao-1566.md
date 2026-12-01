@@ -2,7 +2,7 @@
 title: 观后感：《大明王朝1566》
 slug: da-ming-wang-chao-1566
 type: review
-description: "茶在朝堂上还没凉，话落到田里，已经够一家人吃一年的苦。重看这部剧，我常常顾不上猜谁赢了这一局，倒想问问这笔账最后记在了谁头上。"
+description: "朝堂上的一句「改稻为桑」，到了田里究竟是谁在付账？"
 rating: "9.8"
 pubDatetime: 2025-05-04T10:27:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 我家的三条狗与别人餐桌上的狗肉
 slug: san-tiao-gou-yu-bie-ren-de-can-zhuo
 type: essay
-description: "我答应照顾的，是家里这三条会老、会等我回来的狗。这份感情越具体，我越不愿拿它当一把尺子，隔着千里去量一个陌生人的餐桌。"
+description: "我会把家里三条狗照顾到老，但不打算拿这件事去管别人碗里吃什么。"
 pubDatetime: 2025-03-23T06:33:00.000Z
 draft: false
 tags:

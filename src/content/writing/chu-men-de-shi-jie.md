@@ -2,7 +2,7 @@
 title: 观后感：《楚门的世界》
 slug: chu-men-de-shi-jie
 type: review
-description: "海浪是假的，怕却是真的。我总想起楚门终于把手贴上那片蓝天的样子：要是门外的日子还不如这里，他也想自己出去看看。"
+description: "比起最后那场暴风雨，我更爱看楚门刚起疑心、开始留意身边那些破绽的时候。"
 rating: "9.8"
 pubDatetime: 2025-12-23T07:21:00.000Z
 draft: false

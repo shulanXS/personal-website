@@ -2,7 +2,7 @@
 title: 观后感：《蝙蝠侠：侠影之谜》
 slug: batman-begins
 type: review
-description: "布鲁斯挑中了自己最怕的东西，打算让哥谭的罪犯也尝尝滋味。我看着那身战衣一点点成形，心里却替他犯嘀咕：以后想脱下来，还由得他吗？"
+description: "布鲁斯跟师父学会了怎么利用恐惧，两个人却对哥谭该不该救有完全不同的答案。"
 pubDatetime: 2025-11-22T08:01:00.000Z
 draft: false
 tags:

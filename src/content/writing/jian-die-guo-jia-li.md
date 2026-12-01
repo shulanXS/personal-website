@@ -2,7 +2,7 @@
 title: 观后感：《间谍过家家》
 slug: jian-die-guo-jia-li
 type: review
-description: "这一家人本来个个都有任务在身，谁也经不起细查。倒是买菜、吃饭、送孩子上学这些小事，演着演着成了真，真到偶尔露一点破绽也有人接得住。"
+description: "比起特工出任务，我更爱看这一家三口怎么把临时搭伙的日子过下去。"
 rating: "9.4"
 pubDatetime: 2025-12-14T11:57:00.000Z
 draft: false

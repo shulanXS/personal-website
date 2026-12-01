@@ -2,7 +2,7 @@
 title: 游戏测评：《上古卷轴5：天际》
 slug: shang-gu-juan-ax-5-tian-jie
 type: game
-description: "又换了个整合包，开头还是那辆囚车。轮子压过雪地，对面的人照例招呼我醒醒。别的游戏开新档是重来，天际省这一声，我每次听都像回家。"
+description: "换多少个整合包，开头那辆囚车一晃起来，我还是觉得回家了。"
 rating: "10"
 pubDatetime: 2025-10-07T11:21:00.000Z
 draft: false

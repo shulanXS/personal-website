@@ -2,7 +2,7 @@
 title: 观后感：《死亡笔记》
 slug: si-wang-bi-ji
 type: review
-description: "月把一个个名字写得那么稳，我几乎忘了那只手也会怕。等他的体面终于保不住，黄昏和往常一样落下来，哪有什么神该有的谢幕。"
+description: "我最想重看的，是月从第一次下笔犹豫到后来写得越来越顺手的那一段。"
 rating: "9.6"
 pubDatetime: 2025-05-06T14:38:00.000Z
 draft: false

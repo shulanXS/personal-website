@@ -2,7 +2,7 @@
 title: 观后感：《白夜行》
 slug: byakuyako-2006
 type: review
-description: "雪穗终于可以正大光明地走上去了。想到那个替她把路清出来的人，我实在说不出这段关系有多浪漫。她得到了想要的白天，往后还有谁能和她一起晒太阳？"
+description: "亮司和雪穗越是离不开对方，我越不愿意把他们的关系说成爱情。"
 pubDatetime: 2025-04-20T14:10:00.000Z
 draft: false
 tags:

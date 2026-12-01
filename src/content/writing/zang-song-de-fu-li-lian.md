@@ -2,7 +2,7 @@
 title: 观后感：《葬送的芙莉莲》
 slug: zang-song-de-fu-li-lian
 type: review
-description: "对芙莉莲来说，五十年也就是转身再见的工夫。可我们知道辛美尔是怎样一天天老下去的。也难怪我有时不敢重看，连画里的草木长得太好，都叫人难受。"
+description: "芙莉莲觉得五十年一晃就过，辛美尔可是一天一天过完的。"
 rating: "8.4"
 pubDatetime: 2026-01-17T06:44:00.000Z
 draft: false

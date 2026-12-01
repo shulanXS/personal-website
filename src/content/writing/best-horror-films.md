@@ -2,7 +2,7 @@
 title: 观后感：《遗传厄运》《异教徒》
 slug: best-horror-films
 type: review
-description: "两部片子看完，我对某些隐喻依旧有意见。可散场后一个人走夜路，路灯下明明只有自己的影子，我还是多看了一眼。"
+description: "两部片子里，我最怕的都是大家照常吃饭、照常行礼的那些段落。"
 rating: "8.8"
 pubDatetime: 2025-08-17T07:59:00.000Z
 draft: false

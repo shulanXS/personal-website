@@ -2,7 +2,7 @@
 title: 角色分析：《好想告诉你》黑沼爽子
 slug: hao-xiang-gao-shi-ni
 type: character
-description: "爽子好不容易才把一句心里话说出口，我看着比她还着急。可想想，又何必催她呢？被误会了那么久，她还肯认认真真地相信下一次交谈。"
+description: "我喜欢爽子说话慢吞吞的样子，好不容易说出口的都是她真想说的话。"
 rating: "10"
 pubDatetime: 2025-03-07T14:40:00.000Z
 draft: false

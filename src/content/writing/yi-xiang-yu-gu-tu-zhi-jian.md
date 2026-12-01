@@ -2,7 +2,7 @@
 title: 异乡与故土之间：一个赴美留学生的文化认同漫谈
 slug: yi-xiang-yu-gu-tu-zhi-jian
 type: essay
-description: "离开故土以后，我反而头一次看清自己原来站在哪里。在美国过日子，有些习惯慢慢改了，有些乡音却听得更清楚。如今我倒愿意在这半步之间多站一会儿。"
+description: "在美国待久了，我才慢慢分得清，哪些习惯是从家里带来的，哪些是到了这边才有的。"
 pubDatetime: 2025-05-18T12:04:00.000Z
 draft: false
 tags:

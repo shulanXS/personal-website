@@ -2,7 +2,7 @@
 title: 观后感：《擅长捉弄的高木同学》
 slug: shan-chang-zhuo-nong-de-gao-mu-tong-xue
 type: review
-description: "西片一门心思想赢回一局，我倒希望他晚一点赢。有人肯把大把夏日午后用来陪你玩这种傻游戏，很多年以后，你真会在意比分吗？"
+description: "西片总想着下一局要赢，我倒挺爱看他们把整个下午耗在这点小事上。"
 rating: "9.8"
 pubDatetime: 2026-02-09T07:19:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 观后感：《为美好的世界献上祝福！》
 slug: wei-mei-hao-de-shi-jie-xian-shang-zhu-fu
 type: review
-description: "欠的钱还得还，闯的祸第二天还在。这群人乱成一团的时候我反倒最放松。日子过得像个笑话，身边要是还有人肯陪着收拾残局，也就能笑出声了。"
+description: "看这几个人闯祸挺解压，尤其是闯完了第二天还得一块儿还债。"
 rating: "8.8"
 pubDatetime: 2025-07-06T11:59:00.000Z
 draft: false

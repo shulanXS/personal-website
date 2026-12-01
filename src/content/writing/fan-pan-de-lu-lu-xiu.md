@@ -2,7 +2,7 @@
 title: 观后感：《反叛的鲁路修》
 slug: fan-pan-de-lu-lu-xiu
 type: review
-description: "小时候光顾着看 Zero 甩披风了。现在我更想听尤菲米娅把「行政特区」那条路讲完。偏偏到了真正值得争的时候，剧本替所有人掀了桌。"
+description: "尤菲米娅刚给出一条值得争论的路，编剧就急着把这场争论写没了。"
 rating: "7.8"
 pubDatetime: 2025-07-26T06:24:00.000Z
 draft: false

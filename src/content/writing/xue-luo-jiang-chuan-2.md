@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 2
 status: completed
-description: "两颗青柠檬摆在床头，亮得跟这间病房不大相称。我还在为自己刚才的笨拙难堪，她倒先说了声谢谢，说柠檬很好闻。"
+description: "我还在为刚才的笨手笨脚难堪，她倒先谢了我那两颗青柠檬。"
 pubDatetime: 2025-09-20T10:23:00.000Z
 draft: false
 tags:

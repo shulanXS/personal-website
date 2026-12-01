@@ -2,7 +2,7 @@
 title: 观后感：《阿Q正传》
 slug: the-true-story-of-ah-q
 type: review
-description: "起先我也笑阿Q想把那圈画圆。等枪声响过，街边的人笑得心满意足，我忽然有点坐不住：刚才隔着一块银幕，我站的究竟是哪一边？"
+description: "阿Q那一圈怎么也画不圆，我刚想笑，就听见街上的人也在笑。"
 pubDatetime: 2025-01-04T09:22:00.000Z
 draft: false
 tags:

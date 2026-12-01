@@ -2,7 +2,7 @@
 title: 观后感：《风骚律师》
 slug: feng-sao-lv-shi
 type: review
-description: "索尔那身行头，吉米穿了六季才穿得那么合身。到最后，只为了在别人面前重新报一次自己的名字，他竟得拿余生去换。"
+description: "重看吉米和金的那些恶作剧，知道最后谁倒在地板上，就笑不太出来了。"
 rating: "9.8"
 pubDatetime: 2025-09-12T07:12:00.000Z
 draft: false

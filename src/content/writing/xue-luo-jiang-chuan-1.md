@@ -6,7 +6,7 @@ series: 雪落江川
 chapterNumber: 1
 status: completed
 cover: ../../assets/covers/xue-luo-jiang-chuan.png
-description: "十一月，我揣着一本卷边的实习手册进了312病房。给跟我同岁的姑娘清理死皮时，镊子捏得手都僵了。手册里没写，进门第一眼，该先看病历还是看她。"
+description: "实习手册上没写，第一次进312病房碰到跟我同岁的病人，该先说点什么。"
 pubDatetime: 2025-09-19T09:09:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 角色分析：《雍正王朝》苏舜卿
 slug: su-shun-qing
 type: character
-description: "诰命下来，人人都可以称她一声体面了。可苏舜卿想和刘墨林好好过日子，原本就不该先等一道旨意。每次想到那片水，我总嫌这份恩典来得太响，也太迟。"
+description: "苏舜卿想和刘墨林好好过日子，这么简单的事，竟然还得等一道旨意。"
 rating: "10"
 pubDatetime: 2025-07-09T08:40:00.000Z
 draft: false

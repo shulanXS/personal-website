@@ -2,7 +2,7 @@
 title: 观后感：《飞越疯人院》
 slug: fei-yue-feng-ren-yuan
 type: review
-description: "麦克墨菲搬水疗台那回，谁都看见他没搬动。可到了酋长站在窗前的时候，我才觉出，一个人当众使过的那把傻力气，原来也能留给别人。"
+description: "酋长搬起水疗台时，我才知道前面为什么要拍麦克墨菲那一次没搬动。"
 rating: "9.8"
 pubDatetime: 2026-02-08T12:47:00.000Z
 draft: false

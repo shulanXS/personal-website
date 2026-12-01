@@ -2,7 +2,7 @@
 title: 观后感：《你的名字。》
 slug: ni-de-ming-zi
 type: review
-description: "这回电车没把故事带走。两个连名字都想不起来的人，到底还是回了头。我喜欢新海诚这一点私心：有些遗憾尝过一次，已经够了。"
+description: "经历过《秒速五厘米》，这次看见两个人肯回头，我还挺高兴。"
 rating: "9.4"
 pubDatetime: 2025-06-05T10:33:00.000Z
 draft: false

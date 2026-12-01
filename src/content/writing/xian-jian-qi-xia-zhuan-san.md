@@ -2,7 +2,7 @@
 title: 观后感：《仙剑奇侠传三》
 slug: xian-jian-qi-xia-zhuan-san
 type: review
-description: "小时候恨不得景天赶紧把怪打完。如今重看，南诏雪地里两个人背过身端起碗的那一刻，我倒希望这场戏能再慢一点。有些舍不得，小时候还没尝过。"
+description: "小时候盼着景天快点打赢，重看却一直惦记长卿和紫萱手里的那碗水。"
 rating: "9.6"
 pubDatetime: 2026-02-19T12:50:00.000Z
 draft: false

@@ -2,7 +2,7 @@
 title: 观后感：《千与千寻》
 slug: qian-yu-qian-xun
 type: review
-description: "汤屋还是那座汤屋，画面一格没改。小时候跟着千寻一路慌慌张张地跑，如今再进去，反倒想在那些安静下来的地方多坐一会儿。"
+description: "小时候只顾跟着千寻往前跑，现在重看，反而最喜欢汤屋安静下来的时候。"
 rating: "9.8"
 pubDatetime: 2025-05-20T07:25:00.000Z
 draft: false

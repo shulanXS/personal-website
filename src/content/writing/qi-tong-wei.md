@@ -2,7 +2,7 @@
 title: 角色分析：《人民的名义》祁同伟
 slug: qi-tong-wei
 type: character
-description: "祁同伟总把那一跪讲得像命运欠他的债。可后来那些借着权力让别人低头的日子，也全算在命运账上吗？我始终没法替他把这笔账划掉。"
+description: "祁同伟受过的委屈我能理解，后来那些事却不能全算在那一跪头上。"
 rating: "6"
 pubDatetime: 2026-01-09T13:18:00.000Z
 draft: false

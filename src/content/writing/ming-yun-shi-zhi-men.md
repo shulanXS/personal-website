@@ -2,7 +2,7 @@
 title: 观后感：《命运石之门》
 slug: ming-yun-shi-zhi-men
 type: review
-description: "第一次看，秋叶原那个夏天慢得几乎劝退我。等怀表停了，我才恨不得他们还能多喝一瓶胡椒博士，多说几句当时听来毫无用处的废话。"
+description: "前半段慢得我差点弃番，等怀表真停了，又开始想念他们闲聊天的日子。"
 rating: "10"
 pubDatetime: 2025-09-26T10:54:00.000Z
 draft: false

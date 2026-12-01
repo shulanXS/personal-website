@@ -2,7 +2,7 @@
 title: 游戏测评：《艾尔登法环》
 slug: elden-ring
 type: game
-description: "玛尔基特的刀举在半空，我手比脑子快，又白滚了一回。交界地磨人的地方说起来一长串，可要我再选一次，我还是想自己走进那片雾里。"
+description: "玛尔基特的慢刀没少骗我翻滚，可交界地还是值得我再走一遍。"
 pubDatetime: 2025-11-15T14:23:00.000Z
 draft: false
 tags:

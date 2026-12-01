@@ -2,7 +2,7 @@
 title: 游戏测评：《黑神话：悟空》
 slug: hei-myth-xiang-wu-kong
 type: game
-description: "有些山门我愿意停下来多看一会儿，有些路绕第三遍就真有点烦了。正因为那声锣鼓一响我也会激动，放下手柄时，才更想把喜欢和遗憾都照实讲。"
+description: "《黑神话》的美术我愿意多看一会儿，有些地图我是真不想再绕第三遍。"
 rating: "8.6"
 pubDatetime: 2025-02-12T10:54:00.000Z
 draft: false

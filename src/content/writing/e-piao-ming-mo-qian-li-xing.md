@@ -2,7 +2,7 @@
 title: 游戏测评：《饿殍：明末千里行》
 slug: e-piao-ming-mo-qian-li-xing
 type: game
-description: "洛阳城里的选项，我过些年多半会忘。可那个在路上装哑巴的小姑娘，后来竟也有了长大的模样。写到这儿我才明白，通关那晚自己究竟在哭什么。"
+description: "通关以后我已经记混了好几个选项，倒还记得满穗一路装哑巴的样子。"
 pubDatetime: 2025-07-14T14:08:00.000Z
 draft: false
 tags:

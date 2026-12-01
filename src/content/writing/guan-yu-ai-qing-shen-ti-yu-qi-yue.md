@@ -2,7 +2,7 @@
 title: 关于我的恋爱观：我的“非主流”底线，以及我为何绝不妥协
 slug: guan-yu-ai-qing-shen-ti-yu-qi-yue
 type: essay
-description: "有些话最好在喜欢上一个人之前就说清楚。我对亲密和承诺有自己的尺度，也愿意把同一把尺子放回自己身上。若因此要一个人过，那也是我选的。"
+description: "我对恋爱有几条不肯让步的底线，也愿意拿同样的标准要求自己。"
 pubDatetime: 2025-11-01T11:11:00.000Z
 draft: false
 tags:

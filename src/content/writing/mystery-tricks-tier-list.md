@@ -2,7 +2,7 @@
 title: 推理作品诡计大盘点，从夯到拉
 slug: mystery-tricks-tier-list
 type: essay
-description: 从伪命题、多重解答到空降共犯，我用公平性、欺骗性、合理性和解答对作品的影响，给推理诡计分了五档。
+description: "我给推理诡计排了五档，最喜欢线索早就给够了、我自己却一直问错问题的那种。"
 pubDatetime: 2026-11-30T06:00:00.000Z
 draft: false
 tags:

@@ -2,7 +2,7 @@
 title: 观后感：《混沌武士》
 slug: hun-dun-wu-shi
 type: review
-description: "三个人在荒郊野外走了那么久，我最舍不得的，偏偏是那些看不出赶了多少路的日子。散伙以后，再走同一条乡间小路，还能遇上谁呢？"
+description: "看这三个人一路绕路、吵架，真到分头走的时候我还有点舍不得。"
 rating: "9.6"
 pubDatetime: 2025-04-26T14:14:00.000Z
 draft: false

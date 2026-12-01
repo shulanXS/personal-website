@@ -2,7 +2,7 @@
 title: 观后感：《狩猎》
 slug: the-hunt-2012
 type: review
-description: "教堂里，卢卡斯只想让认识自己多年的人抬头看一眼。等他真能在人群里照常走动了，林子里那声枪响，又把我刚刚放下的心提了起来。"
+description: "我本来以为卢卡斯总算能过回普通日子了，直到林子里又响了一枪。"
 pubDatetime: 2025-07-15T09:43:00.000Z
 draft: false
 tags:

@@ -5,7 +5,7 @@ type: novel
 series: 雪落江川
 chapterNumber: 3
 status: completed
-description: "离药起效还有二十分钟。我头一次嫌钟走得这么慢。后来站在水池前，看着镜子里那件白大褂，我连一碗没能递出去的酸梅汤都不知道该怎么解释。"
+description: "凌晨等药起效的那二十分钟，我实在不知道还能替她做什么。"
 pubDatetime: 2025-09-21T07:51:00.000Z
 draft: false
 tags:

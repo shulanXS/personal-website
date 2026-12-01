@@ -2,7 +2,7 @@
 title: 角色分析：《雍正王朝》年羹尧
 slug: nian-geng-yao
 type: character
-description: "黄马褂那么扎眼，佛珠又戴得那样近，年羹尧竟一直没看清，这些东西都是别人给的。替皇帝打赢了天下最难的仗，回头却不会量君臣之间那一步。"
+description: "年羹尧能把西北的仗打明白，却始终没弄懂身上那件黄马褂是谁给的。"
 rating: "9.8"
 pubDatetime: 2025-07-07T11:10:00.000Z
 draft: false
