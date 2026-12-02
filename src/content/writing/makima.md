@@ -3,7 +3,7 @@ title: 角色分析：《电锯人》玛奇玛
 slug: makima
 type: character
 description: 从电影院里的一次落泪，到墓地里关于烂电影的一问，玛奇玛最想要的拥抱，恰好落在她看不见的地方。
-rating: "9.1"
+rating: "9.4"
 pubDatetime: 2026-12-02T06:00:00.000Z
 modDatetime: ""
 tags:
