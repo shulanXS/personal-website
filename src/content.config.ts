@@ -140,7 +140,10 @@ const writing = defineCollection({
         status: z.enum(["ongoing", "completed"]).optional(),
         cover: contentImage(image).optional(),
         pubDatetime: z.date(),
-        modDatetime: z.date().optional().nullable(),
+        modDatetime: z.preprocess(
+          value => (value === "" ? undefined : value),
+          z.date().optional().nullable()
+        ),
         draft: z.boolean().optional(),
         /**
          * Tags attached to the work — e.g. a genre ("玄幻"), a medium
