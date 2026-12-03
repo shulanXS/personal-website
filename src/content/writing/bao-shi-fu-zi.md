@@ -7,7 +7,7 @@ rating: "9.7"
 pubDatetime: 2026-12-03T06:00:00.000Z
 draft: false
 tags:
-  - 读后感
+  - 观后感
   - 小说
 ---
 
