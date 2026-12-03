@@ -4,7 +4,7 @@ slug: yu-hua-huo-zhe
 type: review
 description: 他把埋进土里的全家老小，全装进了一头老牛的皮囊里，天天赶着一块儿下地。
 rating: "9.8"
-pubDatetime: 2026-12-03T06:00:00.000Z
+pubDatetime: 2026-10-16T09:43:00.000Z
 modDatetime: ""
 tags:
   - 观后感
