@@ -2,15 +2,16 @@
 title: 游戏测评：《生化危机8：村庄》
 slug: resident-evil-village
 type: game
-description: "前面玩的时候，大家都在笑卡普空偏爱断手梗，笑“洗手液能接一切”太离谱。"
+description: 属于父亲的故事结束了。
+rating: "9.4"
 pubDatetime: 2025-11-10T07:20:00.000Z
-draft: false
+modDatetime: ""
 tags:
   - 游戏测评
   - 生存
   - 恐怖
   - 动作
-rating: "9.4"
+draft: false
 ---
 通关字幕滚完，黑屏上慢慢浮出那行字的时候——**“父亲的故事到此结束。”**——我捏着手柄在椅子上愣了好一会儿。
 
