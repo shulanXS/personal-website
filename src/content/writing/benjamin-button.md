@@ -1,5 +1,5 @@
 ---
-title: 《本杰明·巴顿奇事》：反装了发条的人
+title: 观后感：《本杰明·巴顿奇事》
 slug: benjamin-button
 type: review
 description: 他一辈子没得到过“又年轻又愚蠢”的机会。一个从来没机会犯傻的人，自然长不出什么棱角。
