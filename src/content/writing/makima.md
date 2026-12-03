@@ -3,8 +3,8 @@ title: 角色分析：《电锯人》玛奇玛
 slug: makima
 type: character
 description: 坏女人
-rating: "9.4"
-pubDatetime: 2026-12-02T06:00:00.000Z
+rating: "9.6"
+pubDatetime: 2026-08-08T09:05:00.000Z
 modDatetime: ""
 tags:
   - 角色分析
