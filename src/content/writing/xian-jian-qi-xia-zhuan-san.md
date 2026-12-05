@@ -3,7 +3,7 @@ title: 观后感：《仙剑奇侠传三》
 slug: xian-jian-qi-xia-zhuan-san
 type: review
 description: 当紫萱看到那场雪时，心里想的是什么呢？
-rating: "9.6"
+rating: "9.9"
 pubDatetime: 2026-02-19T12:50:00.000Z
 modDatetime: ""
 tags:
